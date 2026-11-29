@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-11-29-valencia-almansa-vince-moto3",
+      "title": "Moto3, Almansa vince l'ultima gara a Valencia: Carpe e Quiles sul podio",
+      "summary": "David Almansa si prende il GP di Valencia all'ultimo giro davanti a Carpe e al campione Quiles, blindando il secondo posto iridato. Pini cade al terzo giro, Morelli sesto.",
+      "tag": "Gare",
+      "source": "OA Sport",
+      "url": "https://www.oasport.it/2026/11/moto3-almansa-chiude-in-bellezza-e-apre-il-festival-spagnolo-nel-gp-di-valencia/",
+      "published": "2026-11-29T10:45:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-28-valencia-uriarte-pole-moto3",
       "title": "Moto3, Uriarte firma pole e record a Valencia, Almansa secondo nonostante la caduta",
       "summary": "Brian Uriarte chiude la stagione con la pole all'ultimo round, precedendo di un soffio Almansa e Quiles. Pini quinto partendo dalla Q1.",
@@ -142,14 +152,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T07:55:00Z",
-    "nextGp": {
-      "name": "GP di Valencia",
-      "circuit": "Circuit Ricardo Tormo, Valencia",
-      "date": "2026-11-29T10:00:00Z",
-      "label": "Gara",
-      "note": "Ultimo round: Quiles già campione, si decide il resto del podio iridato"
-    }
+    "updated": "2026-11-29T11:05:00Z"
   },
   "weekend": {
     "gp": "GP di Valencia",
@@ -203,9 +206,101 @@
   "results": {
     "gp": "GP di Valencia",
     "round": 22,
-    "updated": "2026-11-28T13:58:00Z",
-    "summary": "Brian Uriarte conquista la pole dell'ultima gara stagionale con il nuovo record di Valencia, battendo David Almansa per appena 25 millesimi. Almansa scivola nel finale ma conserva la prima fila, completata dal campione del mondo Máximo Quiles. Guido Pini, salito dalla Q1, scatterà quinto ed è il migliore degli italiani; Joel Esteban è caduto subito e partirà diciottesimo.",
+    "updated": "2026-11-29T11:05:00Z",
+    "summary": "David Almansa chiude la stagione con la vittoria a Valencia, decisa da un ultimo giro aggressivo in un gruppo di testa compattissimo: Álvaro Carpe è secondo a 3 decimi, il campione Máximo Quiles completa il podio davanti al poleman Brian Uriarte. Con questo successo Almansa si conferma vicecampione del mondo, Carpe chiude terzo in classifica. Giornata storta per gli italiani: Guido Pini è caduto al terzo giro, Marco Morelli è sesto e Matteo Bertelle quattordicesimo.",
     "tabs": [
+      {
+        "label": "Gara",
+        "kind": "race",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "David Almansa",
+            "team": "Intact GP · KTM",
+            "gap": "20 giri",
+            "points": 25,
+            "note": "Vittoria all'ultimo giro"
+          },
+          {
+            "pos": "2",
+            "name": "Álvaro Carpe",
+            "team": "Red Bull KTM Ajo · KTM",
+            "gap": "+0.337",
+            "points": 20
+          },
+          {
+            "pos": "3",
+            "name": "Máximo Quiles",
+            "team": "Aspar · KTM",
+            "gap": "+0.386",
+            "points": 16
+          },
+          {
+            "pos": "4",
+            "name": "Brian Uriarte",
+            "team": "Red Bull KTM Ajo · KTM",
+            "gap": "+0.480",
+            "points": 13
+          },
+          {
+            "pos": "5",
+            "name": "Rico Salmela",
+            "team": "Red Bull KTM Tech3 · KTM",
+            "gap": "+0.923",
+            "points": 11
+          },
+          {
+            "pos": "6",
+            "name": "Marco Morelli",
+            "team": "Aspar · KTM",
+            "gap": "+10.995",
+            "points": 10
+          },
+          {
+            "pos": "7",
+            "name": "Adrián Fernández",
+            "team": "Leopard · Honda",
+            "gap": "+11.050",
+            "points": 9
+          },
+          {
+            "pos": "8",
+            "name": "Jesús Ríos",
+            "team": "Rivacold Snipers · Honda",
+            "gap": "+11.192",
+            "points": 8
+          },
+          {
+            "pos": "9",
+            "name": "Adrián Cruces",
+            "team": "CIP Green Power · KTM",
+            "gap": "+11.441",
+            "points": 7
+          },
+          {
+            "pos": "10",
+            "name": "Joel Esteban",
+            "team": "Level Up MTA · KTM",
+            "gap": "+14.500",
+            "points": 6
+          },
+          {
+            "pos": "14",
+            "name": "Matteo Bertelle",
+            "team": "Level Up MTA · KTM",
+            "gap": "+21.954",
+            "points": 2
+          },
+          {
+            "pos": "RIT",
+            "name": "Guido Pini",
+            "team": "Leopard · Honda",
+            "gap": "—",
+            "points": 0,
+            "note": "Caduto al 3° giro"
+          }
+        ]
+      },
       {
         "label": "Qualifiche",
         "kind": "quali",
@@ -382,6 +477,17 @@
             "note": "Non ha preso parte alle qualifiche"
           }
         ]
+      }
+    ],
+    "podium": [
+      {
+        "name": "David Almansa"
+      },
+      {
+        "name": "Álvaro Carpe"
+      },
+      {
+        "name": "Máximo Quiles"
       }
     ]
   },
@@ -674,7 +780,7 @@
   },
   "calendar": {
     "season": 2026,
-    "updated": "2026-11-22T13:55:00Z",
+    "updated": "2026-11-29T11:05:00Z",
     "rounds": [
       {
         "round": 1,
@@ -847,7 +953,9 @@
         "round": 22,
         "name": "GP di Valencia",
         "circuit": "Ricardo Tormo",
-        "date": "2026-11-29"
+        "date": "2026-11-29",
+        "winner": "David Almansa",
+        "team": "Intact GP · KTM"
       }
     ]
   }
