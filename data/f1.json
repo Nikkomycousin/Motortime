@@ -1107,60 +1107,53 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T21:05:00Z",
+    "updated": "2026-11-29T22:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
-      "date": "2026-12-05T23:00:00Z",
-      "dateOnly": true,
-      "label": "Gara"
+      "date": "2026-12-06T13:00:00Z",
+      "label": "Gara",
+      "note": "Ultima gara della stagione"
     }
   },
   "weekend": {
-    "gp": "GP del Qatar",
-    "circuit": "Lusail International Circuit",
-    "lat": 25.49,
-    "lon": 51.45,
-    "updated": "2026-11-26T08:05:00Z",
+    "gp": "GP di Abu Dhabi",
+    "circuit": "Yas Marina Circuit",
+    "lat": 24.47,
+    "lon": 54.6,
+    "updated": "2026-11-29T22:55:00Z",
+    "tv8note": "Qualifiche e gara in differita su TV8 (orari della messa in onda non ancora comunicati); in diretta solo su Sky Sport e NOW.",
     "sessions": [
       {
         "name": "Prove libere 1",
-        "start": "2026-11-27T13:30:00Z",
-        "end": "2026-11-27T14:30:00Z",
+        "start": "2026-12-04T09:30:00Z",
+        "end": "2026-12-04T10:30:00Z",
         "live": "Diretta Sky Sport F1 · NOW"
       },
       {
         "name": "Prove libere 2",
-        "start": "2026-11-27T17:00:00Z",
-        "end": "2026-11-27T18:00:00Z",
+        "start": "2026-12-04T13:00:00Z",
+        "end": "2026-12-04T14:00:00Z",
         "live": "Diretta Sky Sport F1 · NOW"
       },
       {
         "name": "Prove libere 3",
-        "start": "2026-11-28T14:30:00Z",
-        "end": "2026-11-28T15:30:00Z",
+        "start": "2026-12-05T10:30:00Z",
+        "end": "2026-12-05T11:30:00Z",
         "live": "Diretta Sky Sport F1 · NOW"
       },
       {
         "name": "Qualifiche",
-        "start": "2026-11-28T18:00:00Z",
-        "end": "2026-11-28T19:00:00Z",
+        "start": "2026-12-05T14:00:00Z",
+        "end": "2026-12-05T15:00:00Z",
         "live": "Diretta Sky Sport F1 · NOW",
-        "key": true,
-        "tv8": {
-          "live": false,
-          "time": "2026-11-28T20:30:00Z"
-        }
+        "key": true
       },
       {
-        "name": "Gara (57 giri)",
-        "start": "2026-11-29T16:00:00Z",
+        "name": "Gara (58 giri)",
+        "start": "2026-12-06T13:00:00Z",
         "live": "Diretta Sky Sport F1 · NOW",
-        "key": true,
-        "tv8": {
-          "live": false,
-          "time": "2026-11-29T20:30:00Z"
-        }
+        "key": true
       }
     ]
   },
