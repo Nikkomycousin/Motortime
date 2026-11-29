@@ -152,7 +152,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T11:05:00Z"
+    "updated": "2026-11-29T14:20:00Z"
   },
   "weekend": {
     "gp": "GP di Valencia",
@@ -206,7 +206,7 @@
   "results": {
     "gp": "GP di Valencia",
     "round": 22,
-    "updated": "2026-11-29T11:05:00Z",
+    "updated": "2026-11-29T14:20:00Z",
     "summary": "David Almansa chiude la stagione con la vittoria a Valencia, decisa da un ultimo giro aggressivo in un gruppo di testa compattissimo: Álvaro Carpe è secondo a 3 decimi, il campione Máximo Quiles completa il podio davanti al poleman Brian Uriarte. Con questo successo Almansa si conferma vicecampione del mondo, Carpe chiude terzo in classifica. Giornata storta per gli italiani: Guido Pini è caduto al terzo giro, Marco Morelli è sesto e Matteo Bertelle quattordicesimo.",
     "tabs": [
       {
@@ -217,7 +217,7 @@
             "pos": "1",
             "name": "David Almansa",
             "team": "Intact GP · KTM",
-            "gap": "20 giri",
+            "gap": "20 giri · 32'36.808",
             "points": 25,
             "note": "Vittoria all'ultimo giro"
           },
@@ -285,11 +285,95 @@
             "points": 6
           },
           {
+            "pos": "11",
+            "name": "Casey O'Gorman",
+            "team": "SIC58 · Honda",
+            "gap": "+16.891",
+            "points": 5
+          },
+          {
+            "pos": "12",
+            "name": "Veda Ega Pratama",
+            "team": "Honda Team Asia · Honda",
+            "gap": "+21.534",
+            "points": 4
+          },
+          {
+            "pos": "13",
+            "name": "Hakim Danish",
+            "team": "MSI · KTM",
+            "gap": "+21.721",
+            "points": 3
+          },
+          {
             "pos": "14",
             "name": "Matteo Bertelle",
             "team": "Level Up MTA · KTM",
             "gap": "+21.954",
             "points": 2
+          },
+          {
+            "pos": "15",
+            "name": "Scott Ogden",
+            "team": "CIP Green Power · KTM",
+            "gap": "+25.647",
+            "points": 1
+          },
+          {
+            "pos": "16",
+            "name": "Valentín Perrone",
+            "team": "Red Bull KTM Tech3 · KTM",
+            "gap": "+25.698",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Zen Mitani",
+            "team": "Honda Team Asia · Honda",
+            "gap": "+25.992",
+            "points": 0
+          },
+          {
+            "pos": "18",
+            "name": "Kiattisak Singhapong",
+            "team": "Rivacold Snipers · Honda",
+            "gap": "+26.235",
+            "points": 0
+          },
+          {
+            "pos": "19",
+            "name": "Eddie O'Shea",
+            "team": "GRYD · Honda",
+            "gap": "+26.864",
+            "points": 0
+          },
+          {
+            "pos": "20",
+            "name": "Leo Rammerstorfer",
+            "team": "SIC58 · Honda",
+            "gap": "+36.055",
+            "points": 0
+          },
+          {
+            "pos": "21",
+            "name": "Cormac Buchanan",
+            "team": "CODE Motorsports · KTM",
+            "gap": "+36.101",
+            "points": 0
+          },
+          {
+            "pos": "22",
+            "name": "Ruché Moodley",
+            "team": "CODE Motorsports · KTM",
+            "gap": "+36.193",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "David Muñoz",
+            "team": "Intact GP · KTM",
+            "gap": "—",
+            "points": 0
           },
           {
             "pos": "RIT",
@@ -298,6 +382,20 @@
             "gap": "—",
             "points": 0,
             "note": "Caduto al 3° giro"
+          },
+          {
+            "pos": "NP",
+            "name": "Joel Kelso",
+            "team": "GRYD · Honda",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "NP",
+            "name": "Ryusei Yamanaka",
+            "team": "MSI · KTM",
+            "gap": "—",
+            "points": 0
           }
         ]
       },
@@ -493,75 +591,75 @@
   },
   "videos": [],
   "standings": {
-    "updated": "2026-11-23T14:00:00Z",
-    "after": "dopo il GP del Portogallo",
+    "updated": "2026-11-29T14:20:00Z",
+    "after": "finale, dopo il GP di Valencia",
     "drivers": [
       {
         "pos": 1,
         "name": "Máximo Quiles",
         "team": "Aspar · KTM",
-        "points": 417,
+        "points": 433,
         "champion": true
       },
       {
         "pos": 2,
         "name": "David Almansa",
         "team": "Intact GP · KTM",
-        "points": 266
+        "points": 291
       },
       {
         "pos": 3,
         "name": "Álvaro Carpe",
         "team": "Red Bull KTM Ajo · KTM",
-        "points": 224
+        "points": 244
       },
       {
         "pos": 4,
         "name": "Brian Uriarte",
         "team": "Red Bull KTM Ajo · KTM",
-        "points": 217
+        "points": 230
       },
       {
         "pos": 5,
         "name": "Adrián Fernández",
         "team": "Leopard · Honda",
-        "points": 193
+        "points": 202
       },
       {
         "pos": 6,
-        "name": "Veda Ega Pratama",
-        "team": "Honda Team Asia · Honda",
-        "points": 144
+        "name": "Marco Morelli",
+        "team": "Aspar · KTM",
+        "points": 151
       },
       {
         "pos": 7,
-        "name": "Marco Morelli",
-        "team": "Aspar · KTM",
-        "points": 141
+        "name": "Veda Ega Pratama",
+        "team": "Honda Team Asia · Honda",
+        "points": 148
       },
       {
         "pos": 8,
+        "name": "Hakim Danish",
+        "team": "MSI · KTM",
+        "points": 128
+      },
+      {
+        "pos": 9,
         "name": "Valentín Perrone",
         "team": "Red Bull KTM Tech3 · KTM",
         "points": 127
       },
       {
-        "pos": 9,
-        "name": "Hakim Danish",
-        "team": "MSI · KTM",
-        "points": 125
-      },
-      {
         "pos": 10,
         "name": "Rico Salmela",
         "team": "Red Bull KTM Tech3 · KTM",
-        "points": 113
+        "points": 124
       },
       {
         "pos": 11,
         "name": "Matteo Bertelle",
         "team": "Level Up MTA · KTM",
-        "points": 103
+        "points": 105
       },
       {
         "pos": 12,
@@ -571,21 +669,21 @@
       },
       {
         "pos": 13,
-        "name": "Joel Kelso",
-        "team": "GRYD · Honda",
-        "points": 85
+        "name": "Adrián Cruces",
+        "team": "CIP Green Power · KTM",
+        "points": 91
       },
       {
         "pos": 14,
-        "name": "Adrián Cruces",
-        "team": "CIP Green Power · KTM",
-        "points": 84
+        "name": "Joel Esteban",
+        "team": "Level Up MTA · KTM",
+        "points": 89
       },
       {
         "pos": 15,
-        "name": "Joel Esteban",
-        "team": "Level Up MTA · KTM",
-        "points": 83
+        "name": "Joel Kelso",
+        "team": "GRYD · Honda",
+        "points": 85
       },
       {
         "pos": 16,
@@ -597,7 +695,7 @@
         "pos": 17,
         "name": "Casey O'Gorman",
         "team": "SIC58 · Honda",
-        "points": 68
+        "points": 73
       },
       {
         "pos": 18,
@@ -607,21 +705,21 @@
       },
       {
         "pos": 19,
+        "name": "Jesús Ríos",
+        "team": "Rivacold Snipers · Honda",
+        "points": 57
+      },
+      {
+        "pos": 20,
         "name": "Ryusei Yamanaka",
         "team": "MSI · KTM",
         "points": 53
       },
       {
-        "pos": 20,
-        "name": "Jesús Ríos",
-        "team": "Rivacold Snipers · Honda",
-        "points": 49
-      },
-      {
         "pos": 21,
         "name": "Scott Ogden",
         "team": "CIP Green Power · KTM",
-        "points": 46
+        "points": 47
       },
       {
         "pos": 22,
@@ -700,50 +798,50 @@
       {
         "pos": 1,
         "team": "Aspar · KTM",
-        "points": 558,
+        "points": 584,
         "drivers": "Quiles, Morelli",
         "champion": true
       },
       {
         "pos": 2,
         "team": "Red Bull KTM Ajo · KTM",
-        "points": 441,
+        "points": 474,
         "drivers": "Carpe, Uriarte"
       },
       {
         "pos": 3,
         "team": "Intact GP · KTM",
-        "points": 353,
+        "points": 378,
         "drivers": "Almansa, Muñoz"
       },
       {
         "pos": 4,
         "team": "Leopard · Honda",
-        "points": 288,
+        "points": 297,
         "drivers": "Fernández, Pini"
       },
       {
         "pos": 5,
         "team": "Red Bull KTM Tech3 · KTM",
-        "points": 240,
+        "points": 251,
         "drivers": "Perrone, Salmela"
       },
       {
         "pos": 6,
         "team": "Level Up MTA · KTM",
-        "points": 186,
+        "points": 194,
         "drivers": "Bertelle, Esteban"
       },
       {
         "pos": 7,
         "team": "MSI · KTM",
-        "points": 178,
+        "points": 181,
         "drivers": "Danish, Yamanaka"
       },
       {
         "pos": 8,
         "team": "Honda Team Asia · Honda",
-        "points": 151,
+        "points": 155,
         "drivers": "Pratama, Mitani"
       },
       {
@@ -755,19 +853,19 @@
       {
         "pos": 10,
         "team": "CIP Green Power · KTM",
-        "points": 130,
+        "points": 138,
         "drivers": "Cruces, Ogden"
       },
       {
         "pos": 11,
         "team": "SIC58 · Honda",
-        "points": 70,
+        "points": 75,
         "drivers": "O'Gorman, Rammerstorfer"
       },
       {
         "pos": 12,
         "team": "Rivacold Snipers · Honda",
-        "points": 49,
+        "points": 57,
         "drivers": "Ríos, Singhapong"
       },
       {

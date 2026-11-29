@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-11-29-valencia-gara-raul-fernandez-marquez-addio",
+      "title": "Valencia, vince Raúl Fernández; Márquez secondo nella sua ultima gara",
+      "summary": "L'Aprilia Trackhouse di Raúl Fernández conquista il GP finale davanti a Marc Márquez, che chiude la carriera sul podio, e a Pedro Acosta. Bezzecchi quarto e vicecampione del mondo per tre punti su Martín.",
+      "tag": "Gare",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/results/1111301/1/2026-valencia-motogp-race-results",
+      "published": "2026-11-29T13:50:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-11-29-aprilia-titolo-costruttori",
+      "title": "Aprilia campione del mondo costruttori 2026",
+      "summary": "Con il risultato di Valencia la casa di Noale si assicura il titolo costruttori, coronando una stagione con Bezzecchi e Martín ai primi posti dietro a Márquez.",
+      "tag": "Aprilia",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/results/1111301/1/2026-valencia-motogp-race-results",
+      "published": "2026-11-29T13:55:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-28-valencia-sprint-bezzecchi-marquez-fuoco",
       "title": "Valencia, Bezzecchi vince la Sprint e sorpassa Martín; la Ducati di Márquez in fiamme",
       "summary": "Doppietta Aprilia nell'ultima Sprint dell'anno: Bezzecchi precede Martín e Bastianini e sale al secondo posto nel Mondiale per un punto. Márquez, rimasto senza moto per un incendio prima del via, sconta un doppio long lap e chiude 13°.",
@@ -502,14 +522,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T11:05:00Z",
-    "nextGp": {
-      "name": "GP di Valencia",
-      "circuit": "Circuit Ricardo Tormo, Valencia",
-      "date": "2026-11-29T13:00:00Z",
-      "label": "Gara",
-      "note": "Ultimo round della stagione: Márquez arriva a Valencia già campione del mondo"
-    }
+    "updated": "2026-11-29T14:20:00Z"
   },
   "weekend": {
     "gp": "GP di Valencia",
@@ -580,9 +593,171 @@
   "results": {
     "gp": "GP di Valencia",
     "round": 22,
-    "updated": "2026-11-28T18:55:00Z",
-    "summary": "Marco Bezzecchi domina l'ultima Sprint della stagione a Valencia e conquista il secondo posto nel Mondiale, ora con un punto su Jorge Martín, secondo al traguardo per la doppietta Aprilia. Terzo Enea Bastianini con la KTM Tech3, davanti a Ogura e Di Giannantonio. Prima del via la partenza è stata annullata per un problema al semaforo e la Ducati di Marc Márquez ha preso fuoco: il campione del mondo, ripartito con la seconda moto, ha scontato un doppio long lap chiudendo 13°. In gara Aldeguer si è ritirato.",
+    "updated": "2026-11-29T14:20:00Z",
+    "summary": "Raúl Fernández vince l'ultima gara della stagione a Valencia con l'Aprilia Trackhouse, resistendo nel finale al ritorno di Marc Márquez, secondo a 2,2 secondi nella sua ultima corsa in carriera. Terzo Pedro Acosta con la KTM. Bezzecchi chiude quarto davanti a Martín e si prende il secondo posto nel Mondiale, mentre l'Aprilia festeggia il titolo costruttori. Assente Álex Márquez, ricoverato per malattia.",
     "tabs": [
+      {
+        "label": "Gara",
+        "kind": "race",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Raúl Fernández",
+            "team": "Trackhouse Aprilia",
+            "gap": "27 giri",
+            "points": 25
+          },
+          {
+            "pos": "2",
+            "name": "Marc Márquez",
+            "team": "Ducati Lenovo",
+            "gap": "+2.200",
+            "points": 20,
+            "note": "Ultima gara in carriera"
+          },
+          {
+            "pos": "3",
+            "name": "Pedro Acosta",
+            "team": "KTM Factory",
+            "gap": "+2.418",
+            "points": 16
+          },
+          {
+            "pos": "4",
+            "name": "Marco Bezzecchi",
+            "team": "Aprilia Racing",
+            "gap": "+3.660",
+            "points": 13
+          },
+          {
+            "pos": "5",
+            "name": "Jorge Martín",
+            "team": "Aprilia Racing",
+            "gap": "+7.555",
+            "points": 11
+          },
+          {
+            "pos": "6",
+            "name": "Ai Ogura",
+            "team": "Trackhouse Aprilia",
+            "gap": "+10.309",
+            "points": 10
+          },
+          {
+            "pos": "7",
+            "name": "Fermín Aldeguer",
+            "team": "Gresini Ducati",
+            "gap": "+11.687",
+            "points": 9
+          },
+          {
+            "pos": "8",
+            "name": "Enea Bastianini",
+            "team": "Tech3 KTM",
+            "gap": "+16.274",
+            "points": 8
+          },
+          {
+            "pos": "9",
+            "name": "Fabio Di Giannantonio",
+            "team": "VR46 Ducati",
+            "gap": "+18.593",
+            "points": 7
+          },
+          {
+            "pos": "10",
+            "name": "Joan Mir",
+            "team": "Honda HRC",
+            "gap": "+20.308",
+            "points": 6
+          },
+          {
+            "pos": "11",
+            "name": "Pol Espargaró",
+            "team": "Tech3 KTM",
+            "gap": "+23.544",
+            "points": 5
+          },
+          {
+            "pos": "12",
+            "name": "Diogo Moreira",
+            "team": "LCR Honda",
+            "gap": "+24.271",
+            "points": 4
+          },
+          {
+            "pos": "13",
+            "name": "Johann Zarco",
+            "team": "LCR Honda",
+            "gap": "+24.687",
+            "points": 3
+          },
+          {
+            "pos": "14",
+            "name": "Fabio Quartararo",
+            "team": "Yamaha Factory",
+            "gap": "+24.776",
+            "points": 2
+          },
+          {
+            "pos": "15",
+            "name": "Luca Marini",
+            "team": "Honda HRC",
+            "gap": "+28.310",
+            "points": 1
+          },
+          {
+            "pos": "16",
+            "name": "Franco Morbidelli",
+            "team": "VR46 Ducati",
+            "gap": "+33.048",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Brad Binder",
+            "team": "KTM Factory",
+            "gap": "+36.166",
+            "points": 0
+          },
+          {
+            "pos": "18",
+            "name": "Álex Rins",
+            "team": "Yamaha Factory",
+            "gap": "+42.980",
+            "points": 0
+          },
+          {
+            "pos": "19",
+            "name": "Augusto Fernández",
+            "team": "Yamaha Factory",
+            "gap": "+43.320",
+            "points": 0
+          },
+          {
+            "pos": "20",
+            "name": "Jack Miller",
+            "team": "Pramac Yamaha",
+            "gap": "+58.364",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Iker Lecuona",
+            "team": "Ducati Lenovo",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "NP",
+            "name": "Álex Márquez",
+            "team": "Gresini Ducati",
+            "gap": "—",
+            "points": 0,
+            "note": "Ricoverato per malattia, non ha corso"
+          }
+        ]
+      },
       {
         "label": "Sprint",
         "kind": "race",
@@ -898,63 +1073,63 @@
     ],
     "podium": [
       {
-        "name": "Marco Bezzecchi"
+        "name": "Raúl Fernández"
       },
       {
-        "name": "Jorge Martín"
+        "name": "Marc Márquez"
       },
       {
-        "name": "Enea Bastianini"
+        "name": "Pedro Acosta"
       }
     ]
   },
   "videos": [],
   "standings": {
-    "updated": "2026-11-28T18:55:00Z",
-    "after": "dopo la Sprint del GP di Valencia (round 22 di 22)",
+    "updated": "2026-11-29T14:20:00Z",
+    "after": "finale, dopo il GP di Valencia",
     "drivers": [
       {
         "pos": 1,
         "name": "Marc Márquez",
         "team": "Ducati Lenovo",
-        "points": 439,
+        "points": 459,
         "champion": true
       },
       {
         "pos": 2,
         "name": "Marco Bezzecchi",
         "team": "Aprilia Racing",
-        "points": 406
+        "points": 419
       },
       {
         "pos": 3,
         "name": "Jorge Martín",
         "team": "Aprilia Racing",
-        "points": 405
+        "points": 416
       },
       {
         "pos": 4,
         "name": "Pedro Acosta",
         "team": "KTM Factory",
-        "points": 318
+        "points": 334
       },
       {
         "pos": 5,
         "name": "Ai Ogura",
         "team": "Trackhouse Aprilia",
-        "points": 315
+        "points": 325
       },
       {
         "pos": 6,
         "name": "Fabio Di Giannantonio",
         "team": "VR46 Ducati",
-        "points": 303
+        "points": 310
       },
       {
         "pos": 7,
         "name": "Raúl Fernández",
         "team": "Trackhouse Aprilia",
-        "points": 283
+        "points": 308
       },
       {
         "pos": 8,
@@ -972,13 +1147,13 @@
         "pos": 10,
         "name": "Enea Bastianini",
         "team": "Tech3 KTM",
-        "points": 159
+        "points": 167
       },
       {
         "pos": 11,
         "name": "Fermín Aldeguer",
         "team": "Gresini Ducati",
-        "points": 139
+        "points": 148
       },
       {
         "pos": 12,
@@ -990,19 +1165,19 @@
         "pos": 13,
         "name": "Luca Marini",
         "team": "Honda HRC",
-        "points": 124
+        "points": 125
       },
       {
         "pos": 14,
         "name": "Fabio Quartararo",
         "team": "Yamaha Factory",
-        "points": 85
+        "points": 87
       },
       {
         "pos": 15,
         "name": "Diogo Moreira",
         "team": "LCR Honda",
-        "points": 78
+        "points": 82
       },
       {
         "pos": 16,
@@ -1014,19 +1189,19 @@
         "pos": 17,
         "name": "Johann Zarco",
         "team": "LCR Honda",
-        "points": 63
+        "points": 66
       },
       {
         "pos": 18,
-        "name": "Jack Miller",
-        "team": "Pramac Yamaha",
-        "points": 34
+        "name": "Joan Mir",
+        "team": "Honda HRC",
+        "points": 39
       },
       {
         "pos": 19,
-        "name": "Joan Mir",
-        "team": "Honda HRC",
-        "points": 33
+        "name": "Jack Miller",
+        "team": "Pramac Yamaha",
+        "points": 34
       },
       {
         "pos": 20,
@@ -1054,14 +1229,14 @@
       },
       {
         "pos": 24,
-        "name": "Augusto Fernández",
-        "team": "Pramac Yamaha",
-        "points": 6
+        "name": "Pol Espargaró",
+        "team": "Tech3 KTM",
+        "points": 11
       },
       {
         "pos": 25,
-        "name": "Pol Espargaró",
-        "team": "Tech3 KTM",
+        "name": "Augusto Fernández",
+        "team": "Pramac Yamaha",
         "points": 6
       },
       {
@@ -1117,62 +1292,62 @@
       {
         "pos": 1,
         "team": "Aprilia Racing",
-        "points": 811,
+        "points": 835,
         "drivers": "Martín · Bezzecchi",
         "champion": true
       },
       {
         "pos": 2,
         "team": "Ducati Lenovo",
-        "points": 619,
+        "points": 639,
         "drivers": "Márquez · Bagnaia"
       },
       {
         "pos": 3,
         "team": "Trackhouse Aprilia",
-        "points": 598,
+        "points": 633,
         "drivers": "Ogura · Fernández"
       },
       {
         "pos": 4,
         "team": "KTM Factory",
-        "points": 447,
+        "points": 463,
         "drivers": "Acosta · Binder"
       },
       {
         "pos": 5,
         "team": "VR46 Ducati",
-        "points": 374,
+        "points": 381,
         "drivers": "Di Giannantonio · Morbidelli"
       },
       {
         "pos": 6,
         "team": "Gresini Ducati",
-        "points": 365,
+        "points": 374,
         "drivers": "Márquez · Aldeguer"
       },
       {
         "pos": 7,
         "team": "Tech3 KTM",
-        "points": 182,
+        "points": 195,
         "drivers": "Bastianini · Viñales"
       },
       {
         "pos": 8,
         "team": "Honda HRC",
-        "points": 165,
+        "points": 172,
         "drivers": "Marini · Mir"
       },
       {
         "pos": 9,
         "team": "LCR Honda",
-        "points": 141,
+        "points": 148,
         "drivers": "Zarco · Moreira"
       },
       {
         "pos": 10,
         "team": "Yamaha Factory",
-        "points": 116,
+        "points": 118,
         "drivers": "Quartararo · Rins"
       },
       {
@@ -1380,7 +1555,9 @@
         "name": "GP di Valencia",
         "circuit": "Valencia",
         "date": "2026-11-29",
-        "sprintWinner": "Marco Bezzecchi"
+        "sprintWinner": "Marco Bezzecchi",
+        "winner": "Raúl Fernández",
+        "team": "Trackhouse Aprilia"
       }
     ]
   }

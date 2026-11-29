@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-11-29-lusail-feature-dunne",
+      "title": "Lusail, Dunne vince la Feature e passa in testa al campionato",
+      "summary": "Alex Dunne della Rodin Motorsport si impone nella Feature Race del Qatar e si porta al comando della classifica a una settimana dal gran finale di Abu Dhabi. Giornata sfortunata per Gabriele Minì.",
+      "tag": "Gare",
+      "source": "LiveGP",
+      "url": "https://www.livegp.it/velocita/f2-lusail-dunne-vince-la-feature-e-guida-la-classifica-mini-sforunato",
+      "published": "2026-11-29T13:15:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-28-lusail-sprint-stenshorne",
       "title": "F2 a Lusail, Stenshorne domina la Sprint: Dürksen secondo, Minì settimo",
       "summary": "Martinius Stenshorne vince la Sprint Race del Qatar precedendo Joshua Dürksen, mentre Gabriele Minì chiude in settima posizione. Rafael Câmara conserva la testa del campionato alla vigilia della Feature di domenica.",
@@ -175,12 +185,14 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T11:05:00Z",
+    "updated": "2026-11-29T14:20:00Z",
     "nextGp": {
-      "name": "Round 13 · Qatar",
-      "circuit": "Lusail",
-      "date": "2026-11-29T12:00:00Z",
-      "label": "Feature Race"
+      "name": "Round 14 · Abu Dhabi",
+      "circuit": "Yas Marina",
+      "date": "2026-12-05T23:00:00Z",
+      "dateOnly": true,
+      "label": "Feature Race",
+      "note": "Ultimo round della stagione"
     }
   },
   "weekend": {
@@ -1061,7 +1073,7 @@
   },
   "calendar": {
     "season": 2026,
-    "updated": "2026-11-02T16:30:00Z",
+    "updated": "2026-11-29T14:20:00Z",
     "rounds": [
       {
         "round": 1,
@@ -1180,7 +1192,9 @@
         "name": "Lusail (Qatar)",
         "circuit": "Lusail",
         "date": "2026-11-29",
-        "sprintWinner": "Martinius Stenshorne"
+        "sprintWinner": "Martinius Stenshorne",
+        "winner": "Alex Dunne",
+        "team": "Rodin Motorsport"
       },
       {
         "round": 14,

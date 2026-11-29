@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-11-29-gonzalez-campione-moto2",
+      "title": "Manuel González campione del mondo Moto2 per 2,5 punti su Guevara",
+      "summary": "A Valencia lo spagnolo dell'Intact GP chiude quinto e difende il vantaggio su Guevara, quarto: è il finale di campionato più tirato nella storia della Moto2. La gara va al compagno Senna Agius.",
+      "tag": "Mondiale",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/11/29/moto2/gonzalez-crowned-moto2-world-champion-in-valencia-agius-wins-ahead-of-escrig-guevara-finishes-4th.html",
+      "published": "2026-11-29T12:10:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-28-valencia-agius-pole-gonzalez-decimo",
       "title": "Moto2, pole e record per Agius a Valencia: Guevara in prima fila, Gonzalez solo decimo",
       "summary": "Senna Agius conquista la sua seconda pole di fila davanti a Holgado e Guevara. Il leader del Mondiale Manuel Gonzalez partirà decimo e dovrà difendere 4,5 punti di vantaggio proprio su Guevara.",
@@ -152,14 +162,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T11:05:00Z",
-    "nextGp": {
-      "name": "GP di Valencia",
-      "circuit": "Circuit Ricardo Tormo, Valencia",
-      "date": "2026-11-29T11:15:00Z",
-      "label": "Gara",
-      "note": "Ultimo round: González e Guevara si giocano il titolo, separati da pochi punti"
-    }
+    "updated": "2026-11-29T14:20:00Z"
   },
   "weekend": {
     "gp": "GP di Valencia",
@@ -213,9 +216,212 @@
   "results": {
     "gp": "GP di Valencia",
     "round": 22,
-    "updated": "2026-11-28T18:55:00Z",
-    "summary": "Senna Agius conquista la pole dell'ultimo GP con il nuovo record della pista, davanti a Daniel Holgado e a Izan Guevara, che dalla prima fila insegue il titolo. Il leader del Mondiale Manuel González scatterà solo decimo con 4,5 punti da difendere. Celestino Vietti, 13°, è stato penalizzato di tre posizioni in griglia.",
+    "updated": "2026-11-29T14:20:00Z",
+    "summary": "Manuel González è il campione del mondo Moto2 2026: a Valencia gli basta il quinto posto per chiudere con 2,5 punti di margine su Izan Guevara, quarto al traguardo, nella lotta per il titolo più serrata della storia della categoria. La gara la vince Senna Agius, compagno di squadra di González all'Intact GP, davanti ad Álex Escrig e Collin Veijer. José Antonio Rueda si prende il titolo di miglior esordiente.",
     "tabs": [
+      {
+        "label": "Gara",
+        "kind": "race",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Senna Agius",
+            "team": "Intact GP · Kalex",
+            "gap": "22 giri · 34'09.493",
+            "points": 25
+          },
+          {
+            "pos": "2",
+            "name": "Álex Escrig",
+            "team": "Klint · Forward",
+            "gap": "+2.157",
+            "points": 20
+          },
+          {
+            "pos": "3",
+            "name": "Collin Veijer",
+            "team": "KTM Ajo · Kalex",
+            "gap": "+4.908",
+            "points": 16
+          },
+          {
+            "pos": "4",
+            "name": "Izan Guevara",
+            "team": "Pramac · Boscoscuro",
+            "gap": "+5.338",
+            "points": 13
+          },
+          {
+            "pos": "5",
+            "name": "Manuel González",
+            "team": "Intact GP · Kalex",
+            "gap": "+6.859",
+            "points": 11,
+            "note": "Campione del mondo"
+          },
+          {
+            "pos": "6",
+            "name": "Luca Lunetta",
+            "team": "SpeedRS · Boscoscuro",
+            "gap": "+9.054",
+            "points": 10
+          },
+          {
+            "pos": "7",
+            "name": "José Antonio Rueda",
+            "team": "KTM Ajo · Kalex",
+            "gap": "+9.077",
+            "points": 9
+          },
+          {
+            "pos": "8",
+            "name": "Adrián Huertas",
+            "team": "Italtrans · Kalex",
+            "gap": "+9.666",
+            "points": 8
+          },
+          {
+            "pos": "9",
+            "name": "Celestino Vietti",
+            "team": "SpeedRS · Boscoscuro",
+            "gap": "+10.388",
+            "points": 7
+          },
+          {
+            "pos": "10",
+            "name": "Daniel Muñoz",
+            "team": "Italtrans · Kalex",
+            "gap": "+12.622",
+            "points": 6
+          },
+          {
+            "pos": "11",
+            "name": "Filip Salač",
+            "team": "American Racing · Kalex",
+            "gap": "+14.062",
+            "points": 5
+          },
+          {
+            "pos": "12",
+            "name": "Barry Baltus",
+            "team": "Fantic · Kalex",
+            "gap": "+15.771",
+            "points": 4
+          },
+          {
+            "pos": "13",
+            "name": "Tony Arbolino",
+            "team": "Fantic · Kalex",
+            "gap": "+17.436",
+            "points": 3
+          },
+          {
+            "pos": "14",
+            "name": "Deniz Öncü",
+            "team": "Marc VDS · Boscoscuro",
+            "gap": "+18.305",
+            "points": 2
+          },
+          {
+            "pos": "15",
+            "name": "Ángel Piqueras",
+            "team": "MSI · Kalex",
+            "gap": "+20.893",
+            "points": 1
+          },
+          {
+            "pos": "16",
+            "name": "Arón Canet",
+            "team": "Marc VDS · Boscoscuro",
+            "gap": "+21.703",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Zonta van den Goorbergh",
+            "team": "RW Racing · Kalex",
+            "gap": "+21.767",
+            "points": 0
+          },
+          {
+            "pos": "18",
+            "name": "Mario Aji",
+            "team": "Honda Team Asia · Kalex",
+            "gap": "+27.291",
+            "points": 0
+          },
+          {
+            "pos": "19",
+            "name": "Ayumu Sasaki",
+            "team": "RW Racing · Kalex",
+            "gap": "+27.804",
+            "points": 0
+          },
+          {
+            "pos": "20",
+            "name": "Matteo Ferrari",
+            "team": "Gresini · Kalex",
+            "gap": "+44.959",
+            "points": 0
+          },
+          {
+            "pos": "21",
+            "name": "Alberto Ferrández",
+            "team": "Pramac · Boscoscuro",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Joe Roberts",
+            "team": "American Racing · Kalex",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Xabi Zurutuza",
+            "team": "Klint · Forward",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Daniel Holgado",
+            "team": "Aspar · Kalex",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Iván Ortolá",
+            "team": "MSI · Kalex",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Alonso López",
+            "team": "Gresini · Kalex",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "David Alonso",
+            "team": "Aspar · Kalex",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Taiyo Furusato",
+            "team": "Honda Team Asia · Kalex",
+            "gap": "—",
+            "points": 0
+          }
+        ]
+      },
       {
         "label": "Qualifiche",
         "kind": "quali",
@@ -402,24 +608,36 @@
           }
         ]
       }
+    ],
+    "podium": [
+      {
+        "name": "Senna Agius"
+      },
+      {
+        "name": "Álex Escrig"
+      },
+      {
+        "name": "Collin Veijer"
+      }
     ]
   },
   "videos": [],
   "standings": {
-    "updated": "2026-11-23T08:10:00Z",
-    "after": "dopo il GP del Portogallo",
+    "updated": "2026-11-29T14:20:00Z",
+    "after": "finale, dopo il GP di Valencia",
     "drivers": [
       {
         "pos": 1,
         "name": "Manuel González",
         "team": "Intact GP · Kalex",
-        "points": 286.5
+        "points": 297.5,
+        "champion": true
       },
       {
         "pos": 2,
         "name": "Izan Guevara",
         "team": "Pramac · Boscoscuro",
-        "points": 282
+        "points": 295
       },
       {
         "pos": 3,
@@ -443,13 +661,13 @@
         "pos": 6,
         "name": "Senna Agius",
         "team": "Intact GP · Kalex",
-        "points": 191
+        "points": 216
       },
       {
         "pos": 7,
         "name": "Filip Salač",
         "team": "American Racing · Kalex",
-        "points": 162
+        "points": 167
       },
       {
         "pos": 8,
@@ -461,55 +679,55 @@
         "pos": 9,
         "name": "Celestino Vietti",
         "team": "SpeedRS · Boscoscuro",
-        "points": 146
+        "points": 153
       },
       {
         "pos": 10,
         "name": "Daniel Muñoz",
         "team": "Italtrans · Kalex",
-        "points": 122
+        "points": 128
       },
       {
         "pos": 11,
         "name": "Collin Veijer",
         "team": "KTM Ajo · Kalex",
-        "points": 96.5
+        "points": 112.5
       },
       {
         "pos": 12,
         "name": "Álex Escrig",
         "team": "Klint · Forward",
-        "points": 90
+        "points": 110
       },
       {
         "pos": 13,
         "name": "Tony Arbolino",
         "team": "Fantic · Kalex",
-        "points": 82.5
+        "points": 85.5
       },
       {
         "pos": 14,
         "name": "Adrián Huertas",
         "team": "Italtrans · Kalex",
-        "points": 64
+        "points": 72
       },
       {
         "pos": 15,
         "name": "Barry Baltus",
         "team": "Fantic · Kalex",
-        "points": 61
+        "points": 65
       },
       {
         "pos": 16,
         "name": "José Antonio Rueda",
         "team": "KTM Ajo · Kalex",
-        "points": 56
+        "points": 65
       },
       {
         "pos": 17,
         "name": "Deniz Öncü",
         "team": "Marc VDS · Boscoscuro",
-        "points": 47.5
+        "points": 49.5
       },
       {
         "pos": 18,
@@ -521,7 +739,7 @@
         "pos": 19,
         "name": "Luca Lunetta",
         "team": "SpeedRS · Boscoscuro",
-        "points": 27
+        "points": 37
       },
       {
         "pos": 20,
@@ -533,7 +751,7 @@
         "pos": 21,
         "name": "Ángel Piqueras",
         "team": "MSI · Kalex",
-        "points": 24
+        "points": 25
       },
       {
         "pos": 22,
@@ -624,7 +842,7 @@
       {
         "pos": 1,
         "team": "Intact GP · Kalex",
-        "points": 477.5,
+        "points": 513.5,
         "drivers": "González, Agius"
       },
       {
@@ -636,61 +854,61 @@
       {
         "pos": 3,
         "team": "Pramac · Boscoscuro",
-        "points": 302.5,
+        "points": 315.5,
         "drivers": "Guevara, Ferrández"
       },
       {
         "pos": 4,
         "team": "MSI · Kalex",
-        "points": 254.5,
+        "points": 255.5,
         "drivers": "Ortolá, Piqueras"
       },
       {
         "pos": 5,
         "team": "American Racing · Kalex",
-        "points": 209,
+        "points": 214,
         "drivers": "Salač, Roberts"
       },
       {
         "pos": 6,
         "team": "Italtrans · Kalex",
-        "points": 186,
+        "points": 200,
         "drivers": "Muñoz, Huertas"
       },
       {
         "pos": 7,
         "team": "SpeedRS · Boscoscuro",
-        "points": 173,
+        "points": 190,
         "drivers": "Vietti, Lunetta"
       },
       {
         "pos": 8,
+        "team": "KTM Ajo · Kalex",
+        "points": 177.5,
+        "drivers": "Veijer, Rueda"
+      },
+      {
+        "pos": 9,
         "team": "Gresini · Kalex",
         "points": 165.5,
         "drivers": "López, García"
       },
       {
-        "pos": 9,
-        "team": "KTM Ajo · Kalex",
-        "points": 152.5,
-        "drivers": "Veijer, Rueda"
-      },
-      {
         "pos": 10,
         "team": "Fantic · Kalex",
-        "points": 143.5,
+        "points": 150.5,
         "drivers": "Arbolino, Baltus"
       },
       {
         "pos": 11,
         "team": "Klint · Forward",
-        "points": 91,
+        "points": 111,
         "drivers": "Escrig, Zurutuza"
       },
       {
         "pos": 12,
         "team": "Marc VDS · Boscoscuro",
-        "points": 67,
+        "points": 69,
         "drivers": "Öncü, Canet"
       },
       {
@@ -882,7 +1100,9 @@
         "round": 22,
         "name": "GP di Valencia",
         "circuit": "Ricardo Tormo",
-        "date": "2026-11-29"
+        "date": "2026-11-29",
+        "winner": "Senna Agius",
+        "team": "Intact GP · Kalex"
       }
     ]
   }
