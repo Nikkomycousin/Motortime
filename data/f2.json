@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-11-29-slater-penalita-feature",
+      "title": "Lusail, Slater penalizzato dopo la Feature: pit stop obbligatorio all'ultimo giro",
+      "summary": "I commissari hanno punito Freddie Slater (Invicta) per aver effettuato la sosta obbligatoria nell'ultimo giro, vietato dal regolamento: la penalità, convertita in 30 secondi, lo fa scivolare in 20ª posizione.",
+      "tag": "Gare",
+      "source": "fiaformula2.com",
+      "url": "https://www.fiaformula2.com/en/latest/article/slater-penalised-following-lusail-feature-race.4ytpsxA87urMzhEdS7CPe8",
+      "published": "2026-11-29T15:30:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-29-lusail-feature-dunne",
       "title": "Lusail, Dunne vince la Feature e passa in testa al campionato",
       "summary": "Alex Dunne della Rodin Motorsport si impone nella Feature Race del Qatar e si porta al comando della classifica a una settimana dal gran finale di Abu Dhabi. Giornata sfortunata per Gabriele Minì.",
@@ -185,7 +195,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T19:20:00Z",
+    "updated": "2026-11-29T21:05:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",
@@ -363,6 +373,27 @@
             "team": "Rodin Motorsport",
             "gap": "+16.017s",
             "points": 4
+          },
+          {
+            "pos": "6",
+            "name": "Oliver Goethe",
+            "team": "MP Motorsport",
+            "gap": "",
+            "points": 3
+          },
+          {
+            "pos": "7",
+            "name": "Gabriele Minì",
+            "team": "MP Motorsport",
+            "gap": "",
+            "points": 2
+          },
+          {
+            "pos": "8",
+            "name": "Rafael Villagómez",
+            "team": "Van Amersfoort Racing",
+            "gap": "",
+            "points": 1
           }
         ]
       }
