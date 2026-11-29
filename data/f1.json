@@ -1,6 +1,46 @@
 {
   "news": [
     {
+      "id": "2026-11-29-qatar-antonelli-vince",
+      "title": "Antonelli domina in Qatar: doppietta Mercedes con Russell secondo",
+      "summary": "Il campione del mondo vince a Lusail con oltre mezzo minuto di vantaggio sul compagno, frenato da detriti raccolti nei primi giri. Terzo Piastri.",
+      "tag": "Gare",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
+      "published": "2026-11-29T17:40:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-11-29-qatar-russell-detriti",
+      "title": "Russell, la pole sfuma per un cartello distrutto finito sulla Mercedes",
+      "summary": "Partito davanti a tutti, l'inglese ha raccolto pezzi di un segnale in polistirolo nelle prime fasi e ha dovuto accontentarsi del secondo posto.",
+      "tag": "Mercedes",
+      "source": "Mercedes-AMG F1",
+      "url": "https://www.mercedesamgf1.com/reports/race-report-eventful-sunday-in-doha",
+      "published": "2026-11-29T18:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-11-29-qatar-ferrari-gara",
+      "title": "Ferrari sesta e settima a Lusail: Hamilton precede Leclerc",
+      "summary": "Le rosse rimontano dalla quarta e quinta fila ma restano lontane dal podio, a circa un minuto dal vincitore.",
+      "tag": "Ferrari",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
+      "published": "2026-11-29T18:10:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-11-29-qatar-costruttori-pari",
+      "title": "Red Bull e McLaren a pari punti per il terzo posto tra i costruttori",
+      "summary": "Dopo Lusail le due squadre sono appaiate a 456 punti: tutto si decide ad Abu Dhabi, con Verstappen ormai sicuro del secondo posto tra i piloti.",
+      "tag": "Mondiale",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/2026-f1-qatar-grand-prix-results",
+      "published": "2026-11-29T18:20:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-28-qatar-ferrari-quali",
       "title": "Ferrari in quarta fila e oltre: Leclerc 7°, Hamilton 9° a Lusail",
       "summary": "Le rosse non vanno oltre la settima e la nona posizione nelle qualifiche del Qatar, separate dalla Racing Bulls di Lindblad.",
@@ -1064,50 +1104,15 @@
       "source": "Fanpage.it",
       "url": "https://fanpage.it/sport/motori/kimi-antonelli-non-ha-ancora-avuto-il-trofeo-di-campione-f1-per-tenerlo-dovra-pagare-35mila-euro",
       "published": "2026-11-04T06:24:00Z"
-    },
-    {
-      "id": "2026-11-04-brundle-avverte-ferrari",
-      "title": "Brundle avverte la Ferrari: lo scontro Hamilton-Leclerc si ripeterà",
-      "summary": "Secondo Martin Brundle il duello interno visto al via in Messico, costato a Leclerc una penalità e alla Ferrari la vittoria, è destinato a ripresentarsi. Il commentatore invita il team a gestire la rivalità prima del Brasile.",
-      "tag": "Ferrari",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/martin-brundle-hands-ferrari-ominous-warning-as-hamilton-and-leclerc-feud-ignites",
-      "published": "2026-11-04T05:30:00Z"
-    },
-    {
-      "id": "2026-11-03-wolff-sponsor-antonelli",
-      "title": "Wolff: due sponsor lasciarono la Mercedes per la promozione di Antonelli",
-      "summary": "Il team principal rivela che due partner si sfilarono, poco convinti che il giovane italiano fosse pronto a sostituire Hamilton. La squadra si fidò dei propri dati e la scommessa ha portato al titolo mondiale 2026.",
-      "tag": "Mercedes",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/f1-today-haas-confirms-camara-debut-verstappen-blasts-fia-and-mercedes-reveals-antonelli-gamble/",
-      "published": "2026-11-03T22:30:00Z"
-    },
-    {
-      "id": "2026-11-03-camara-debutto-haas",
-      "title": "Câmara debutta in F1 a Interlagos con la Haas, Ocon fuori fino a fine anno",
-      "summary": "La Haas anticipa l'esordio del leader della F2 nel GP di casa, accanto a Bearman. Ocon non tornerà al volante in questa stagione; Hirakawa, che lo aveva sostituito in Messico, è impegnato nel WEC a Monza.",
-      "tag": "Mercato",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/f2-racer-camara-to-make-f1-debut-at-sao-paulo-grand-prix-as-haas-confirm-ocon-will-not-return.12Qa0tpaMZ9kgnEuGJBKFp",
-      "published": "2026-11-03T20:30:00Z"
-    },
-    {
-      "id": "2026-11-03-pirelli-mescole-brasile",
-      "title": "Interlagos, Pirelli sceglie gomme più morbide: C3, C4 e C5",
-      "summary": "Per il GP del Brasile Pirelli porta una gamma un gradino più morbida rispetto al 2025. Due tratti di asfalto rifatto tra le curve 3-5 e 8-9 potrebbero cambiare il degrado sui long run, e senza Sprint i team avranno tre libere per studiarlo.",
-      "tag": "Gare",
-      "source": "Coffee Corner Motorsport",
-      "url": "https://coffeecornermotorsport.com/brazil-grand-prix-2026-tyre-preview/",
-      "published": "2026-11-03T18:40:00Z"
     }
   ],
   "info": {
-    "updated": "2026-11-29T14:20:00Z",
+    "updated": "2026-11-29T19:20:00Z",
     "nextGp": {
-      "name": "GP del Qatar",
-      "circuit": "Lusail International Circuit",
-      "date": "2026-11-29T16:00:00Z",
+      "name": "GP di Abu Dhabi",
+      "circuit": "Yas Marina Circuit",
+      "date": "2026-12-05T23:00:00Z",
+      "dateOnly": true,
       "label": "Gara"
     }
   },
@@ -1162,9 +1167,169 @@
   "results": {
     "gp": "GP del Qatar",
     "round": 22,
-    "updated": "2026-11-28T20:55:00Z",
-    "summary": "George Russell conquista la pole del GP del Qatar con 1:21.695, firmato nel primo tentativo della Q3, e precede di 128 millesimi il compagno Kimi Antonelli: prima fila tutta Mercedes. Seconda fila McLaren con Norris e Piastri, poi Hadjar che si mette davanti a Verstappen. Le Ferrari partono 7ª (Leclerc) e 9ª (Hamilton), mentre Williams, Aston Martin e Cadillac occupano le ultime sei posizioni.",
+    "updated": "2026-11-29T19:20:00Z",
+    "summary": "Kimi Antonelli vince il GP del Qatar con oltre 31 secondi di margine e firma la doppietta Mercedes davanti a George Russell, partito dalla pole ma rallentato da detriti di un cartello in polistirolo finiti sulla vettura nei primi giri. Oscar Piastri completa il podio davanti a Verstappen e Norris, mentre le Ferrari chiudono sesta (Hamilton) e settima (Leclerc). Lawson e Bortoleto prendono gli ultimi punti; fuori Lindblad e tutte e due le Aston Martin.",
     "tabs": [
+      {
+        "label": "Gara",
+        "kind": "race",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "gap": "57 giri",
+            "points": 25
+          },
+          {
+            "pos": "2",
+            "name": "George Russell",
+            "team": "Mercedes",
+            "gap": "+31.4s",
+            "points": 18
+          },
+          {
+            "pos": "3",
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "gap": "+33.0s",
+            "points": 15
+          },
+          {
+            "pos": "4",
+            "name": "Max Verstappen",
+            "team": "Red Bull",
+            "gap": "+34.2s",
+            "points": 12
+          },
+          {
+            "pos": "5",
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "gap": "+39.1s",
+            "points": 10
+          },
+          {
+            "pos": "6",
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "gap": "+57.5s",
+            "points": 8
+          },
+          {
+            "pos": "7",
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "gap": "+58.0s",
+            "points": 6
+          },
+          {
+            "pos": "8",
+            "name": "Isack Hadjar",
+            "team": "Red Bull",
+            "gap": "+59.3s",
+            "points": 4
+          },
+          {
+            "pos": "9",
+            "name": "Liam Lawson",
+            "team": "Racing Bulls",
+            "gap": "+1 giro",
+            "points": 2
+          },
+          {
+            "pos": "10",
+            "name": "Gabriel Bortoleto",
+            "team": "Audi",
+            "gap": "+1 giro",
+            "points": 1
+          },
+          {
+            "pos": "11",
+            "name": "Oliver Bearman",
+            "team": "Haas",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "12",
+            "name": "Nico Hülkenberg",
+            "team": "Audi",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "13",
+            "name": "Franco Colapinto",
+            "team": "Alpine",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "14",
+            "name": "Pierre Gasly",
+            "team": "Alpine",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "15",
+            "name": "Carlos Sainz",
+            "team": "Williams",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "16",
+            "name": "Rafael Câmara",
+            "team": "Haas",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Alexander Albon",
+            "team": "Williams",
+            "gap": "+2 giri",
+            "points": 0
+          },
+          {
+            "pos": "18",
+            "name": "Sergio Pérez",
+            "team": "Cadillac",
+            "gap": "+2 giri",
+            "points": 0
+          },
+          {
+            "pos": "19",
+            "name": "Valtteri Bottas",
+            "team": "Cadillac",
+            "gap": "+3 giri",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "gap": "Ritirato",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Lance Stroll",
+            "team": "Aston Martin",
+            "gap": "Ritirato",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Arvid Lindblad",
+            "team": "Racing Bulls",
+            "gap": "Ritirato",
+            "points": 0
+          }
+        ]
+      },
       {
         "label": "Qualifiche",
         "kind": "quali",
@@ -1307,6 +1472,17 @@
           }
         ]
       }
+    ],
+    "podium": [
+      {
+        "name": "Kimi Antonelli"
+      },
+      {
+        "name": "George Russell"
+      },
+      {
+        "name": "Oscar Piastri"
+      }
     ]
   },
   "videos": [
@@ -1339,63 +1515,63 @@
     }
   ],
   "standings": {
-    "updated": "2026-11-22T08:05:00Z",
-    "after": "dopo il GP di Las Vegas",
+    "updated": "2026-11-29T19:20:00Z",
+    "after": "dopo il GP del Qatar",
     "drivers": [
       {
         "pos": 1,
         "name": "Kimi Antonelli",
         "team": "Mercedes",
-        "points": 402,
+        "points": 427,
         "champion": true
       },
       {
         "pos": 2,
         "name": "Max Verstappen",
         "team": "Red Bull",
-        "points": 304
+        "points": 316
       },
       {
         "pos": 3,
-        "name": "Lewis Hamilton",
-        "team": "Ferrari",
-        "points": 267
+        "name": "George Russell",
+        "team": "Mercedes",
+        "points": 282
       },
       {
         "pos": 4,
-        "name": "George Russell",
-        "team": "Mercedes",
-        "points": 264
+        "name": "Lewis Hamilton",
+        "team": "Ferrari",
+        "points": 275
       },
       {
         "pos": 5,
         "name": "Lando Norris",
         "team": "McLaren",
-        "points": 264
+        "points": 274
       },
       {
         "pos": 6,
         "name": "Charles Leclerc",
         "team": "Ferrari",
-        "points": 250
+        "points": 256
       },
       {
         "pos": 7,
         "name": "Oscar Piastri",
         "team": "McLaren",
-        "points": 167
+        "points": 182
       },
       {
         "pos": 8,
         "name": "Isack Hadjar",
         "team": "Red Bull",
-        "points": 122
+        "points": 126
       },
       {
         "pos": 9,
         "name": "Liam Lawson",
         "team": "Racing Bulls",
-        "points": 89
+        "points": 91
       },
       {
         "pos": 10,
@@ -1425,7 +1601,7 @@
         "pos": 14,
         "name": "Gabriel Bortoleto",
         "team": "Audi",
-        "points": 14
+        "points": 15
       },
       {
         "pos": 15,
@@ -1498,32 +1674,32 @@
       {
         "pos": 1,
         "team": "Mercedes",
-        "points": 666,
+        "points": 709,
         "drivers": "Antonelli · Russell",
         "champion": true
       },
       {
         "pos": 2,
         "team": "Ferrari",
-        "points": 517,
+        "points": 531,
         "drivers": "Hamilton · Leclerc"
       },
       {
         "pos": 3,
         "team": "Red Bull",
-        "points": 440,
+        "points": 456,
         "drivers": "Verstappen · Hadjar"
       },
       {
         "pos": 4,
         "team": "McLaren",
-        "points": 431,
+        "points": 456,
         "drivers": "Norris · Piastri"
       },
       {
         "pos": 5,
         "team": "Racing Bulls",
-        "points": 114,
+        "points": 116,
         "drivers": "Lawson · Lindblad"
       },
       {
@@ -1541,7 +1717,7 @@
       {
         "pos": 8,
         "team": "Audi",
-        "points": 28,
+        "points": 29,
         "drivers": "Bortoleto · Hülkenberg"
       },
       {
@@ -1566,7 +1742,7 @@
   },
   "calendar": {
     "season": 2026,
-    "updated": "2026-11-22T08:05:00Z",
+    "updated": "2026-11-29T19:20:00Z",
     "rounds": [
       {
         "round": 1,
@@ -1740,7 +1916,9 @@
         "round": 22,
         "name": "GP del Qatar",
         "circuit": "Lusail",
-        "date": "2026-11-29"
+        "date": "2026-11-29",
+        "winner": "Kimi Antonelli",
+        "team": "Mercedes"
       },
       {
         "round": 23,
@@ -1751,8 +1929,8 @@
     ]
   },
   "h2h": {
-    "after": "dopo le qualifiche del GP del Qatar",
-    "updated": "2026-11-28T20:55:00Z",
+    "after": "dopo il GP del Qatar",
+    "updated": "2026-11-29T19:20:00Z",
     "source": "Sky Sports",
     "pairs": [
       {
@@ -1765,7 +1943,7 @@
         ],
         "race": [
           6,
-          15
+          16
         ]
       },
       {
@@ -1778,7 +1956,7 @@
         ],
         "race": [
           10,
-          11
+          12
         ]
       },
       {
@@ -1791,7 +1969,7 @@
         ],
         "race": [
           13,
-          8
+          9
         ]
       },
       {
@@ -1803,7 +1981,7 @@
           6
         ],
         "race": [
-          15,
+          16,
           3
         ],
         "extra": "Con Lawson (Olanda, Italia, Spagna): Verstappen 3-0 in qualifica, 2-1 in gara"
@@ -1817,7 +1995,7 @@
           9
         ],
         "race": [
-          14,
+          15,
           4
         ],
         "extra": "Con Tsunoda (Olanda, Italia, Spagna): Lindblad 3-0 in qualifica, 2-1 in gara"
@@ -1832,7 +2010,7 @@
         ],
         "race": [
           11,
-          9
+          10
         ]
       },
       {
@@ -1847,7 +2025,7 @@
           10,
           7
         ],
-        "extra": "Con Hirakawa (Messico): Bearman 1-0 in qualifica, 1-0 in gara, 0-1 in gara · Con Câmara (Brasile, Las Vegas, Qatar): Bearman 2-1 in qualifica, 2-0 in gara"
+        "extra": "Con Hirakawa (Messico): Bearman 1-0 in qualifica, 1-0 in gara, 0-1 in gara · Con Câmara (Brasile, Las Vegas, Qatar): Bearman 2-1 in qualifica, 3-0 in gara"
       },
       {
         "team": "Audi",
@@ -1859,7 +2037,7 @@
         ],
         "race": [
           12,
-          9
+          10
         ]
       },
       {
@@ -1872,7 +2050,7 @@
         ],
         "race": [
           9,
-          12
+          13
         ]
       },
       {
@@ -1897,7 +2075,7 @@
           10
         ],
         "race": [
-          13,
+          14,
           5
         ]
       }

@@ -185,7 +185,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-29T14:20:00Z",
+    "updated": "2026-11-29T19:20:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",
@@ -232,319 +232,96 @@
     ]
   },
   "results": {
-    "gp": "Baku (Azerbaigian)",
-    "round": 12,
-    "updated": "2026-09-26T14:00:00Z",
-    "summary": "Weekend extra-large con tre gare. Beganovic vince la Sprint, dove Câmara resta fuori dai punti. Nella prima Feature Dunne domina mentre un maxi incidente al giro 11 elimina sette piloti, tra cui Tsolov; Câmara passa León sul traguardo e si prende la testa del campionato. Nella seconda Feature Dunne taglia il traguardo per primo ma una penalità di 5 secondi consegna la vittoria a Câmara, ora a +7 su Tsolov.",
+    "gp": "Lusail (Qatar)",
+    "round": 13,
+    "updated": "2026-11-29T19:20:00Z",
+    "summary": "Alex Dunne vince la Feature Race di Lusail, interrotta da una bandiera rossa dopo l'uscita di Villagómez all'ultima curva e chiusa a tempo, e passa in testa al campionato con 6 punti su Tsolov, solo sesto. Sul podio salgono Noel León e Oliver Goethe; Minì, partito secondo, chiude quinto dietro a Miyata. Nella Sprint di sabato aveva dominato Martinius Stenshorne, firmando la doppietta Rodin del weekend. Il titolo si decide ad Abu Dhabi.",
     "podium": [
       {
-        "name": "Rafael Câmara"
-      },
-      {
-        "name": "Nikola Tsolov"
-      },
-      {
         "name": "Alex Dunne"
+      },
+      {
+        "name": "Noel León"
+      },
+      {
+        "name": "Oliver Goethe"
       }
     ],
     "tabs": [
       {
-        "label": "Feature 2",
+        "label": "Feature",
         "kind": "race",
         "rows": [
           {
             "pos": "1",
-            "name": "Rafael Câmara",
-            "team": "Invicta Racing",
-            "gap": "59:57.958",
-            "points": 25
+            "name": "Alex Dunne",
+            "team": "Rodin Motorsport",
+            "gap": "",
+            "points": 26,
+            "note": "Giro più veloce (+1)"
           },
           {
             "pos": "2",
-            "name": "Nikola Tsolov",
-            "team": "Campos Racing",
-            "gap": "+0.747",
-            "points": 19,
-            "note": "giro veloce"
-          },
-          {
-            "pos": "3",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "gap": "+4.310",
-            "points": 15,
-            "note": "5s di penalità"
-          },
-          {
-            "pos": "4",
-            "name": "Martinius Stenshorne",
-            "team": "Rodin Motorsport",
-            "gap": "+5.856",
-            "points": 14,
-            "note": "pole"
-          },
-          {
-            "pos": "5",
-            "name": "Laurens van Hoepen",
-            "team": "Trident",
-            "gap": "+13.521",
-            "points": 10
-          },
-          {
-            "pos": "6",
-            "name": "Mari Boya",
-            "team": "Prema Racing",
-            "gap": "+13.890",
-            "points": 8
-          },
-          {
-            "pos": "7",
-            "name": "Dino Beganovic",
-            "team": "DAMS Lucas Oil",
-            "gap": "+15.552",
-            "points": 6
-          },
-          {
-            "pos": "8",
             "name": "Noel León",
             "team": "Campos Racing",
-            "gap": "+17.285",
-            "points": 4
-          },
-          {
-            "pos": "9",
-            "name": "Gabriele Minì",
-            "team": "MP Motorsport",
-            "gap": "+24.073",
-            "points": 2
-          },
-          {
-            "pos": "10",
-            "name": "Roman Bilinski",
-            "team": "DAMS Lucas Oil",
-            "gap": "+24.415",
-            "points": 1
-          },
-          {
-            "pos": "11",
-            "name": "Oliver Goethe",
-            "team": "MP Motorsport",
-            "gap": "+24.637"
-          },
-          {
-            "pos": "12",
-            "name": "Kush Maini",
-            "team": "ART Grand Prix",
-            "gap": "+37.489"
-          },
-          {
-            "pos": "13",
-            "name": "Joshua Dürksen",
-            "team": "Invicta Racing",
-            "gap": "+39.080"
-          },
-          {
-            "pos": "14",
-            "name": "Hiyu Yamakoshi",
-            "team": "Van Amersfoort Racing",
-            "gap": "+42.145"
-          },
-          {
-            "pos": "15",
-            "name": "Colton Herta",
-            "team": "Hitech",
-            "gap": "+44.048"
-          },
-          {
-            "pos": "16",
-            "name": "Emerson Fittipaldi Jr.",
-            "team": "AIX Racing",
-            "gap": "+44.973"
-          },
-          {
-            "pos": "17",
-            "name": "Sebastián Montoya",
-            "team": "Prema Racing",
-            "gap": "+1:17.168"
-          },
-          {
-            "pos": "18",
-            "name": "Cian Shields",
-            "team": "AIX Racing",
-            "gap": "+1:45.633"
-          },
-          {
-            "pos": "RIT",
-            "name": "Rafael Villagómez",
-            "team": "Van Amersfoort Racing",
-            "gap": "giro 16"
-          },
-          {
-            "pos": "RIT",
-            "name": "Tasanapol Inthraphuvasak",
-            "team": "ART Grand Prix",
-            "gap": "giro 8"
-          },
-          {
-            "pos": "RIT",
-            "name": "Ritomo Miyata",
-            "team": "Hitech",
-            "gap": "giro 5"
-          },
-          {
-            "pos": "RIT",
-            "name": "John Bennett",
-            "team": "Trident",
-            "gap": "giro 0"
-          }
-        ]
-      },
-      {
-        "label": "Feature 1",
-        "kind": "race",
-        "rows": [
-          {
-            "pos": "1",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "gap": "1:11:45.095",
-            "points": 27,
-            "note": "pole + giro veloce"
-          },
-          {
-            "pos": "2",
-            "name": "Martinius Stenshorne",
-            "team": "Rodin Motorsport",
-            "gap": "+4.395",
+            "gap": "",
             "points": 18
           },
           {
             "pos": "3",
-            "name": "Dino Beganovic",
-            "team": "DAMS Lucas Oil",
-            "gap": "+6.614",
+            "name": "Oliver Goethe",
+            "team": "MP Motorsport",
+            "gap": "",
             "points": 15
           },
           {
             "pos": "4",
-            "name": "Rafael Câmara",
-            "team": "Invicta Racing",
-            "gap": "+7.669",
+            "name": "Ritomo Miyata",
+            "team": "Hitech",
+            "gap": "",
             "points": 12
           },
           {
             "pos": "5",
-            "name": "Noel León",
-            "team": "Campos Racing",
-            "gap": "+7.719",
+            "name": "Gabriele Minì",
+            "team": "MP Motorsport",
+            "gap": "",
             "points": 10
           },
           {
             "pos": "6",
-            "name": "Gabriele Minì",
-            "team": "MP Motorsport",
-            "gap": "+10.874",
+            "name": "Nikola Tsolov",
+            "team": "Campos Racing",
+            "gap": "",
             "points": 8
           },
           {
             "pos": "7",
-            "name": "Roman Bilinski",
-            "team": "DAMS Lucas Oil",
-            "gap": "+11.151",
+            "name": "Laurens van Hoepen",
+            "team": "Trident",
+            "gap": "",
             "points": 6
           },
           {
             "pos": "8",
-            "name": "Rafael Villagómez",
-            "team": "Van Amersfoort Racing",
-            "gap": "+15.376",
+            "name": "Joshua Dürksen",
+            "team": "Invicta Racing",
+            "gap": "",
             "points": 4
           },
           {
             "pos": "9",
-            "name": "Hiyu Yamakoshi",
-            "team": "Van Amersfoort Racing",
-            "gap": "+16.509",
+            "name": "Kush Maini",
+            "team": "ART Grand Prix",
+            "gap": "",
             "points": 2
           },
           {
             "pos": "10",
-            "name": "Kush Maini",
-            "team": "ART Grand Prix",
-            "gap": "+19.176",
-            "points": 1
-          },
-          {
-            "pos": "11",
-            "name": "Tasanapol Inthraphuvasak",
-            "team": "ART Grand Prix",
-            "gap": "+20.759"
-          },
-          {
-            "pos": "12",
-            "name": "Emerson Fittipaldi Jr.",
-            "team": "AIX Racing",
-            "gap": "+24.121"
-          },
-          {
-            "pos": "13",
-            "name": "Colton Herta",
-            "team": "Hitech",
-            "gap": "+59.572"
-          },
-          {
-            "pos": "14",
-            "name": "Oliver Goethe",
-            "team": "MP Motorsport",
-            "gap": "+1:01.765"
-          },
-          {
-            "pos": "RIT",
-            "name": "Nikola Tsolov",
-            "team": "Campos Racing",
-            "gap": "incidente giro 11"
-          },
-          {
-            "pos": "RIT",
-            "name": "Joshua Dürksen",
-            "team": "Invicta Racing",
-            "gap": "incidente giro 11"
-          },
-          {
-            "pos": "RIT",
-            "name": "Ritomo Miyata",
-            "team": "Hitech",
-            "gap": "incidente giro 11"
-          },
-          {
-            "pos": "RIT",
-            "name": "Laurens van Hoepen",
-            "team": "Trident",
-            "gap": "incidente giro 11"
-          },
-          {
-            "pos": "RIT",
-            "name": "John Bennett",
-            "team": "Trident",
-            "gap": "incidente giro 11"
-          },
-          {
-            "pos": "RIT",
-            "name": "Cian Shields",
-            "team": "AIX Racing",
-            "gap": "incidente giro 11"
-          },
-          {
-            "pos": "RIT",
-            "name": "Mari Boya",
-            "team": "Prema Racing",
-            "gap": "giro 7"
-          },
-          {
-            "pos": "NP",
             "name": "Sebastián Montoya",
             "team": "Prema Racing",
-            "gap": "non partito"
+            "gap": "",
+            "points": 1
           }
         ]
       },
@@ -554,277 +331,38 @@
         "rows": [
           {
             "pos": "1",
-            "name": "Dino Beganovic",
-            "team": "DAMS Lucas Oil",
-            "gap": "45:48.207",
-            "points": 10
+            "name": "Martinius Stenshorne",
+            "team": "Rodin Motorsport",
+            "gap": "41:48.605",
+            "points": 11
           },
           {
             "pos": "2",
-            "name": "Laurens van Hoepen",
-            "team": "Trident",
-            "gap": "+1.058",
+            "name": "Joshua Dürksen",
+            "team": "Invicta Racing",
+            "gap": "+10.960s",
             "points": 8
           },
           {
             "pos": "3",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "gap": "+1.476",
-            "points": 7,
-            "note": "giro veloce"
+            "name": "Noel León",
+            "team": "Campos Racing",
+            "gap": "+14.245s",
+            "points": 6
           },
           {
             "pos": "4",
-            "name": "Martinius Stenshorne",
-            "team": "Rodin Motorsport",
-            "gap": "+1.920",
+            "name": "Nikola Tsolov",
+            "team": "Campos Racing",
+            "gap": "+14.688s",
             "points": 5
           },
           {
             "pos": "5",
-            "name": "Nikola Tsolov",
-            "team": "Campos Racing",
-            "gap": "+3.341",
+            "name": "Alex Dunne",
+            "team": "Rodin Motorsport",
+            "gap": "+16.017s",
             "points": 4
-          },
-          {
-            "pos": "6",
-            "name": "Roman Bilinski",
-            "team": "DAMS Lucas Oil",
-            "gap": "+4.006",
-            "points": 3
-          },
-          {
-            "pos": "7",
-            "name": "Sebastián Montoya",
-            "team": "Prema Racing",
-            "gap": "+4.160",
-            "points": 2
-          },
-          {
-            "pos": "8",
-            "name": "Kush Maini",
-            "team": "ART Grand Prix",
-            "gap": "+5.698",
-            "points": 1
-          },
-          {
-            "pos": "9",
-            "name": "Colton Herta",
-            "team": "Hitech",
-            "gap": "+6.555"
-          },
-          {
-            "pos": "10",
-            "name": "John Bennett",
-            "team": "Trident",
-            "gap": "+8.327"
-          },
-          {
-            "pos": "11",
-            "name": "Tasanapol Inthraphuvasak",
-            "team": "ART Grand Prix",
-            "gap": "+8.359"
-          },
-          {
-            "pos": "12",
-            "name": "Cian Shields",
-            "team": "AIX Racing",
-            "gap": "+9.297"
-          },
-          {
-            "pos": "13",
-            "name": "Rafael Villagómez",
-            "team": "Van Amersfoort Racing",
-            "gap": "+13.151"
-          },
-          {
-            "pos": "14",
-            "name": "Gabriele Minì",
-            "team": "MP Motorsport",
-            "gap": "+18.600"
-          },
-          {
-            "pos": "15",
-            "name": "Rafael Câmara",
-            "team": "Invicta Racing",
-            "gap": "+26.204"
-          },
-          {
-            "pos": "16",
-            "name": "Oliver Goethe",
-            "team": "MP Motorsport",
-            "gap": "+34.774",
-            "note": "10s di penalità"
-          },
-          {
-            "pos": "17",
-            "name": "Hiyu Yamakoshi",
-            "team": "Van Amersfoort Racing",
-            "gap": "+47.348"
-          },
-          {
-            "pos": "18",
-            "name": "Emerson Fittipaldi Jr.",
-            "team": "AIX Racing",
-            "gap": "+52.610"
-          },
-          {
-            "pos": "19",
-            "name": "Ritomo Miyata",
-            "team": "Hitech",
-            "gap": "giro 20"
-          },
-          {
-            "pos": "20",
-            "name": "Noel León",
-            "team": "Campos Racing",
-            "gap": "giro 20"
-          },
-          {
-            "pos": "RIT",
-            "name": "Joshua Dürksen",
-            "team": "Invicta Racing",
-            "gap": "giro 17"
-          },
-          {
-            "pos": "RIT",
-            "name": "Mari Boya",
-            "team": "Prema Racing",
-            "gap": "giro 0"
-          }
-        ]
-      },
-      {
-        "label": "Qualifiche 1",
-        "kind": "quali",
-        "rows": [
-          {
-            "pos": "1",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "time": "1:55.383"
-          },
-          {
-            "pos": "2",
-            "name": "Martinius Stenshorne",
-            "team": "Rodin Motorsport",
-            "time": "+0.033"
-          },
-          {
-            "pos": "3",
-            "name": "Noel León",
-            "team": "Campos Racing",
-            "time": "+0.134"
-          },
-          {
-            "pos": "4",
-            "name": "Kush Maini",
-            "team": "ART Grand Prix",
-            "time": "+0.230"
-          },
-          {
-            "pos": "5",
-            "name": "Rafael Câmara",
-            "team": "Invicta Racing",
-            "time": "+0.238"
-          },
-          {
-            "pos": "6",
-            "name": "Mari Boya",
-            "team": "Prema Racing",
-            "time": "+0.360"
-          },
-          {
-            "pos": "7",
-            "name": "Sebastián Montoya",
-            "team": "Prema Racing",
-            "time": "+0.455"
-          },
-          {
-            "pos": "8",
-            "name": "Dino Beganovic",
-            "team": "DAMS Lucas Oil",
-            "time": "+0.455"
-          },
-          {
-            "pos": "9",
-            "name": "Laurens van Hoepen",
-            "team": "Trident",
-            "time": "+0.551"
-          },
-          {
-            "pos": "10",
-            "name": "Nikola Tsolov",
-            "team": "Campos Racing",
-            "time": "+0.574"
-          }
-        ]
-      },
-      {
-        "label": "Qualifiche 2",
-        "kind": "quali",
-        "rows": [
-          {
-            "pos": "1",
-            "name": "Martinius Stenshorne",
-            "team": "Rodin Motorsport",
-            "time": "1:53.728"
-          },
-          {
-            "pos": "2",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "time": "+0.445"
-          },
-          {
-            "pos": "3",
-            "name": "Rafael Câmara",
-            "team": "Invicta Racing",
-            "time": "+0.499"
-          },
-          {
-            "pos": "4",
-            "name": "Mari Boya",
-            "team": "Prema Racing",
-            "time": "+0.637"
-          },
-          {
-            "pos": "5",
-            "name": "Kush Maini",
-            "team": "ART Grand Prix",
-            "time": "+0.690"
-          },
-          {
-            "pos": "6",
-            "name": "Noel León",
-            "team": "Campos Racing",
-            "time": "+0.749"
-          },
-          {
-            "pos": "7",
-            "name": "Laurens van Hoepen",
-            "team": "Trident",
-            "time": "+0.767"
-          },
-          {
-            "pos": "8",
-            "name": "Nikola Tsolov",
-            "team": "Campos Racing",
-            "time": "+0.957"
-          },
-          {
-            "pos": "9",
-            "name": "Tasanapol Inthraphuvasak",
-            "team": "ART Grand Prix",
-            "time": "+1.243"
-          },
-          {
-            "pos": "10",
-            "name": "Sebastián Montoya",
-            "team": "Prema Racing",
-            "time": "+1.313"
           }
         ]
       }
@@ -860,38 +398,38 @@
     }
   ],
   "standings": {
-    "updated": "2026-11-28T20:55:00Z",
-    "after": "dopo la Sprint Race di Lusail",
+    "updated": "2026-11-29T19:20:00Z",
+    "after": "dopo la Feature Race di Lusail",
     "drivers": [
       {
         "pos": 1,
-        "name": "Rafael Câmara",
-        "team": "Invicta Racing",
-        "points": 207
+        "name": "Alex Dunne",
+        "team": "Rodin Motorsport",
+        "points": 219
       },
       {
         "pos": 2,
         "name": "Nikola Tsolov",
         "team": "Campos Racing",
-        "points": 205
+        "points": 213
       },
       {
         "pos": 3,
-        "name": "Alex Dunne",
-        "team": "Rodin Motorsport",
-        "points": 193
+        "name": "Rafael Câmara",
+        "team": "Invicta Racing",
+        "points": 207
       },
       {
         "pos": 4,
         "name": "Gabriele Minì",
         "team": "MP Motorsport",
-        "points": 165
+        "points": 175
       },
       {
         "pos": 5,
         "name": "Noel León",
         "team": "Campos Racing",
-        "points": 139
+        "points": 157
       },
       {
         "pos": 6,
@@ -909,43 +447,43 @@
         "pos": 8,
         "name": "Joshua Dürksen",
         "team": "Invicta Racing",
-        "points": 98
+        "points": 102
       },
       {
         "pos": 9,
-        "name": "Kush Maini",
-        "team": "ART Grand Prix",
-        "points": 90
+        "name": "Laurens van Hoepen",
+        "team": "Trident",
+        "points": 96
       },
       {
         "pos": 10,
-        "name": "Laurens van Hoepen",
-        "team": "Trident",
-        "points": 90
+        "name": "Kush Maini",
+        "team": "ART Grand Prix",
+        "points": 92
       },
       {
         "pos": 11,
+        "name": "Ritomo Miyata",
+        "team": "Hitech",
+        "points": 82
+      },
+      {
+        "pos": 12,
         "name": "Tasanapol Inthraphuvasak",
         "team": "ART Grand Prix",
         "points": 71
       },
       {
-        "pos": 12,
-        "name": "Ritomo Miyata",
-        "team": "Hitech",
-        "points": 70
-      },
-      {
         "pos": 13,
-        "name": "Rafael Villagómez",
-        "team": "Van Amersfoort Racing",
-        "points": 43
+        "name": "Oliver Goethe",
+        "team": "MP Motorsport",
+        "points": 55
       },
       {
         "pos": 14,
-        "name": "Oliver Goethe",
-        "team": "MP Motorsport",
-        "points": 40
+        "name": "Rafael Villagómez",
+        "team": "Van Amersfoort Racing",
+        "points": 43
       },
       {
         "pos": 15,
@@ -963,7 +501,7 @@
         "pos": 17,
         "name": "Sebastián Montoya",
         "team": "Prema Racing",
-        "points": 30
+        "points": 31
       },
       {
         "pos": 18,
@@ -1006,49 +544,49 @@
       {
         "pos": 1,
         "team": "Campos Racing",
-        "points": 344,
+        "points": 370,
         "drivers": "Tsolov · León"
       },
       {
         "pos": 2,
         "team": "Rodin Motorsport",
-        "points": 311,
+        "points": 337,
         "drivers": "Dunne · Stenshorne"
       },
       {
         "pos": 3,
         "team": "Invicta Racing",
-        "points": 305,
+        "points": 307,
         "drivers": "Câmara · Dürksen"
       },
       {
         "pos": 4,
         "team": "MP Motorsport",
-        "points": 205,
+        "points": 230,
         "drivers": "Minì · Goethe"
       },
       {
         "pos": 5,
         "team": "DAMS Lucas Oil",
-        "points": 173,
+        "points": 174,
         "drivers": "Beganovic · Bilinski"
       },
       {
         "pos": 6,
         "team": "ART Grand Prix",
-        "points": 161,
+        "points": 163,
         "drivers": "Maini · Inthraphuvasak"
       },
       {
         "pos": 7,
         "team": "Trident",
-        "points": 128,
+        "points": 134,
         "drivers": "van Hoepen · Bennett"
       },
       {
         "pos": 8,
         "team": "Hitech",
-        "points": 96,
+        "points": 108,
         "drivers": "Miyata · Herta"
       },
       {
@@ -1060,7 +598,7 @@
       {
         "pos": 10,
         "team": "Prema Racing",
-        "points": 51,
+        "points": 52,
         "drivers": "Montoya · Boya"
       },
       {
