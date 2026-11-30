@@ -1,6 +1,25 @@
 {
   "news": [
     {
+      "id": "2026-11-30-marquez-test-valencia",
+      "title": "Márquez, appena ritirato, potrebbe girare nel test di Valencia",
+      "summary": "Nonostante l'addio alle corse dopo la gara di domenica, Marc Márquez potrebbe tornare in sella già martedì nel test di Valencia. La sua presenza servirebbe a Ducati per raccogliere riferimenti sulla nuova moto 850.",
+      "tag": "Ducati",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/retiring-marc-marquez-could-return-for-valencia-motogp-test-on-tuesday/10879141/",
+      "published": "2026-11-29T20:00:00Z"
+    },
+    {
+      "id": "2026-11-30-test-valencia-850",
+      "title": "Test di Valencia, martedì comincia l'era delle 850: debutti per Bagnaia, Acosta e Bulega",
+      "summary": "Martedì 1 dicembre a Valencia le squadre provano per la prima volta in un test ufficiale le nuove MotoGP 850cc del 2027. Occhi puntati su Bagnaia all'esordio con l'Aprilia, su Acosta in Ducati e sul debutto in MotoGP di Bulega; il test è aperto al pubblico.",
+      "tag": "Paddock",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/motogp/2026/11/29/motogp-test-valencia-2026-orari-dove-vedere",
+      "published": "2026-11-29T18:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-29-aprilia-titolo-costruttori",
       "title": "Aprilia campione del mondo costruttori 2026",
       "summary": "Con il risultato di Valencia la casa di Noale si assicura il titolo costruttori, coronando una stagione con Bezzecchi e Martín ai primi posti dietro a Márquez.",
@@ -532,7 +551,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-30T10:10:00Z",
+    "updated": "2026-11-30T10:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
