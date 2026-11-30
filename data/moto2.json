@@ -1,8 +1,18 @@
 {
   "news": [
     {
+      "id": "2026-11-29-moto2-penalita-escrig-veijer",
+      "title": "Valencia, 16 secondi a Escrig e Veijer: González campione per soli 0,5 punti",
+      "summary": "I commissari hanno sanzionato Escrig e Veijer per irregolarità sulla pressione delle gomme: inizialmente squalificati, la pena è stata trasformata in 16 secondi. Guevara sale secondo e González terzo, con il margine iridato che scende da 2,5 a 0,5 punti.",
+      "tag": "Mondiale",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/news/1111445/1/valencia-disqualifications-cut-moto2-title-margin-just-05-points",
+      "published": "2026-11-29T18:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-29-gonzalez-campione-moto2",
-      "title": "Manuel González campione del mondo Moto2 per 2,5 punti su Guevara",
+      "title": "Manuel González campione del mondo Moto2 per mezzo punto su Guevara",
       "summary": "A Valencia lo spagnolo dell'Intact GP chiude quinto e difende il vantaggio su Guevara, quarto: è il finale di campionato più tirato nella storia della Moto2. La gara va al compagno Senna Agius.",
       "tag": "Mondiale",
       "source": "GPOne",
@@ -159,65 +169,42 @@
       "url": "https://www.motogp.com/en/news/2026/11/07/escrig-untouchable-as-gonzalez-wins-battle-of-wits-with-guevara/1184244",
       "published": "2026-11-07T15:45:00Z",
       "top": false
+    },
+    {
+      "id": "2026-11-30-moto2-calendario-2027",
+      "title": "Calendario 2027: 22 GP dalla Thailandia a Valencia, debuttano Buenos Aires e Adelaide",
+      "summary": "Il Mondiale 2027 scatterà a Buriram il 7 marzo e chiuderà a Valencia il 28 novembre. Tornano l'Argentina, con il nuovo tracciato di Buenos Aires, e l'Australia, che si sposta sul circuito cittadino di Adelaide.",
+      "tag": "Calendario",
+      "source": "MotoGP.com",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+      "published": "2026-09-25T12:00:00Z",
+      "top": false
     }
   ],
   "info": {
-    "updated": "2026-11-30T07:55:00Z"
+    "updated": "2026-11-30T10:10:00Z",
+    "nextGp": {
+      "name": "GP di Thailandia",
+      "circuit": "Chang International Circuit, Buriram",
+      "date": "2027-03-06T23:00:00Z",
+      "dateOnly": true,
+      "label": "Gara",
+      "note": "Primo round del Mondiale 2027"
+    }
   },
   "weekend": {
-    "gp": "GP di Valencia",
-    "circuit": "Circuit Ricardo Tormo, Valencia",
-    "lat": 39.485,
-    "lon": -0.63,
-    "updated": "2026-11-24T10:55:00Z",
-    "tv8note": "TV8 trasmette in diretta le qualifiche del sabato; la gara della domenica va su TV8 in differita alle 15:15. Diretta integrale su Sky Sport MotoGP e NOW.",
-    "sessions": [
-      {
-        "name": "Prove libere 1",
-        "start": "2026-11-27T08:50:00Z",
-        "end": "2026-11-27T09:30:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW"
-      },
-      {
-        "name": "Practice",
-        "start": "2026-11-27T13:05:00Z",
-        "end": "2026-11-27T13:45:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW"
-      },
-      {
-        "name": "Prove libere 2",
-        "start": "2026-11-28T08:25:00Z",
-        "end": "2026-11-28T08:55:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW"
-      },
-      {
-        "name": "Qualifiche",
-        "start": "2026-11-28T12:40:00Z",
-        "end": "2026-11-28T13:20:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW · TV8",
-        "key": true,
-        "tv8": {
-          "live": true,
-          "time": "2026-11-28T12:40:00Z"
-        }
-      },
-      {
-        "name": "Gara",
-        "start": "2026-11-29T11:15:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW · TV8 (differita)",
-        "key": true,
-        "tv8": {
-          "live": false,
-          "time": "2026-11-29T14:15:00Z"
-        }
-      }
-    ]
+    "gp": "GP di Thailandia",
+    "circuit": "Chang International Circuit, Buriram",
+    "lat": 14.96,
+    "lon": 103.09,
+    "updated": "2026-11-30T10:10:00Z",
+    "sessions": []
   },
   "results": {
     "gp": "GP di Valencia",
     "round": 22,
-    "updated": "2026-11-29T14:20:00Z",
-    "summary": "Manuel González è il campione del mondo Moto2 2026: a Valencia gli basta il quinto posto per chiudere con 2,5 punti di margine su Izan Guevara, quarto al traguardo, nella lotta per il titolo più serrata della storia della categoria. La gara la vince Senna Agius, compagno di squadra di González all'Intact GP, davanti ad Álex Escrig e Collin Veijer. José Antonio Rueda si prende il titolo di miglior esordiente.",
+    "updated": "2026-11-30T10:10:00Z",
+    "summary": "Manuel González è il campione del mondo Moto2 2026 per appena mezzo punto su Izan Guevara, il margine più ristretto nella storia della categoria. Senna Agius, compagno di squadra di González all'Intact GP, vince l'ultima gara della stagione; a fine giornata i commissari hanno inflitto 16 secondi di penalità ad Álex Escrig e Collin Veijer, arrivati secondo e terzo, per irregolarità legate alla pressione delle gomme. Così Guevara e González salgono sul podio, e il vantaggio del nuovo campione scende da 2,5 a 0,5 punti. José Antonio Rueda è il miglior esordiente.",
     "tabs": [
       {
         "label": "Gara",
@@ -232,102 +219,104 @@
           },
           {
             "pos": "2",
-            "name": "Álex Escrig",
-            "team": "Klint · Forward",
-            "gap": "+2.157",
+            "name": "Izan Guevara",
+            "team": "Pramac · Boscoscuro",
+            "gap": "+5.338",
             "points": 20
           },
           {
             "pos": "3",
-            "name": "Collin Veijer",
-            "team": "KTM Ajo · Kalex",
-            "gap": "+4.908",
-            "points": 16
+            "name": "Manuel González",
+            "team": "Intact GP · Kalex",
+            "gap": "+6.859",
+            "points": 16,
+            "note": "Campione del mondo"
           },
           {
             "pos": "4",
-            "name": "Izan Guevara",
-            "team": "Pramac · Boscoscuro",
-            "gap": "+5.338",
+            "name": "Luca Lunetta",
+            "team": "SpeedRS · Boscoscuro",
+            "gap": "+9.054",
             "points": 13
           },
           {
             "pos": "5",
-            "name": "Manuel González",
-            "team": "Intact GP · Kalex",
-            "gap": "+6.859",
-            "points": 11,
-            "note": "Campione del mondo"
+            "name": "José Antonio Rueda",
+            "team": "KTM Ajo · Kalex",
+            "gap": "+9.077",
+            "points": 11
           },
           {
             "pos": "6",
-            "name": "Luca Lunetta",
-            "team": "SpeedRS · Boscoscuro",
-            "gap": "+9.054",
+            "name": "Adrián Huertas",
+            "team": "Italtrans · Kalex",
+            "gap": "+9.666",
             "points": 10
           },
           {
             "pos": "7",
-            "name": "José Antonio Rueda",
-            "team": "KTM Ajo · Kalex",
-            "gap": "+9.077",
+            "name": "Celestino Vietti",
+            "team": "SpeedRS · Boscoscuro",
+            "gap": "+10.388",
             "points": 9
           },
           {
             "pos": "8",
-            "name": "Adrián Huertas",
+            "name": "Daniel Muñoz",
             "team": "Italtrans · Kalex",
-            "gap": "+9.666",
+            "gap": "+12.622",
             "points": 8
           },
           {
             "pos": "9",
-            "name": "Celestino Vietti",
-            "team": "SpeedRS · Boscoscuro",
-            "gap": "+10.388",
+            "name": "Filip Salač",
+            "team": "American Racing · Kalex",
+            "gap": "+14.062",
             "points": 7
           },
           {
             "pos": "10",
-            "name": "Daniel Muñoz",
-            "team": "Italtrans · Kalex",
-            "gap": "+12.622",
+            "name": "Barry Baltus",
+            "team": "Fantic · Kalex",
+            "gap": "+15.771",
             "points": 6
           },
           {
             "pos": "11",
-            "name": "Filip Salač",
-            "team": "American Racing · Kalex",
-            "gap": "+14.062",
+            "name": "Tony Arbolino",
+            "team": "Fantic · Kalex",
+            "gap": "+17.436",
             "points": 5
           },
           {
             "pos": "12",
-            "name": "Barry Baltus",
-            "team": "Fantic · Kalex",
-            "gap": "+15.771",
-            "points": 4
+            "name": "Álex Escrig",
+            "team": "Klint · Forward",
+            "gap": "+18.157",
+            "points": 4,
+            "note": "16\" di penalità (pressione gomme)"
           },
           {
             "pos": "13",
-            "name": "Tony Arbolino",
-            "team": "Fantic · Kalex",
-            "gap": "+17.436",
+            "name": "Deniz Öncü",
+            "team": "Marc VDS · Boscoscuro",
+            "gap": "+18.305",
             "points": 3
           },
           {
             "pos": "14",
-            "name": "Deniz Öncü",
-            "team": "Marc VDS · Boscoscuro",
-            "gap": "+18.305",
+            "name": "Ángel Piqueras",
+            "team": "MSI · Kalex",
+            "gap": "+20.893",
             "points": 2
           },
           {
             "pos": "15",
-            "name": "Ángel Piqueras",
-            "team": "MSI · Kalex",
-            "gap": "+20.893",
-            "points": 1
+            "name": "Collin Veijer",
+            "team": "KTM Ajo · Kalex",
+            "gap": "+20.908",
+            "points": 1,
+            "note": "16\" di penalità (pressione gomme)"
           },
           {
             "pos": "16",
@@ -614,30 +603,30 @@
         "name": "Senna Agius"
       },
       {
-        "name": "Álex Escrig"
+        "name": "Izan Guevara"
       },
       {
-        "name": "Collin Veijer"
+        "name": "Manuel González"
       }
     ]
   },
   "videos": [],
   "standings": {
-    "updated": "2026-11-29T14:20:00Z",
+    "updated": "2026-11-30T10:10:00Z",
     "after": "finale, dopo il GP di Valencia",
     "drivers": [
       {
         "pos": 1,
         "name": "Manuel González",
         "team": "Intact GP · Kalex",
-        "points": 297.5,
+        "points": 302.5,
         "champion": true
       },
       {
         "pos": 2,
         "name": "Izan Guevara",
         "team": "Pramac · Boscoscuro",
-        "points": 295
+        "points": 302
       },
       {
         "pos": 3,
@@ -667,67 +656,67 @@
         "pos": 7,
         "name": "Filip Salač",
         "team": "American Racing · Kalex",
-        "points": 167
+        "points": 169
       },
       {
         "pos": 8,
+        "name": "Celestino Vietti",
+        "team": "SpeedRS · Boscoscuro",
+        "points": 155
+      },
+      {
+        "pos": 9,
         "name": "Alonso López",
         "team": "Gresini · Kalex",
         "points": 154.5
       },
       {
-        "pos": 9,
-        "name": "Celestino Vietti",
-        "team": "SpeedRS · Boscoscuro",
-        "points": 153
-      },
-      {
         "pos": 10,
         "name": "Daniel Muñoz",
         "team": "Italtrans · Kalex",
-        "points": 128
+        "points": 130
       },
       {
         "pos": 11,
         "name": "Collin Veijer",
         "team": "KTM Ajo · Kalex",
-        "points": 112.5
+        "points": 97.5
       },
       {
         "pos": 12,
         "name": "Álex Escrig",
         "team": "Klint · Forward",
-        "points": 110
+        "points": 94
       },
       {
         "pos": 13,
         "name": "Tony Arbolino",
         "team": "Fantic · Kalex",
-        "points": 85.5
+        "points": 87.5
       },
       {
         "pos": 14,
         "name": "Adrián Huertas",
         "team": "Italtrans · Kalex",
-        "points": 72
+        "points": 74
       },
       {
         "pos": 15,
         "name": "Barry Baltus",
         "team": "Fantic · Kalex",
-        "points": 65
+        "points": 67
       },
       {
         "pos": 16,
         "name": "José Antonio Rueda",
         "team": "KTM Ajo · Kalex",
-        "points": 65
+        "points": 67
       },
       {
         "pos": 17,
         "name": "Deniz Öncü",
         "team": "Marc VDS · Boscoscuro",
-        "points": 49.5
+        "points": 50.5
       },
       {
         "pos": 18,
@@ -739,7 +728,7 @@
         "pos": 19,
         "name": "Luca Lunetta",
         "team": "SpeedRS · Boscoscuro",
-        "points": 37
+        "points": 40
       },
       {
         "pos": 20,
@@ -751,7 +740,7 @@
         "pos": 21,
         "name": "Ángel Piqueras",
         "team": "MSI · Kalex",
-        "points": 25
+        "points": 26
       },
       {
         "pos": 22,
@@ -842,8 +831,9 @@
       {
         "pos": 1,
         "team": "Intact GP · Kalex",
-        "points": 513.5,
-        "drivers": "González, Agius"
+        "points": 518.5,
+        "drivers": "González, Agius",
+        "champion": true
       },
       {
         "pos": 2,
@@ -854,61 +844,61 @@
       {
         "pos": 3,
         "team": "Pramac · Boscoscuro",
-        "points": 315.5,
+        "points": 322.5,
         "drivers": "Guevara, Ferrández"
       },
       {
         "pos": 4,
         "team": "MSI · Kalex",
-        "points": 255.5,
+        "points": 256.5,
         "drivers": "Ortolá, Piqueras"
       },
       {
         "pos": 5,
         "team": "American Racing · Kalex",
-        "points": 214,
+        "points": 216,
         "drivers": "Salač, Roberts"
       },
       {
         "pos": 6,
         "team": "Italtrans · Kalex",
-        "points": 200,
+        "points": 204,
         "drivers": "Muñoz, Huertas"
       },
       {
         "pos": 7,
         "team": "SpeedRS · Boscoscuro",
-        "points": 190,
+        "points": 195,
         "drivers": "Vietti, Lunetta"
       },
       {
         "pos": 8,
-        "team": "KTM Ajo · Kalex",
-        "points": 177.5,
-        "drivers": "Veijer, Rueda"
-      },
-      {
-        "pos": 9,
         "team": "Gresini · Kalex",
         "points": 165.5,
         "drivers": "López, García"
       },
       {
+        "pos": 9,
+        "team": "KTM Ajo · Kalex",
+        "points": 164.5,
+        "drivers": "Veijer, Rueda"
+      },
+      {
         "pos": 10,
         "team": "Fantic · Kalex",
-        "points": 150.5,
+        "points": 154.5,
         "drivers": "Arbolino, Baltus"
       },
       {
         "pos": 11,
         "team": "Klint · Forward",
-        "points": 111,
+        "points": 95,
         "drivers": "Escrig, Zurutuza"
       },
       {
         "pos": 12,
         "team": "Marc VDS · Boscoscuro",
-        "points": 69,
+        "points": 70,
         "drivers": "Öncü, Canet"
       },
       {
@@ -926,183 +916,140 @@
     ]
   },
   "calendar": {
-    "season": 2026,
-    "updated": "2026-11-22T13:55:00Z",
+    "season": 2027,
+    "updated": "2026-11-30T10:10:00Z",
     "rounds": [
       {
         "round": 1,
         "name": "GP di Thailandia",
         "circuit": "Buriram",
-        "date": "2026-03-01",
-        "winner": "Manuel González",
-        "team": "Intact GP · Kalex"
+        "date": "2027-03-07"
       },
       {
         "round": 2,
-        "name": "GP del Brasile",
-        "circuit": "Goiânia",
-        "date": "2026-03-22",
-        "winner": "Daniel Holgado",
-        "team": "Aspar · Kalex"
+        "name": "GP del Qatar",
+        "circuit": "Lusail",
+        "date": "2027-03-14"
       },
       {
         "round": 3,
-        "name": "GP delle Americhe",
-        "circuit": "Circuit of the Americas",
-        "date": "2026-03-29",
-        "winner": "Senna Agius",
-        "team": "Intact GP · Kalex"
+        "name": "GP del Brasile",
+        "circuit": "Goiânia",
+        "date": "2027-04-04"
       },
       {
         "round": 4,
-        "name": "GP di Spagna",
-        "circuit": "Jerez",
-        "date": "2026-04-26",
-        "winner": "Senna Agius",
-        "team": "Intact GP · Kalex"
+        "name": "GP d'Argentina",
+        "circuit": "Buenos Aires (Oscar y Juan Gálvez)",
+        "date": "2027-04-11"
       },
       {
         "round": 5,
-        "name": "GP di Francia",
-        "circuit": "Le Mans",
-        "date": "2026-05-10",
-        "winner": "Izan Guevara",
-        "team": "Pramac · Boscoscuro"
+        "name": "GP delle Americhe",
+        "circuit": "Austin",
+        "date": "2027-04-25"
       },
       {
         "round": 6,
-        "name": "GP di Catalogna",
-        "circuit": "Barcellona",
-        "date": "2026-05-17",
-        "winner": "Manuel González",
-        "team": "Intact GP · Kalex"
+        "name": "GP di Spagna",
+        "circuit": "Jerez",
+        "date": "2027-05-09"
       },
       {
         "round": 7,
-        "name": "GP d'Italia",
-        "circuit": "Mugello",
-        "date": "2026-05-31",
-        "winner": "Manuel González",
-        "team": "Intact GP · Kalex"
+        "name": "GP di Francia",
+        "circuit": "Le Mans",
+        "date": "2027-05-16"
       },
       {
         "round": 8,
-        "name": "GP d'Ungheria",
-        "circuit": "Balaton Park",
-        "date": "2026-06-07",
-        "winner": "Manuel González",
-        "team": "Intact GP · Kalex"
+        "name": "GP d'Italia",
+        "circuit": "Mugello",
+        "date": "2027-05-30"
       },
       {
         "round": 9,
-        "name": "GP della Repubblica Ceca",
-        "circuit": "Brno",
-        "date": "2026-06-21",
-        "winner": "Iván Ortolá",
-        "team": "MSI · Kalex"
+        "name": "GP di Catalogna",
+        "circuit": "Barcellona",
+        "date": "2027-06-13"
       },
       {
         "round": 10,
         "name": "GP d'Olanda",
         "circuit": "Assen",
-        "date": "2026-06-28",
-        "winner": "David Alonso",
-        "team": "Aspar · Kalex"
+        "date": "2027-06-27"
       },
       {
         "round": 11,
         "name": "GP di Germania",
         "circuit": "Sachsenring",
-        "date": "2026-07-12",
-        "winner": "Iván Ortolá",
-        "team": "MSI · Kalex"
+        "date": "2027-07-11"
       },
       {
         "round": 12,
-        "name": "GP di Gran Bretagna",
-        "circuit": "Silverstone",
-        "date": "2026-08-09",
-        "winner": "Filip Salač",
-        "team": "American Racing · Kalex"
+        "name": "GP della Repubblica Ceca",
+        "circuit": "Brno",
+        "date": "2027-07-18"
       },
       {
         "round": 13,
-        "name": "GP di Aragona",
-        "circuit": "MotorLand Aragón",
-        "date": "2026-08-30",
-        "winner": "Alonso López",
-        "team": "Gresini · Kalex"
+        "name": "GP di Gran Bretagna",
+        "circuit": "Silverstone",
+        "date": "2027-08-15"
       },
       {
         "round": 14,
-        "name": "GP di San Marino",
-        "circuit": "Misano",
-        "date": "2026-09-13",
-        "winner": "Manuel González",
-        "team": "Intact GP · Kalex"
+        "name": "GP d'Austria",
+        "circuit": "Red Bull Ring",
+        "date": "2027-08-29"
       },
       {
         "round": 15,
-        "name": "GP d'Austria",
-        "circuit": "Red Bull Ring",
-        "date": "2026-09-20",
-        "winner": "Izan Guevara",
-        "team": "Pramac · Boscoscuro"
+        "name": "GP di San Marino",
+        "circuit": "Misano",
+        "date": "2027-09-12"
       },
       {
         "round": 16,
-        "name": "GP del Giappone",
-        "circuit": "Motegi",
-        "date": "2026-10-04",
-        "winner": "Izan Guevara",
-        "team": "Pramac · Boscoscuro"
+        "name": "GP d'Aragona",
+        "circuit": "MotorLand Aragón",
+        "date": "2027-09-19"
       },
       {
         "round": 17,
-        "name": "GP d'Indonesia",
-        "circuit": "Mandalika",
-        "date": "2026-10-11",
-        "winner": "Izan Guevara",
-        "team": "Pramac · Boscoscuro"
+        "name": "GP del Portogallo",
+        "circuit": "Portimão",
+        "date": "2027-10-03"
       },
       {
         "round": 18,
-        "name": "GP d'Australia",
-        "circuit": "Phillip Island",
-        "date": "2026-10-25",
-        "status": "Annullata"
+        "name": "GP del Giappone",
+        "circuit": "Motegi",
+        "date": "2027-10-17"
       },
       {
         "round": 19,
         "name": "GP della Malesia",
         "circuit": "Sepang",
-        "date": "2026-11-01",
-        "winner": "David Alonso",
-        "team": "Aspar · Kalex"
+        "date": "2027-10-24"
       },
       {
         "round": 20,
-        "name": "GP del Qatar",
-        "circuit": "Lusail",
-        "date": "2026-11-08",
-        "winner": "Daniel Holgado",
-        "team": "Aspar · Kalex"
+        "name": "GP d'Indonesia",
+        "circuit": "Mandalika",
+        "date": "2027-10-31"
       },
       {
         "round": 21,
-        "name": "GP del Portogallo",
-        "circuit": "Portimão",
-        "date": "2026-11-22",
-        "winner": "Daniel Muñoz",
-        "team": "Italtrans · Kalex"
+        "name": "GP d'Australia",
+        "circuit": "Adelaide (circuito cittadino)",
+        "date": "2027-11-14"
       },
       {
         "round": 22,
         "name": "GP di Valencia",
-        "circuit": "Ricardo Tormo",
-        "date": "2026-11-29",
-        "winner": "Senna Agius",
-        "team": "Intact GP · Kalex"
+        "circuit": "Valencia",
+        "date": "2027-11-28"
       }
     ]
   }

@@ -195,7 +195,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-30T08:45:00Z",
+    "updated": "2026-11-30T10:10:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",
@@ -243,7 +243,7 @@
   "results": {
     "gp": "Lusail (Qatar)",
     "round": 13,
-    "updated": "2026-11-29T19:20:00Z",
+    "updated": "2026-11-30T10:10:00Z",
     "summary": "Alex Dunne vince la Feature Race di Lusail, interrotta da una bandiera rossa dopo l'uscita di Villagómez all'ultima curva e chiusa a tempo, e passa in testa al campionato con 6 punti su Tsolov, solo sesto. Sul podio salgono Noel León e Oliver Goethe; Minì, partito secondo, chiude quinto dietro a Miyata. Nella Sprint di sabato aveva dominato Martinius Stenshorne, firmando la doppietta Rodin del weekend. Il titolo si decide ad Abu Dhabi.",
     "podium": [
       {
@@ -265,7 +265,7 @@
             "pos": "1",
             "name": "Alex Dunne",
             "team": "Rodin Motorsport",
-            "gap": "",
+            "gap": "31 giri · 1:27'37.200",
             "points": 26,
             "note": "Giro più veloce (+1)"
           },
@@ -273,42 +273,42 @@
             "pos": "2",
             "name": "Noel León",
             "team": "Campos Racing",
-            "gap": "",
+            "gap": "+3.321s",
             "points": 18
           },
           {
             "pos": "3",
             "name": "Oliver Goethe",
             "team": "MP Motorsport",
-            "gap": "",
+            "gap": "+3.888s",
             "points": 15
           },
           {
             "pos": "4",
             "name": "Ritomo Miyata",
             "team": "Hitech",
-            "gap": "",
+            "gap": "+12.298s",
             "points": 12
           },
           {
             "pos": "5",
             "name": "Gabriele Minì",
             "team": "MP Motorsport",
-            "gap": "",
+            "gap": "+14.071s",
             "points": 10
           },
           {
             "pos": "6",
             "name": "Nikola Tsolov",
             "team": "Campos Racing",
-            "gap": "",
+            "gap": "+17.243s",
             "points": 8
           },
           {
             "pos": "7",
             "name": "Laurens van Hoepen",
             "team": "Trident",
-            "gap": "",
+            "gap": "+18.638s",
             "points": 6
           },
           {
@@ -328,9 +328,93 @@
           {
             "pos": "10",
             "name": "Sebastián Montoya",
-            "team": "Prema Racing",
-            "gap": "",
+            "team": "DAMS Lucas Oil",
+            "gap": "+26.138s",
             "points": 1
+          },
+          {
+            "pos": "11",
+            "name": "Ugo Ugochukwu",
+            "team": "Van Amersfoort Racing",
+            "gap": "+27.617s",
+            "points": 0
+          },
+          {
+            "pos": "12",
+            "name": "Martinius Stenshorne",
+            "team": "Rodin Motorsport",
+            "gap": "+29.331s",
+            "points": 0
+          },
+          {
+            "pos": "13",
+            "name": "Nicola Lacorte",
+            "team": "Prema Racing",
+            "gap": "+36.295s",
+            "points": 0
+          },
+          {
+            "pos": "14",
+            "name": "Roman Bilinski",
+            "team": "Hitech",
+            "gap": "+36.967s",
+            "points": 0
+          },
+          {
+            "pos": "15",
+            "name": "Emerson Fittipaldi Jr.",
+            "team": "AIX Racing",
+            "gap": "+38.302s",
+            "points": 0
+          },
+          {
+            "pos": "16",
+            "name": "John Bennett",
+            "team": "Trident",
+            "gap": "+39.251s",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Dino Beganovic",
+            "team": "DAMS Lucas Oil",
+            "gap": "+40.026s",
+            "points": 0
+          },
+          {
+            "pos": "18",
+            "name": "Tasanapol Inthraphuvasak",
+            "team": "ART Grand Prix",
+            "gap": "+44.937s",
+            "points": 0
+          },
+          {
+            "pos": "19",
+            "name": "Mari Boya",
+            "team": "Prema Racing",
+            "gap": "+51.532s",
+            "points": 0
+          },
+          {
+            "pos": "20",
+            "name": "Freddie Slater",
+            "team": "Invicta Racing",
+            "gap": "+57.295s",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Nicolás Pino",
+            "team": "AIX Racing",
+            "gap": "21 giri",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Rafael Villagómez",
+            "team": "Van Amersfoort Racing",
+            "gap": "5 giri · incidente",
+            "points": 0
           }
         ]
       },

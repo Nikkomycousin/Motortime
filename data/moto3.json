@@ -149,59 +149,36 @@
       "url": "https://www.motogp.com/en/news/2026/10/10/quiles-se-proclama-campeon-del-mundo-de-moto3-con-una-nueva-victoria/1174842",
       "published": "2026-10-11T08:00:00Z",
       "top": false
+    },
+    {
+      "id": "2026-11-30-moto3-calendario-2027",
+      "title": "Calendario 2027: 22 GP dalla Thailandia a Valencia, debuttano Buenos Aires e Adelaide",
+      "summary": "Il Mondiale 2027 scatterà a Buriram il 7 marzo e chiuderà a Valencia il 28 novembre. Tornano l'Argentina, con il nuovo tracciato di Buenos Aires, e l'Australia, che si sposta sul circuito cittadino di Adelaide.",
+      "tag": "Calendario",
+      "source": "MotoGP.com",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+      "published": "2026-09-25T12:00:00Z",
+      "top": false
     }
   ],
   "info": {
-    "updated": "2026-11-30T07:55:00Z"
+    "updated": "2026-11-30T10:10:00Z",
+    "nextGp": {
+      "name": "GP di Thailandia",
+      "circuit": "Chang International Circuit, Buriram",
+      "date": "2027-03-06T23:00:00Z",
+      "dateOnly": true,
+      "label": "Gara",
+      "note": "Primo round del Mondiale 2027"
+    }
   },
   "weekend": {
-    "gp": "GP di Valencia",
-    "circuit": "Circuit Ricardo Tormo, Valencia",
-    "lat": 39.485,
-    "lon": -0.63,
-    "updated": "2026-11-24T10:55:00Z",
-    "tv8note": "TV8 trasmette in diretta le qualifiche del sabato; la gara della domenica va su TV8 in differita alle 14:00. Diretta integrale su Sky Sport MotoGP e NOW.",
-    "sessions": [
-      {
-        "name": "Prove libere 1",
-        "start": "2026-11-27T08:00:00Z",
-        "end": "2026-11-27T08:35:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW"
-      },
-      {
-        "name": "Practice",
-        "start": "2026-11-27T12:15:00Z",
-        "end": "2026-11-27T12:50:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW"
-      },
-      {
-        "name": "Prove libere 2",
-        "start": "2026-11-28T07:40:00Z",
-        "end": "2026-11-28T08:10:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW"
-      },
-      {
-        "name": "Qualifiche",
-        "start": "2026-11-28T11:45:00Z",
-        "end": "2026-11-28T12:25:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW · TV8",
-        "key": true,
-        "tv8": {
-          "live": true,
-          "time": "2026-11-28T11:45:00Z"
-        }
-      },
-      {
-        "name": "Gara",
-        "start": "2026-11-29T10:00:00Z",
-        "live": "Diretta Sky Sport MotoGP · NOW · TV8 (differita)",
-        "key": true,
-        "tv8": {
-          "live": false,
-          "time": "2026-11-29T13:00:00Z"
-        }
-      }
-    ]
+    "gp": "GP di Thailandia",
+    "circuit": "Chang International Circuit, Buriram",
+    "lat": 14.96,
+    "lon": 103.09,
+    "updated": "2026-11-30T10:10:00Z",
+    "sessions": []
   },
   "results": {
     "gp": "GP di Valencia",
@@ -877,183 +854,140 @@
     ]
   },
   "calendar": {
-    "season": 2026,
-    "updated": "2026-11-29T11:05:00Z",
+    "season": 2027,
+    "updated": "2026-11-30T10:10:00Z",
     "rounds": [
       {
         "round": 1,
         "name": "GP di Thailandia",
         "circuit": "Buriram",
-        "date": "2026-03-01",
-        "winner": "David Almansa",
-        "team": "Intact GP · KTM"
+        "date": "2027-03-07"
       },
       {
         "round": 2,
-        "name": "GP del Brasile",
-        "circuit": "Goiânia",
-        "date": "2026-03-22",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP del Qatar",
+        "circuit": "Lusail",
+        "date": "2027-03-14"
       },
       {
         "round": 3,
-        "name": "GP delle Americhe",
-        "circuit": "Circuit of the Americas",
-        "date": "2026-03-29",
-        "winner": "Guido Pini",
-        "team": "Leopard · Honda"
+        "name": "GP del Brasile",
+        "circuit": "Goiânia",
+        "date": "2027-04-04"
       },
       {
         "round": 4,
-        "name": "GP di Spagna",
-        "circuit": "Jerez",
-        "date": "2026-04-26",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP d'Argentina",
+        "circuit": "Buenos Aires (Oscar y Juan Gálvez)",
+        "date": "2027-04-11"
       },
       {
         "round": 5,
-        "name": "GP di Francia",
-        "circuit": "Le Mans",
-        "date": "2026-05-10",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP delle Americhe",
+        "circuit": "Austin",
+        "date": "2027-04-25"
       },
       {
         "round": 6,
-        "name": "GP di Catalogna",
-        "circuit": "Barcellona",
-        "date": "2026-05-17",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP di Spagna",
+        "circuit": "Jerez",
+        "date": "2027-05-09"
       },
       {
         "round": 7,
-        "name": "GP d'Italia",
-        "circuit": "Mugello",
-        "date": "2026-05-31",
-        "winner": "Brian Uriarte",
-        "team": "Red Bull KTM Ajo · KTM"
+        "name": "GP di Francia",
+        "circuit": "Le Mans",
+        "date": "2027-05-16"
       },
       {
         "round": 8,
-        "name": "GP d'Ungheria",
-        "circuit": "Balaton Park",
-        "date": "2026-06-07",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP d'Italia",
+        "circuit": "Mugello",
+        "date": "2027-05-30"
       },
       {
         "round": 9,
-        "name": "GP della Repubblica Ceca",
-        "circuit": "Brno",
-        "date": "2026-06-21",
-        "winner": "Hakim Danish",
-        "team": "MSI · KTM"
+        "name": "GP di Catalogna",
+        "circuit": "Barcellona",
+        "date": "2027-06-13"
       },
       {
         "round": 10,
         "name": "GP d'Olanda",
         "circuit": "Assen",
-        "date": "2026-06-28",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "date": "2027-06-27"
       },
       {
         "round": 11,
         "name": "GP di Germania",
         "circuit": "Sachsenring",
-        "date": "2026-07-12",
-        "winner": "Brian Uriarte",
-        "team": "Red Bull KTM Ajo · KTM"
+        "date": "2027-07-11"
       },
       {
         "round": 12,
-        "name": "GP di Gran Bretagna",
-        "circuit": "Silverstone",
-        "date": "2026-08-09",
-        "winner": "David Almansa",
-        "team": "Intact GP · KTM"
+        "name": "GP della Repubblica Ceca",
+        "circuit": "Brno",
+        "date": "2027-07-18"
       },
       {
         "round": 13,
-        "name": "GP di Aragona",
-        "circuit": "MotorLand Aragón",
-        "date": "2026-08-30",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP di Gran Bretagna",
+        "circuit": "Silverstone",
+        "date": "2027-08-15"
       },
       {
         "round": 14,
-        "name": "GP di San Marino",
-        "circuit": "Misano",
-        "date": "2026-09-13",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP d'Austria",
+        "circuit": "Red Bull Ring",
+        "date": "2027-08-29"
       },
       {
         "round": 15,
-        "name": "GP d'Austria",
-        "circuit": "Red Bull Ring",
-        "date": "2026-09-20",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP di San Marino",
+        "circuit": "Misano",
+        "date": "2027-09-12"
       },
       {
         "round": 16,
-        "name": "GP del Giappone",
-        "circuit": "Motegi",
-        "date": "2026-10-04",
-        "winner": "David Almansa",
-        "team": "Intact GP · KTM"
+        "name": "GP d'Aragona",
+        "circuit": "MotorLand Aragón",
+        "date": "2027-09-19"
       },
       {
         "round": 17,
-        "name": "GP d'Indonesia",
-        "circuit": "Mandalika",
-        "date": "2026-10-11",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP del Portogallo",
+        "circuit": "Portimão",
+        "date": "2027-10-03"
       },
       {
         "round": 18,
-        "name": "GP d'Australia",
-        "circuit": "Phillip Island",
-        "date": "2026-10-25",
-        "status": "Annullata"
+        "name": "GP del Giappone",
+        "circuit": "Motegi",
+        "date": "2027-10-17"
       },
       {
         "round": 19,
         "name": "GP della Malesia",
         "circuit": "Sepang",
-        "date": "2026-11-01",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "date": "2027-10-24"
       },
       {
         "round": 20,
-        "name": "GP del Qatar",
-        "circuit": "Lusail",
-        "date": "2026-11-08",
-        "winner": "David Almansa",
-        "team": "Intact GP · KTM"
+        "name": "GP d'Indonesia",
+        "circuit": "Mandalika",
+        "date": "2027-10-31"
       },
       {
         "round": 21,
-        "name": "GP del Portogallo",
-        "circuit": "Portimão",
-        "date": "2026-11-22",
-        "winner": "Máximo Quiles",
-        "team": "Aspar · KTM"
+        "name": "GP d'Australia",
+        "circuit": "Adelaide (circuito cittadino)",
+        "date": "2027-11-14"
       },
       {
         "round": 22,
         "name": "GP di Valencia",
-        "circuit": "Ricardo Tormo",
-        "date": "2026-11-29",
-        "winner": "David Almansa",
-        "team": "Intact GP · KTM"
+        "circuit": "Valencia",
+        "date": "2027-11-28"
       }
     ]
   }
