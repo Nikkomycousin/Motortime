@@ -281,6 +281,27 @@ def with_link(it):
     return it["caption"].replace(": link in bio (motortimeitalia.it)", f" 👉 {site} (link cliccabile in bio)")
 
 
+def extra_reel_items(arg, state):
+    """Reel a richiesta (avvio manuale del workflow): "campionato:sessione", es. "f1:Gara".
+    Usa gli ultimi risultati del sito; esce solo su Instagram e una volta sola."""
+    key, _, label = arg.partition(":")
+    r = sc.load(key).get("results") or {}
+    upd = sc.parse(r.get("updated"))
+    if key not in MAIN or not r.get("gp") or not upd:
+        return []
+    out = []
+    for it in results_items(upd + timedelta(minutes=5), {}):
+        if it["key"] == key and it["tab"]["label"] == (label or "Gara") and it["res"].get("gp") == r["gp"]:
+            sid = "reel:" + it["sid"]
+            if sid in state:
+                continue
+            it.update({"sid": sid, "reel_only": True, "carousel": False, "name": it["name"] + "-extra",
+                       "caption": it["caption"].replace("👉 Scorri per la top 10 e la classifica\n", "").replace("👉 Scorri per la top 10\n", "")})
+            out.append(it)
+            break
+    return out
+
+
 def plan():
     fonts = sys.argv[sys.argv.index("--fonts") + 1]
     sc.FLAGS = sys.argv[sys.argv.index("--flags") + 1] if "--flags" in sys.argv else None
@@ -289,7 +310,9 @@ def plan():
     first_run = state is None
     state = state or {}
     os.makedirs(BUILD, exist_ok=True)
-    items = (results_items(now, state) + day_items(now, state) + weekend_items(now, state)
+    extra = sys.argv[sys.argv.index("--extra-reel") + 1] if "--extra-reel" in sys.argv else ""
+    items = ((extra_reel_items(extra, state) if extra else [])
+             + results_items(now, state) + day_items(now, state) + weekend_items(now, state)
              + calendar_items(now, state) + news_items(now, state))
     if first_run:  # al primo avvio non pubblica risultati vecchi
         for it in [i for i in items if i["kind"] == "results"]:
@@ -454,6 +477,17 @@ def publish():
                 print(f"Facebook non pubblicato ({it['name']}): {ex}", file=sys.stderr)
             continue
         has_reel = it.get("reel") and os.path.exists(os.path.join(OUT, it["reel"]))
+        if it.get("reel_only"):  # Reel a richiesta: solo Instagram
+            try:
+                if not has_reel:
+                    raise RuntimeError("video mancante")
+                publish_reel(video_url(base, it["reel"]), it["caption"], token)
+                state[it["sid"]] = now.isoformat()
+                done += 1
+                print("pubblicato (reel):", it["name"])
+            except Exception as ex:
+                print(f"Reel non pubblicato ({it['name']}): {ex}", file=sys.stderr)
+            continue
         slides = [s for s in (it.get("slides") or []) if os.path.exists(os.path.join(OUT, s))]
         try:
             if len(slides) > 1:  # gara: carosello (podio, top 10, classifica) + Reel a parte
