@@ -274,6 +274,13 @@ def calendar_items(now, state):
     return items
 
 
+def with_link(it):
+    """Nella didascalia l'indirizzo della pagina del campionato (su Instagram si clicca dalla bio)."""
+    slug = "" if it["kind"] == "news" else SLUG.get(it["key"], "")
+    site = "motortimeitalia.it" + (f"/{slug}" if slug else "")
+    return it["caption"].replace(": link in bio (motortimeitalia.it)", f" 👉 {site} (link cliccabile in bio)")
+
+
 def plan():
     fonts = sys.argv[sys.argv.index("--fonts") + 1]
     sc.FLAGS = sys.argv[sys.argv.index("--flags") + 1] if "--flags" in sys.argv else None
@@ -325,6 +332,7 @@ def plan():
         if it.get("carousel") and pages.get(n + "-2"):
             it["slides"] = [n + ".png"] + [f"{n}-{i}.png" for i in (2, 3) if pages.get(f"{n}-{i}")]
         it.pop("res", None)
+        it["caption"] = with_link(it)
         pending.append(it)
     json.dump(pending, open(os.path.join(BUILD, "pending.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # pulizia: immagini e video pubblicati da più di 14 giorni (i video, più pesanti, dopo 3)
@@ -408,7 +416,8 @@ def publish_reel(url, caption, token):
 
 
 def fb_post(it, base, token):
-    msg = it["caption"].replace("link in bio (motortimeitalia.it)", f"https://motortimeitalia.it/{SLUG.get(it['key'], '')}/")
+    msg = re.sub(r"motortimeitalia\.it(/[\w-]+)? \(link cliccabile in bio\)", lambda m: f"https://motortimeitalia.it{m.group(1) or ''}/", it["caption"])
+    msg = msg.replace("link in bio (motortimeitalia.it)", f"https://motortimeitalia.it/{SLUG.get(it['key'], '')}/")
     msg = msg.replace("👉 Scorri per la top 10", "👉 Nelle foto la top 10")
     slides = [s for s in (it.get("slides") or []) if os.path.exists(os.path.join(OUT, s))] or [it["image"]]
     if len(slides) == 1:
