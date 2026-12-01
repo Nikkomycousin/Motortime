@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-01-test-valencia-850-al-via",
+      "title": "Test di Valencia al via: in pista le prime MotoGP 850 con le gomme Pirelli",
+      "summary": "A Valencia è cominciata la giornata di test che apre il nuovo ciclo tecnico: le moto da 850 cc girano per la prima volta in un test ufficiale con le coperture Pirelli. Tra gli osservati speciali Bagnaia al debutto con l'Aprilia e Márquez, in pista con la Ducati dopo il ritiro.",
+      "tag": "Mondiale",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/live/1044238/motogp-valencia-test-live-updates-new-850cc-era-begins",
+      "published": "2026-12-01T10:30:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-30-marquez-confermato-test-valencia",
       "title": "Ufficiale: Márquez in pista al test di Valencia con la Ducati 850",
       "summary": "Due giorni dopo l'addio alle corse, Marc Márquez sarà al via del test di Valencia con il prototipo Ducati da 850 cc: per lui sarà l'ultima uscita in sella a una MotoGP.",
@@ -560,7 +570,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-01T07:55:00Z",
+    "updated": "2026-12-01T10:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
