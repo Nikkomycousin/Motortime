@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "2026-11-30-marquez-confermato-test-valencia",
+      "title": "Ufficiale: Márquez in pista al test di Valencia con la Ducati 850",
+      "summary": "Due giorni dopo l'addio alle corse, Marc Márquez sarà al via del test di Valencia con il prototipo Ducati da 850 cc: per lui sarà l'ultima uscita in sella a una MotoGP.",
+      "tag": "Ducati",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/motogp/news/marquez-set-for-tuesdays-valencia-test-in-final-motogp-outing/10879447/",
+      "published": "2026-11-30T14:00:00Z"
+    },
+    {
       "id": "2026-11-30-marquez-test-valencia",
       "title": "Márquez, appena ritirato, potrebbe girare nel test di Valencia",
       "summary": "Nonostante l'addio alle corse dopo la gara di domenica, Marc Márquez potrebbe tornare in sella già martedì nel test di Valencia. La sua presenza servirebbe a Ducati per raccogliere riferimenti sulla nuova moto 850.",
@@ -551,7 +560,7 @@
     }
   ],
   "info": {
-    "updated": "2026-11-30T23:50:00Z",
+    "updated": "2026-12-01T07:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
