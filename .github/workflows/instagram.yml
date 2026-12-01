@@ -35,9 +35,10 @@ jobs:
           cp $N/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2 $N/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2 $N/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2 build/fonts/
           python3 tools/instagram_post.py plan --fonts "file://$PWD/build/fonts" --flags "$N/flag-icons/flags/4x3" ${{ inputs.fb_catchup && '--fb-catchup' || '' }} | tee build/plan.txt
           grep -q "^work=1" build/plan.txt && echo "work=1" >> "$GITHUB_OUTPUT" || echo "work=0" >> "$GITHUB_OUTPUT"
-      - name: Crea le immagini
+      - name: Crea immagini e video
         if: steps.plan.outputs.work == '1'
         run: |
+          command -v ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
           cd build/node && npm i --no-audit --no-fund playwright@1 > /dev/null && npx playwright install --with-deps chromium > /dev/null
           cd ../.. && NODE_PATH=$PWD/build/node/node_modules node tools/render_cards.js build/social social
       - name: Carica le immagini

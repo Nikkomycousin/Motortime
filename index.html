@@ -607,6 +607,13 @@ document.head.appendChild(l)})()</script>
   .mtlogo{height:14.5px;width:auto;display:block;overflow:visible;flex:none}
   :root[data-theme=light] .mtlogo{--logo-w:#cfcac1}
   @media (max-width:380px){.mtlogo{height:12px}}@media (min-width:1024px){.mtlogo{height:20px}}
+  /* invito a seguire i canali social */
+  .follow{margin:18px 0 6px;padding:16px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .follow b{display:block;font-size:16.5px;color:var(--text);margin-bottom:4px}
+  .follow span{display:block;font-size:14px;color:var(--muted);line-height:1.45}
+  .fbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .fbtn a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px}
+  .fbtn .ig{background:linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888)}.fbtn .tg{background:#229ED9}.fbtn .fb{background:#1877F2}
 </style>
 <script data-goatcounter="https://motortimeitalia.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -645,14 +652,18 @@ document.head.appendChild(l)})()</script>
   </nav>
 
   <div class="maincol">
-  <section id="v-home"><div id="home"><div class="skel"></div><div class="skel"></div></div></section>
+  <section id="v-home"><div id="home"><div class="skel"></div><div class="skel"></div></div>
+    <aside class="follow"><div><b>Non perdere orari e risultati</b><span>Ogni weekend gli orari in ora italiana, il promemoria prima della gara e il podio appena finisce.</span></div>
+    <div class="fbtn"><a href="https://www.instagram.com/motortime_italia/" rel="noopener" target="_blank" class="ig">Instagram</a><a href="https://t.me/motortimeitalia" rel="noopener" target="_blank" class="tg">Telegram</a><a href="https://www.facebook.com/1470016799533338" rel="noopener" target="_blank" class="fb">Facebook</a></div></aside></section>
   <section id="v-news">
     <nav class="chips" id="chips"></nav>
     <main id="list">
       <div class="skel"></div><div class="skel"></div><div class="skel"></div>
     </main>
   </section>
-  <section id="v-sched" hidden><div id="sched"></div></section>
+  <section id="v-sched" hidden><div id="sched"></div>
+    <aside class="follow"><div><b>Non perdere orari e risultati</b><span>Ogni weekend gli orari in ora italiana, il promemoria prima della gara e il podio appena finisce.</span></div>
+    <div class="fbtn"><a href="https://www.instagram.com/motortime_italia/" rel="noopener" target="_blank" class="ig">Instagram</a><a href="https://t.me/motortimeitalia" rel="noopener" target="_blank" class="tg">Telegram</a><a href="https://www.facebook.com/1470016799533338" rel="noopener" target="_blank" class="fb">Facebook</a></div></aside></section>
   <section id="v-results" hidden><div id="results"></div></section>
   <section id="v-video" hidden><div id="videos"></div></section>
   <section id="v-drivers" hidden>
@@ -662,7 +673,7 @@ document.head.appendChild(l)})()</script>
     <div id="h2h" hidden></div>
   </section>
   <section id="v-cal" hidden><div id="cal"></div></section>
-  <footer>Orari italiani, TV, risultati e notizie di Formula 1, F2, F3, MotoGP, Moto2, Moto3, Superbike ed endurance (WEC, ELMS, IMSA, Asian Le Mans).<br>Notizie riassunte dalle principali testate di motorsport: tocca una notizia per aprire l'articolo originale.<br>Motortime è un sito indipendente, non affiliato a Formula 1, FIA, MotoGP, Dorna, WorldSBK o ai team citati.<br>Orari e classifiche: <a href="formula-1/">Formula 1</a> · <a href="formula-2/">F2</a> · <a href="formula-3/">F3</a> · <a href="motogp/">MotoGP</a> · <a href="moto2/">Moto2</a> · <a href="moto3/">Moto3</a> · <a href="superbike/">Superbike</a> · <a href="supersport/">Supersport</a> · <a href="world-sportbike/">World Sportbike</a> · <a href="wec/">WEC</a> · <a href="elms/">ELMS</a> · <a href="imsa/">IMSA</a> · <a href="asian-le-mans/">Asian Le Mans</a><br><a href="https://t.me/motortimeitalia" rel="noopener" target="_blank">📣 Canale Telegram: orari, promemoria e risultati</a><br><a href="info.html#note-legali">Note legali</a> · <a href="info.html#privacy">Privacy e cookie</a> · <a href="info.html#contatti">Contatti</a></footer>
+  <footer>Orari italiani, TV, risultati e notizie di Formula 1, F2, F3, MotoGP, Moto2, Moto3, Superbike ed endurance (WEC, ELMS, IMSA, Asian Le Mans).<br>Notizie riassunte dalle principali testate di motorsport: tocca una notizia per aprire l'articolo originale.<br>Motortime è un sito indipendente, non affiliato a Formula 1, FIA, MotoGP, Dorna, WorldSBK o ai team citati.<br>Orari e classifiche: <a href="formula-1/">Formula 1</a> · <a href="formula-2/">F2</a> · <a href="formula-3/">F3</a> · <a href="motogp/">MotoGP</a> · <a href="moto2/">Moto2</a> · <a href="moto3/">Moto3</a> · <a href="superbike/">Superbike</a> · <a href="supersport/">Supersport</a> · <a href="world-sportbike/">World Sportbike</a> · <a href="wec/">WEC</a> · <a href="elms/">ELMS</a> · <a href="imsa/">IMSA</a> · <a href="asian-le-mans/">Asian Le Mans</a><br><a href="https://www.instagram.com/motortime_italia/" rel="noopener" target="_blank">📸 Instagram</a> · <a href="https://t.me/motortimeitalia" rel="noopener" target="_blank">📣 Telegram</a> · <a href="https://www.facebook.com/1470016799533338" rel="noopener" target="_blank">👍 Facebook</a><br><a href="info.html#note-legali">Note legali</a> · <a href="info.html#privacy">Privacy e cookie</a> · <a href="info.html#contatti">Contatti</a></footer>
   </div>
   </div>
   <div class="modal" id="calModal" hidden>

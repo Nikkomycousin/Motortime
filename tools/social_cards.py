@@ -225,11 +225,54 @@ def chips(s):
     return "".join(out)
 
 
-def page(key, h, body, fonts):
-    name, tag, color = SERIES[key]
-    return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><style>{css(fonts)}</style></head>
-<body class="{"story" if h > 1500 else ""}" style="--c:{color};--h:{h}px"><div class="kerb"></div><div class="glow"></div><div class="card">
-<div class="top">{logo()}<span class="tag">{e(tag)}</span></div>{body}</div></body></html>"""
+REEL_CSS = """
+@keyframes mtFade{from{opacity:0}to{opacity:1}}
+@keyframes mtSlide{from{opacity:0;transform:translateX(-70px)}to{opacity:1;transform:none}}
+@keyframes mtRise{from{opacity:0;transform:translateY(120px)}to{opacity:1;transform:none}}
+@keyframes mtPop{0%{opacity:0;transform:translateY(140px) scale(.9)}70%{opacity:1;transform:translateY(-10px) scale(1.04)}100%{opacity:1;transform:none}}
+@keyframes mtKerb{from{background-position:0 0}to{background-position:-880px 0}}
+.reel .kerb{animation:mtKerb 9s linear both}
+.reel .top{animation:mtFade .5s both}
+.reel .kicker{animation:mtSlide .6s .25s both}
+.reel h1{animation:mtSlide .7s .4s both}
+.reel .sub{animation:mtFade .6s .7s both}
+.reel .p.p3{animation:mtRise .6s 1.1s both}.reel .p.p2{animation:mtRise .6s 1.45s both}.reel .p.p1{animation:mtPop .8s 1.85s both}
+.reel .anim{animation:mtSlide .5s calc(1.1s + var(--d) * .14s) both}
+.reel .podium ~ .anim, .reel .podium ~ * .anim{animation-delay:calc(2.9s + var(--d) * .1s)}
+.reel .mini,.reel .sec{animation:mtFade .6s 2.7s both}
+.reel .foot{animation:mtFade .6s 3.6s both}
+.reel .days{justify-content:center;gap:64px;margin-top:40px}
+.reel .row{padding:26px 0}.reel .t{font-size:84px;width:260px}.reel .n{font-size:62px}.reel .row:not(.key) .t{font-size:66px}.reel .row:not(.key) .n{font-size:50px}
+.reel .chip{font-size:31px}.reel .day h3{font-size:36px}
+.reel .podium{margin-top:90px;gap:26px}.reel .p{padding:34px 26px}.reel .p .nm{font-size:46px}.reel .p.p1 .nm{font-size:54px}.reel .p .tm{font-size:30px}
+.reel .p .pos{font-size:80px}.reel .p.p1 .pos{font-size:104px}
+.reel .sec{margin-top:70px;font-size:32px}.reel .li{font-size:42px;padding:18px 0}.reel .li .nm small{font-size:30px}.reel .mini div{font-size:32px}
+.cta{position:absolute;left:72px;right:72px;bottom:190px;background:var(--c);color:#fff;border-radius:22px;padding:30px 36px;font-size:40px;font-weight:800;line-height:1.2;animation:mtPop .8s 4.6s both;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.cta small{display:block;font-size:30px;font-weight:600;opacity:.9;margin-top:6px}
+"""
+
+
+def animate(html_body):
+    """Per i Reel: numera righe e titoli dei giorni, che entrano uno dopo l'altro."""
+    n = [0]
+
+    def sub(m):
+        n[0] += 1
+        return f'{m.group(1)} anim" style="--d:{n[0]}"'
+    return re.sub(r'(class="(?:row|li|day-h)(?: [^"]*)?)"', sub, html_body)
+
+
+CTA = '<div class="cta">Segui @motortime_italia<small>Orari in ora italiana e risultati di F1, MotoGP e WEC</small></div>'
+
+
+def page(key, h, body, fonts, reel=False, tag=None):
+    name, tag0, color = SERIES[key]
+    tag = tag or tag0
+    if reel:
+        body = animate(body.replace("<h3>", '<h3 class="day-h">'))
+    return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><style>{css(fonts)}{REEL_CSS if reel else ""}</style></head>
+<body class="{"story" if h > 1500 else ""}{" reel" if reel else ""}" style="--c:{color};--h:{h}px"><div class="kerb"></div><div class="glow"></div><div class="card">
+<div class="top">{logo()}<span class="tag">{e(tag)}</span></div>{body}</div>{CTA if reel else ""}</body></html>"""
 
 
 def wx_html(w, s):
@@ -242,7 +285,7 @@ def wx_html(w, s):
     return f'<span class="wx">{wx_icon(code)}{t}°C' + (f' <small>· pioggia {p}%</small>' if p else "") + "</span>"
 
 
-def weekend_card(key, fonts, story=False, day=None):
+def weekend_card(key, fonts, story=False, day=None, reel=False):
     """Orari del weekend. Con day (data italiana AAAA-MM-GG): solo le sessioni di quel giorno ("Oggi in pista")."""
     d = load(key)
     w = d.get("weekend") or {}
@@ -271,13 +314,25 @@ def weekend_card(key, fonts, story=False, day=None):
     body = (('<div class="big" style="display:contents">' if big else "") + f'<div class="kicker"><b>{"Oggi in pista" if day else "Orari TV"}</b> · {e(SERIES[key][0])}</div><h1>{e(gp)}</h1>'
             f'<div class="sub">{flag(w.get("circuit", "") + " " + w["gp"], FLAGS)}{e(w.get("circuit"))}</div><div class="days">{blocks}</div>'
             f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">Orari in ora italiana<br>Promemoria su Telegram: @motortimeitalia</span></div>' + ("</div>" if big else ""))
-    return page(key, 1920 if story else 1350, body, fonts)
+    return page(key, 1920 if story or reel else 1350, body, fonts, reel=reel)
 
 
-def results_card(key, fonts, tab=None):
-    """Scheda risultati. Senza tab: gara principale. Con tab ({label, cls}): quella sessione (qualifiche, sprint o gara)."""
+def gp_core(gp):
+    return re.sub(r"^(GP|Gran Premio)\s+(di|del|della|dell'|degli|d')\s*", "", str(gp or ""), flags=re.I).strip().lower()
+
+
+def standings_fresh(d, gp):
+    """La classifica è già aggiornata con questo GP? (se no, meglio non mostrarla)"""
+    after = str((d.get("standings") or {}).get("after") or "").lower()
+    core = gp_core(gp)
+    return bool(core) and core in after
+
+
+def results_card(key, fonts, tab=None, r=None, reel=False):
+    """Scheda risultati. Senza tab: gara principale. Con tab ({label, cls}): quella sessione (qualifiche, sprint o gara).
+    r: risultati da usare al posto di quelli del sito (risultati rapidi). reel: versione verticale animata."""
     d = load(key)
-    r = d.get("results") or {}
+    r = r or d.get("results") or {}
     if tab:
         sel = [t for t in (r.get("tabs") or []) if t.get("rows") and t.get("label") == tab.get("label")
                and (t.get("cls") or None) == (tab.get("cls") or None)]
@@ -320,12 +375,18 @@ def results_card(key, fonts, tab=None):
     st = d.get("standings") or {}
     drivers = st.get("drivers") or ((st.get("classes") or [{}])[0].get("drivers") or [])
     stand = ""
-    if drivers:
+    if drivers and standings_fresh(d, r.get("gp")):
         cl = (st.get("classes") or [{}])[0].get("cls")
         stand = f'<div class="sec">Classifica piloti{" " + e(cl) if cl else ""}</div><div class="list">' + "".join(
             f'<div class="li{" champ" if x.get("champion") and i == 0 else ""}"><span class="ps">{e(x.get("pos"))}</span>'
             f'<span class="nm">{e(x.get("name"))}<small>{e(x.get("team"))}</small></span><span class="pt">{e(x.get("points"))}</span></div>'
             for i, x in enumerate(drivers[:3 if endu else 5])) + "</div>"
+    else:  # classifica non ancora aggiornata con questo GP: al suo posto le posizioni dalla 4 alla 8
+        rest = [x for x in main["rows"] if str(x.get("pos")).isdigit() and 4 <= int(x["pos"]) <= (6 if endu else 8)]
+        if rest:
+            stand = f'<div class="sec">{"Griglia" if quali else "Ordine d" + chr(39) + "arrivo"}</div><div class="list">' + "".join(
+                f'<div class="li"><span class="ps">{e(x.get("pos"))}</span><span class="nm">{e(who(x)[0])}<small>{e(x.get("team") if not endu else "")}</small></span>'
+                f'<span class="pt">{e(x.get("time") if quali else x.get("gap", ""))}</span></div>' for x in rest) + "</div>"
     label = main.get("label", "Gara") + (f' · {main["cls"]}' if main.get("cls") else "")
     fl = flag(r["gp"] + " " + " ".join(x.get("circuit", "") for x in (d.get("calendar") or {}).get("rounds", []) if x.get("name") == r["gp"]), FLAGS)
     head = "Griglia di partenza" if quali else "Risultati"
@@ -333,6 +394,115 @@ def results_card(key, fonts, tab=None):
     body = (f'<div class="kicker">{fl}<b>{head}</b> · {e(label)}</div><h1>{e(r["gp"])}</h1>'
             f'<div class="podium">{podium}</div>{extra}{stand}<div style="flex:1"></div>'
             f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">{tail}<br>sul sito e su Telegram @motortimeitalia</span></div>')
+    return page(key, 1920 if reel else 1350, body, fonts, reel=reel)
+
+
+def table_card(key, fonts, tab, r=None):
+    """Seconda pagina del carosello: ordine d'arrivo dal 1° al 10° con distacchi."""
+    d = load(key)
+    r = r or d.get("results") or {}
+    main = next((t for t in (r.get("tabs") or []) if t.get("rows") and t.get("label") == tab.get("label")
+                 and (t.get("cls") or None) == (tab.get("cls") or None)), None)
+    if not main:
+        return None
+    endu = key in ("wec", "elms", "imsa", "alms")
+    rows = [x for x in main["rows"] if str(x.get("pos")).isdigit()][:10]
+    body = (f'<div class="kicker"><b>Top 10</b> · {e(main.get("label", "Gara"))}</div><h1>{e(r.get("gp"))}</h1>'
+            f'<div class="list" style="margin-top:36px">' + "".join(
+                f'<div class="li"><span class="ps"{" style=color:var(--c)" if x["pos"] == "1" else ""}>{e(x["pos"])}</span>'
+                f'<span class="nm">{e(car_name(x.get("team")) if endu else x.get("name"))}'
+                f'<small>{e(x.get("name") if endu else x.get("team"))}</small></span><span class="pt">{e(x.get("gap") or x.get("time") or "")}</span></div>'
+                for x in rows) + '</div><div style="flex:1"></div>'
+            f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">Ordine d\'arrivo completo<br>sul sito</span></div>')
+    return page(key, 1350, body, fonts)
+
+
+def standings_card(key, fonts, gp):
+    """Terza pagina del carosello: classifica piloti aggiornata (solo se il sito l'ha già aggiornata)."""
+    d = load(key)
+    if not standings_fresh(d, gp):
+        return None
+    st = d.get("standings") or {}
+    drivers = st.get("drivers") or ((st.get("classes") or [{}])[0].get("drivers") or [])
+    if not drivers:
+        return None
+    body = (f'<div class="kicker"><b>Classifica piloti</b> · {e(st.get("after") or "")}</div><h1>Mondiale {e(SERIES[key][1])}</h1>'
+            f'<div class="list" style="margin-top:36px">' + "".join(
+                f'<div class="li{" champ" if x.get("champion") and i == 0 else ""}"><span class="ps">{e(x.get("pos"))}</span>'
+                f'<span class="nm">{e(x.get("name"))}<small>{e(x.get("team"))}</small></span><span class="pt">{e(x.get("points"))}</span></div>'
+                for i, x in enumerate(drivers[:10])) + '</div><div style="flex:1"></div>'
+            f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">Classifica completa<br>sul sito</span></div>')
+    return page(key, 1350, body, fonts)
+
+
+def short_gp(name):
+    return re.sub(r"^(GP|Gran Premio)\s+(della|delle|degli|dell.|del|di|d.)\s*", "", name or "")
+
+
+def car_name(team):
+    return re.sub(r"\s*\(.*\)\s*$", "", team or "")
+
+
+def week_news(now, n=5):
+    """Le notizie principali degli ultimi 7 giorni di F1, MotoGP e WEC (prima quelle in evidenza)."""
+    out = []
+    for key in ("f1", "motogp", "wec"):
+        for x in load(key).get("news") or []:
+            d = parse(x.get("published"))
+            if d and now - timedelta(days=7) <= d <= now and x.get("title"):
+                out.append({**x, "key": key, "_d": d})
+    out.sort(key=lambda x: (not x.get("top"), -x["_d"].timestamp()))
+    picks, per = [], {}
+    for x in out:  # al massimo 2 per campionato, per varietà
+        if per.get(x["key"], 0) < 2 or len(out) < n * 2:
+            picks.append(x)
+            per[x["key"]] = per.get(x["key"], 0) + 1
+        if len(picks) == n:
+            break
+    return picks
+
+
+def news_card(fonts, now, story=False):
+    picks = week_news(now, 5 if story else 4)
+    if len(picks) < 3:
+        return None
+    start = (now - timedelta(days=7)).astimezone(ROME)
+    end = now.astimezone(ROME)
+    items = "".join(
+        f'<div class="nw"><span class="nt" style="background:{SERIES[x["key"]][2]}">{e(SERIES[x["key"]][1])}</span>'
+        f'<span class="nh">{e(x["title"])}</span></div>' for x in picks)
+    body = (f'<style>.nws{{margin-top:44px;display:flex;flex-direction:column;gap:{34 if story else 22}px;position:relative}}'
+            f'.nw{{background:#14161b;border-radius:16px;padding:{30 if story else 22}px 26px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}}'
+            f'.nt{{color:#fff;font-weight:800;font-size:22px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:5px}}'
+            f'.nh{{font-size:{40 if story else 34}px;font-weight:700;line-height:1.18}}</style>'
+            f'<div class="kicker"><b>La settimana</b> · {start.day} {MESI[start.month - 1]} – {end.day} {MESI[end.month - 1]}</div>'
+            f'<h1>Notizie da non perdere</h1><div class="nws">{items}</div><div style="flex:1"></div>'
+            f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">Tutte le notizie<br>aggiornate ogni giorno</span></div>')
+    return page("f1", 1920 if story else 1350, body, fonts, tag="News")
+
+
+def calendar_card(key, fonts):
+    cal = load(key).get("calendar") or {}
+    rounds = sorted([r for r in cal.get("rounds") or [] if r.get("date")], key=lambda r: r["date"])
+    if len(rounds) < 5:
+        return None
+    big = len(rounds) <= 12
+
+    def line(r):
+        d = datetime.fromisoformat(r["date"])
+        return (f'<div class="cr"><span class="cn">{e(r.get("round"))}</span><span class="cd">{d.day} {MESI[d.month - 1][:3]}</span>'
+                f'<span class="cg">{e(short_gp(r.get("name")))}</span></div>')
+    half = (len(rounds) + 1) // 2
+    cols = [rounds] if big else [rounds[:half], rounds[half:]]
+    fs = 34 if big else 27
+    body = (f'<style>.cal{{margin-top:40px;display:grid;grid-template-columns:{"1fr" if big else "1fr 1fr"};gap:0 36px;position:relative}}'
+            f'.cr{{display:flex;gap:16px;align-items:baseline;padding:{12 if big else 9}px 0;border-bottom:2px solid rgba(255,255,255,.07);font-size:{fs}px}}'
+            f'.cn{{font-family:JBM;font-weight:700;color:var(--c);width:{44 if big else 38}px}}'
+            f'.cd{{font-family:JBM;font-weight:500;color:#a3a6ad;width:{120 if big else 100}px;font-size:{fs - 4}px}}'
+            f'.cg{{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}}</style>'
+            f'<div class="kicker"><b>Calendario</b> · {len(rounds)} gare</div><h1>{e(SERIES[key][1])} {e(cal.get("season"))}</h1>'
+            f'<div class="cal">' + "".join(f'<div>{"".join(line(r) for r in c)}</div>' for c in cols) + '</div><div style="flex:1"></div>'
+            f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">Orari in ora italiana e TV<br>di ogni weekend sul sito</span></div>')
     return page(key, 1350, body, fonts)
 
 

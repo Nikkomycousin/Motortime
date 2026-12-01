@@ -366,7 +366,7 @@ def page(key, slug, full, short, color, unit, logo):
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../icon-180.png">
 {FONTS}
-<style>{CSS}</style>
+<style>{CSS}{FOLLOW_CSS}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {GC}
 </head>
@@ -378,10 +378,11 @@ def page(key, slug, full, short, color, unit, logo):
 <span class="tag">{e(short)}</span>
 <h1>{e(short)} {e(season)}: orari TV, risultati e classifica</h1>
 <p class="lead">{lead} Orari in ora italiana, aggiornati il {upd.astimezone(ROME).day} {MESI[upd.astimezone(ROME).month - 1]} alle {upd.astimezone(ROME):%H:%M}.</p>
+{FOLLOW}
 {body}
 <h2 style="margin-top:22px">Altri campionati</h2>
 <nav class="links" aria-label="Campionati">{''.join(others)}</nav>
-<a class="cta big" href="https://t.me/motortimeitalia" rel="noopener" style="background:#229ED9;color:#fff">📣 Seguici su Telegram: orari del weekend, promemoria e risultati</a>
+{FOLLOW}
 <a class="cta big" href="{app}">Segui {e(short)} su Motortime: conto alla rovescia, meteo e preferiti</a>
 </main>
 <footer>Motortime · orari italiani, TV, risultati e notizie del motorsport<br>
@@ -390,6 +391,18 @@ Sito indipendente, non affiliato ai campionati, alle federazioni o ai team citat
 </body>
 </html>
 """, upd
+
+
+IG_URL = "https://www.instagram.com/motortime_italia/"
+FB_URL = "https://www.facebook.com/1470016799533338"
+TG_URL = "https://t.me/motortimeitalia"
+FOLLOW = f"""<aside class="follow"><b>Non perdere orari e risultati</b><span>Ogni weekend gli orari in ora italiana, il promemoria prima della gara e il podio appena finisce.</span>
+<div class="fbtn"><a href="{IG_URL}" rel="noopener" target="_blank" style="background:linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888)">Instagram</a>
+<a href="{TG_URL}" rel="noopener" target="_blank" style="background:#229ED9">Telegram</a>
+<a href="{FB_URL}" rel="noopener" target="_blank" style="background:#1877F2">Facebook</a></div></aside>"""
+FOLLOW_CSS = (".follow{display:block;margin:18px 0;padding:16px 18px;border-radius:14px;background:rgba(127,127,127,.1);border:1px solid rgba(127,127,127,.22)}"
+              ".follow b{display:block;font-size:17px;margin-bottom:4px}.follow span{display:block;font-size:14.5px;opacity:.8;line-height:1.45}"
+              ".fbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.fbtn a{color:#fff!important;text-decoration:none;font-weight:700;font-size:14.5px;padding:9px 16px;border-radius:999px}")
 
 
 def main():

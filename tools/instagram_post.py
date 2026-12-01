@@ -24,6 +24,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import social_cards as sc  # noqa: E402
+import fast_results  # noqa: E402
 
 ROOT = sc.ROOT
 IG_USER = os.environ.get("IG_USER_ID", "17841480897571197")
@@ -34,15 +35,34 @@ GRAPH = "https://graph.facebook.com/v21.0"
 STATE = os.path.join(ROOT, "tools", "instagram_state.json")
 BUILD = os.path.join(ROOT, "build", "social")
 OUT = os.path.join(ROOT, "social")
+SITE_SOCIAL = "https://motortimeitalia.it/social"
 
 # Campionati pubblicati su Instagram e Facebook (solo questi, per non intasare il profilo)
 MAIN = ["f1", "motogp", "wec"]
+# Pochi hashtag mirati (italiani) rendono più dei lunghi elenchi
 TAGS = {
-    "f1": "#F1 #Formula1 #FormulaUno #F1Italia #Ferrari #SkySportF1 #TV8",
-    "motogp": "#MotoGP #Moto2 #Moto3 #MotoGPItalia #Ducati #Aprilia #SkySportMotoGP #TV8",
-    "wsbk": "#WorldSBK #Superbike #SBK #Ducati #Supersport",
-    "wec": "#WEC #FIAWEC #Endurance #Hypercar #FerrariHypercar #LeMans",
+    "f1": "#F1 #Formula1 #F1Italia #FormulaUno #Ferrari",
+    "motogp": "#MotoGP #MotoGPItalia #MotoMondiale #Ducati #Aprilia",
+    "wsbk": "#WorldSBK #Superbike #SBK",
+    "wec": "#WEC #FIAWEC #Hypercar #FerrariHypercar #Endurance",
+    "news": "#F1 #MotoGP #WEC #Motorsport #MotorsportItalia",
 }
+# Domanda in fondo alla didascalia: i commenti fanno girare il post
+ASK = {
+    "weekend": ["Chi vince questo weekend? Scrivilo nei commenti 👇", "Il vostro pronostico per il podio? 👇",
+                "Dove lo guardate: Sky, NOW o TV8? 👇"],
+    "day": ["Chi vince oggi? Scrivilo nei commenti 👇", "Il vostro pronostico per oggi? 👇", "Chi tifate oggi? 👇"],
+    "quali": ["Pole meritata? E in gara chi vince? 👇", "Chi vi ha sorpreso in qualifica? 👇", "Chi vince partendo da qui? 👇"],
+    "sprint": ["Chi vi ha sorpreso nella Sprint? 👇", "Voto da 1 a 10 alla Sprint? 👇"],
+    "race": ["Voto da 1 a 10 alla gara? 👇", "Chi è il vostro pilota del giorno? 👇", "Gara da ricordare o da dimenticare? 👇"],
+    "news": ["Qual è la notizia più importante della settimana? 👇", "Quale notizia vi ha sorpreso di più? 👇"],
+    "calendar": ["Quale gara aspettate di più? 👇", "Quale gara andrete a vedere dal vivo? 👇"],
+}
+
+
+def ask(kind, sid):
+    opts = ASK[kind]
+    return opts[sum(map(ord, sid)) % len(opts)]
 NAMES = {"f1": "Formula 1", "motogp": "MotoGP", "wsbk": "Superbike", "wec": "WEC"}
 
 
@@ -92,7 +112,7 @@ def weekend_items(now, state):
         cap = (f"🏁 {NAMES[key]} · {w['gp']}: gli orari del weekend in ora italiana e dove vederlo in TV\n\n"
                + "\n".join(lines) +
                "\n\n📲 Programma completo, meteo e risultati: link in bio (motortimeitalia.it)"
-               "\n🔔 Promemoria prima di ogni sessione sul canale Telegram @motortimeitalia\n\n" + TAGS[key])
+               "\n🔔 Promemoria prima di ogni sessione sul canale Telegram @motortimeitalia\n\n" + ask("weekend", sid) + "\n\n" + TAGS[key])
         items.append({"sid": sid, "ig": sid not in state, "name": f"weekend-{key}-{first:%Y%m%d}" + ("" if sid not in state else "-fb"), "kind": "weekend", "key": key, "caption": cap})
     return items
 
@@ -138,7 +158,7 @@ def day_items(now, state):
         cap = (f"📺 Oggi in pista · {NAMES[key]} · {w['gp']}\n\nGli orari di oggi in ora italiana e dove vederli:\n"
                + "\n".join(lines) +
                "\n\n📲 Programma completo e risultati: link in bio (motortimeitalia.it)"
-               "\n🔔 Promemoria prima di ogni sessione sul canale Telegram @motortimeitalia\n\n" + TAGS[key])
+               "\n🔔 Promemoria prima di ogni sessione sul canale Telegram @motortimeitalia\n\n" + ask("day", sid) + "\n\n" + TAGS[key])
         items.append({"sid": sid, "ig": sid not in state, "name": f"day-{key}-{today:%Y%m%d}" + ("" if sid not in state else "-fb"),
                       "kind": "day", "key": key, "day": today.isoformat(), "caption": cap})
     return items
@@ -154,42 +174,103 @@ def session_tabs(key, r):
     return sorted(tabs, key=rank)
 
 
+def result_sources(key, now):
+    """Risultati da considerare: quelli rapidi (appena finita la sessione) e quelli del sito."""
+    d = sc.load(key)
+    out = []
+    fast = fast_results.fetch(key, d, now)
+    if fast:
+        out.append(fast)
+    r = d.get("results") or {}
+    upd = sc.parse(r.get("updated"))
+    if r.get("gp") and upd and now - upd <= timedelta(hours=30):
+        out.append(r)
+    return out
+
+
 def results_items(now, state):
+    items, seen = [], set()
+    for key in MAIN:
+        for r in result_sources(key, now):
+            for t in session_tabs(key, r):
+                label = t.get("label") or "Gara"
+                sid = f"results:{key}:{r['gp']}:{t.get('cls') or ''}:{label}"
+                if sid in seen or (sid in state and (not FB_CATCHUP or "fb:" + sid in state)):
+                    continue
+                seen.add(sid)
+                pod = [x for x in t["rows"] if str(x.get("pos")) in ("1", "2", "3")][:3]
+                if len(pod) < 3:
+                    continue
+                endu = key == "wec"
+
+                def who(x):
+                    if endu:  # endurance: vettura e equipaggio
+                        return f"{x.get('team')} ({x.get('name')})"
+                    return f"{x.get('name')} ({x.get('team')})"
+                quali = t["kind"] == "quali"
+                main_race = not quali and label.startswith(("Gara", "Feature"))
+                if quali:
+                    tm = lambda x: f" · {x['time']}" if str(x.get("time") or "").strip("—- ") else ""
+                    lines = [f"🥇 Pole position: {who(pod[0])}{tm(pod[0])}",
+                             f"2️⃣ {who(pod[1])}{tm(pod[1])}", f"3️⃣ {who(pod[2])}{tm(pod[2])}"]
+                    cap = (f"⏱️ {NAMES[key]} · {r['gp']}: {label}, la griglia di partenza\n\n" + "\n".join(lines) +
+                           "\n\n📲 Griglia completa e orari della gara: link in bio (motortimeitalia.it)")
+                else:
+                    medals = "\n".join(f"{m} {who(x)}" for m, x in zip(["🥇", "🥈", "🥉"], pod))
+                    what = "della gara" if label.startswith("Gara") else f"della {label}"
+                    cap = (f"🏁 {NAMES[key]} · {r['gp']}: il podio {what}\n\n{medals}\n\n"
+                           + ("👉 Scorri per la top 10" + (" e la classifica" if sc.standings_fresh(sc.load(key), r["gp"]) else "") + "\n" if main_race else "")
+                           + "📲 Ordine d'arrivo completo e classifica: link in bio (motortimeitalia.it)")
+                kind_q = "quali" if quali else ("race" if main_race else "sprint")
+                cap += "\n🔔 Risultati e promemoria anche su Telegram @motortimeitalia\n\n" + ask(kind_q, sid) + "\n\n" + TAGS[key]
+                slug = "".join(c if c.isalnum() else "-" for c in f"{label}-{t.get('cls') or ''}".lower()).strip("-")
+                items.append({"sid": sid, "ig": sid not in state, "name": f"results-{key}-{slug}-{now:%Y%m%d%H}" + ("" if sid not in state else "-fb"),
+                              "kind": "results", "key": key, "tab": {"label": label, "cls": t.get("cls")}, "res": r,
+                              "carousel": main_race, "caption": cap})
+    return items
+
+
+def news_items(now, state):
+    """Il lunedì: le notizie principali della settimana (tutto l'anno, utile soprattutto d'inverno)."""
+    loc = now.astimezone(sc.ROME)
+    if loc.weekday() != 0 or loc.hour < 12:
+        return []
+    sid = f"news:{loc:%G-W%V}"
+    if sid in state and (not FB_CATCHUP or "fb:" + sid in state):
+        return []
+    picks = sc.week_news(now)
+    if len(picks) < 3:
+        return []
+    lines = "\n".join(f"• {x['title']}" for x in picks)
+    cap = (f"🗞️ La settimana nei motori: le notizie da non perdere di F1, MotoGP e WEC\n\n{lines}\n\n"
+           "📲 Tutte le notizie, aggiornate ogni giorno: link in bio (motortimeitalia.it)"
+           "\n🔔 Orari e risultati anche su Telegram @motortimeitalia\n\n" + ask("news", sid) + "\n\n" + TAGS["news"])
+    return [{"sid": sid, "ig": sid not in state, "name": f"news-{loc:%Y%m%d}" + ("" if sid not in state else "-fb"),
+             "kind": "news", "key": "f1", "caption": cap}]
+
+
+def calendar_items(now, state):
+    """Quando esce il calendario della nuova stagione: un post con tutte le gare (una volta sola)."""
     items = []
     for key in MAIN:
-        r = sc.load(key).get("results") or {}
-        upd = sc.parse(r.get("updated"))
-        if not r.get("gp") or not upd or now - upd > timedelta(hours=30):
+        cal = sc.load(key).get("calendar") or {}
+        rounds = [r for r in cal.get("rounds") or [] if r.get("date")]
+        if not cal.get("season") or len(rounds) < 5 or any(r.get("winner") for r in rounds):
+            continue  # solo un calendario nuovo, prima della prima gara
+        if min(r["date"] for r in rounds) < now.date().isoformat():
             continue
-        for t in session_tabs(key, r):
-            label = t.get("label") or "Gara"
-            sid = f"results:{key}:{r['gp']}:{t.get('cls') or ''}:{label}"
-            if sid in state and (not FB_CATCHUP or "fb:" + sid in state):
-                continue
-            pod = [x for x in t["rows"] if str(x.get("pos")) in ("1", "2", "3")][:3]
-            if len(pod) < 3:
-                continue
-            endu = key == "wec"
-
-            def who(x):
-                if endu:  # endurance: vettura e equipaggio
-                    return f"{x.get('team')} ({x.get('name')})"
-                return f"{x.get('name')} ({x.get('team')})"
-            if t["kind"] == "quali":
-                tm = lambda x: f" · {x['time']}" if str(x.get("time") or "").strip("—- ") else ""
-                lines = [f"🥇 Pole position: {who(pod[0])}{tm(pod[0])}",
-                         f"2️⃣ {who(pod[1])}{tm(pod[1])}", f"3️⃣ {who(pod[2])}{tm(pod[2])}"]
-                cap = (f"⏱️ {NAMES[key]} · {r['gp']}: {label}, la griglia di partenza\n\n" + "\n".join(lines) +
-                       "\n\n📲 Griglia completa e orari della gara: link in bio (motortimeitalia.it)")
-            else:
-                medals = "\n".join(f"{m} {who(x)}" for m, x in zip(["🥇", "🥈", "🥉"], pod))
-                what = "della gara" if label.startswith("Gara") else f"della {label}"
-                cap = (f"🏁 {NAMES[key]} · {r['gp']}: il podio {what}\n\n{medals}\n\n"
-                       "📲 Ordine d'arrivo completo e classifica: link in bio (motortimeitalia.it)")
-            cap += "\n🔔 Risultati e promemoria anche su Telegram @motortimeitalia\n\n" + TAGS[key]
-            slug = "".join(c if c.isalnum() else "-" for c in f"{label}-{t.get('cls') or ''}".lower()).strip("-")
-            items.append({"sid": sid, "ig": sid not in state, "name": f"results-{key}-{slug}-{now:%Y%m%d%H}" + ("" if sid not in state else "-fb"),
-                          "kind": "results", "key": key, "tab": {"label": label, "cls": t.get("cls")}, "caption": cap})
+        sid = f"calendar:{key}:{cal['season']}"
+        if sid in state and (not FB_CATCHUP or "fb:" + sid in state):
+            continue
+        first = min(rounds, key=lambda r: r["date"])
+        d = datetime.fromisoformat(first["date"])
+        cap = (f"📅 {NAMES[key]}: il calendario {cal['season']} con tutte le {len(rounds)} gare\n\n"
+               f"Si parte {d.day} {sc.MESI[d.month - 1]} con {first.get('name')}.\n\n"
+               "💾 Salvalo per averlo sempre a portata di mano\n"
+               "📲 Orari in ora italiana e canali TV di ogni weekend: link in bio (motortimeitalia.it)\n\n"
+               + ask("calendar", sid) + "\n\n" + TAGS[key])
+        items.append({"sid": sid, "ig": sid not in state, "name": f"calendar-{key}-{cal['season']}" + ("" if sid not in state else "-fb"),
+                      "kind": "calendar", "key": key, "caption": cap})
     return items
 
 
@@ -201,7 +282,8 @@ def plan():
     first_run = state is None
     state = state or {}
     os.makedirs(BUILD, exist_ok=True)
-    items = results_items(now, state) + day_items(now, state) + weekend_items(now, state)
+    items = (results_items(now, state) + day_items(now, state) + weekend_items(now, state)
+             + calendar_items(now, state) + news_items(now, state))
     if first_run:  # al primo avvio non pubblica risultati vecchi
         for it in [i for i in items if i["kind"] == "results"]:
             state[it["sid"]] = now.isoformat()
@@ -209,29 +291,54 @@ def plan():
         save_state(state, now)
     pending = []
     for it in items[:4]:  # al massimo 4 pubblicazioni per giro
+        pages = {}
+        k, n = it["key"], it["name"]
         if it["kind"] in ("weekend", "day"):
-            post = sc.weekend_card(it["key"], fonts, day=it.get("day"))
-            story = sc.weekend_card(it["key"], fonts, story=True, day=it.get("day")) if it["ig"] else None
-        else:
-            post, story = sc.results_card(it["key"], fonts, it.get("tab")), None
-        if not post:
+            pages[n] = sc.weekend_card(k, fonts, day=it.get("day"))
+            if it["ig"]:
+                pages[n + "-story"] = sc.weekend_card(k, fonts, story=True, day=it.get("day"))
+                if it["kind"] == "day":
+                    pages[n + "-reel"] = sc.weekend_card(k, fonts, day=it.get("day"), reel=True)
+        elif it["kind"] == "results":
+            pages[n] = sc.results_card(k, fonts, it.get("tab"), it.get("res"))
+            if it["ig"]:
+                pages[n + "-reel"] = sc.results_card(k, fonts, it.get("tab"), it.get("res"), reel=True)
+                if it.get("carousel"):
+                    pages[n + "-2"] = sc.table_card(k, fonts, it["tab"], it.get("res"))
+                    pages[n + "-3"] = sc.standings_card(k, fonts, it["res"].get("gp"))
+        elif it["kind"] == "news":
+            pages[n] = sc.news_card(fonts, now)
+            if it["ig"]:
+                pages[n + "-story"] = sc.news_card(fonts, now, story=True)
+        elif it["kind"] == "calendar":
+            pages[n] = sc.calendar_card(k, fonts)
+        if not pages.get(n):
             continue
-        open(os.path.join(BUILD, it["name"] + ".html"), "w", encoding="utf-8").write(post)
-        it["image"] = it["name"] + ".png"
-        if story:
-            open(os.path.join(BUILD, it["name"] + "-story.html"), "w", encoding="utf-8").write(story)
-            it["story"] = it["name"] + "-story.png"
+        for name, h in pages.items():
+            if h:
+                open(os.path.join(BUILD, name + ".html"), "w", encoding="utf-8").write(h)
+        it["image"] = n + ".png"
+        if pages.get(n + "-story"):
+            it["story"] = n + "-story.png"
+        if pages.get(n + "-reel"):
+            it["reel"] = n + "-reel.mp4"
+        if it.get("carousel") and pages.get(n + "-2"):
+            it["slides"] = [n + ".png"] + [f"{n}-{i}.png" for i in (2, 3) if pages.get(f"{n}-{i}")]
+        it.pop("res", None)
         pending.append(it)
     json.dump(pending, open(os.path.join(BUILD, "pending.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    # pulizia: immagini pubblicate da più di 14 giorni
+    # pulizia: immagini e video pubblicati da più di 14 giorni (i video, più pesanti, dopo 3)
     if os.path.isdir(OUT):
         for f in os.listdir(OUT):
             p = os.path.join(OUT, f)
-            if f.endswith(".png") and time.time() - os.path.getmtime(p) > 14 * 86400:
+            m = re.search(r"-(20\d{6})", f)
+            age = (now.date() - datetime.strptime(m.group(1), "%Y%m%d").date()).days if m else 0
+            if (f.endswith(".png") and (age > 14 or time.time() - os.path.getmtime(p) > 14 * 86400)) or (f.endswith(".mp4") and age > 3):
                 os.remove(p)
     print(f"work={1 if pending else 0}")
     for it in pending:
-        print("da pubblicare:", it["name"], "(+ storia)" if it.get("story") else "")
+        extra = [x for x, ok in (("storia", it.get("story")), ("reel", it.get("reel")), ("carosello", it.get("slides"))) if ok]
+        print("da pubblicare:", it["name"], f"(+ {', '.join(extra)})" if extra else "")
 
 
 def api(path, params, token):
@@ -244,8 +351,8 @@ def api(path, params, token):
         raise RuntimeError(e.read().decode(errors="replace")) from None
 
 
-def wait_ready(cid, token):
-    for _ in range(20):
+def wait_ready(cid, token, tries=20):
+    for _ in range(tries):
         q = urllib.parse.urlencode({"fields": "status_code", "access_token": token})
         with urllib.request.urlopen(f"{GRAPH}/{cid}?{q}", timeout=30) as r:
             st = json.loads(r.read()).get("status_code")
@@ -268,6 +375,52 @@ def publish_one(url, caption, token, story=False):
     return api(f"{IG_USER}/media_publish", {"creation_id": cid}, token)["id"]
 
 
+def publish_carousel(urls, caption, token):
+    kids = []
+    for u in urls:
+        kids.append(api(f"{IG_USER}/media", {"image_url": u, "is_carousel_item": "true"}, token)["id"])
+    for k in kids:
+        wait_ready(k, token)
+    cid = api(f"{IG_USER}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption}, token)["id"]
+    wait_ready(cid, token)
+    return api(f"{IG_USER}/media_publish", {"creation_id": cid}, token)["id"]
+
+
+def video_url(base, name):
+    """I video vanno serviti come video/mp4: si usa il sito (GitHub Pages) appena l'ha pubblicato."""
+    site = f"{SITE_SOCIAL}/{name}"
+    for _ in range(30):  # fino a ~6 minuti
+        try:
+            req = urllib.request.Request(site, method="HEAD", headers={"User-Agent": "Motortime/1.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                if r.status == 200 and "video" in (r.headers.get("Content-Type") or ""):
+                    return site
+        except Exception:
+            pass
+        time.sleep(12)
+    return f"{base}/{name}"
+
+
+def publish_reel(url, caption, token):
+    cid = api(f"{IG_USER}/media", {"media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": "true"}, token)["id"]
+    wait_ready(cid, token, tries=60)  # i video richiedono più tempo
+    return api(f"{IG_USER}/media_publish", {"creation_id": cid}, token)["id"]
+
+
+def fb_post(it, base, token):
+    msg = it["caption"].replace("link in bio (motortimeitalia.it)", f"https://motortimeitalia.it/{SLUG.get(it['key'], '')}/")
+    msg = msg.replace("👉 Scorri per la top 10", "👉 Nelle foto la top 10")
+    slides = [s for s in (it.get("slides") or []) if os.path.exists(os.path.join(OUT, s))] or [it["image"]]
+    if len(slides) == 1:
+        api(f"{FB_PAGE}/photos", {"url": f"{base}/{slides[0]}", "message": msg}, token)
+        return
+    ids = [api(f"{FB_PAGE}/photos", {"url": f"{base}/{s}", "published": "false"}, token)["id"] for s in slides]
+    params = {"message": msg}
+    for i, x in enumerate(ids):
+        params[f"attached_media[{i}]"] = json.dumps({"media_fbid": x})
+    api(f"{FB_PAGE}/feed", params, token)
+
+
 def publish():
     base = sys.argv[sys.argv.index("--base") + 1].rstrip("/")
     token = os.environ.get("META_PAGE_TOKEN", "").strip()
@@ -284,28 +437,44 @@ def publish():
     for it in pending:
         if not it.get("ig", True):  # recupero solo Facebook
             try:
-                msg = it["caption"].replace("link in bio (motortimeitalia.it)", f"https://motortimeitalia.it/{SLUG.get(it['key'], '')}/")
-                api(f"{FB_PAGE}/photos", {"url": f"{base}/{it['image']}", "message": msg}, token)
+                fb_post(it, base, token)
                 state["fb:" + it["sid"]] = now.isoformat()
                 done += 1
                 print("pubblicato su Facebook:", it["name"])
             except Exception as ex:
                 print(f"Facebook non pubblicato ({it['name']}): {ex}", file=sys.stderr)
             continue
+        has_reel = it.get("reel") and os.path.exists(os.path.join(OUT, it["reel"]))
+        slides = [s for s in (it.get("slides") or []) if os.path.exists(os.path.join(OUT, s))]
         try:
-            publish_one(f"{base}/{it['image']}", it["caption"], token)
+            if len(slides) > 1:  # gara: carosello (podio, top 10, classifica) + Reel a parte
+                publish_carousel([f"{base}/{s}" for s in slides], it["caption"], token)
+            elif has_reel:  # griglia, sprint, oggi in pista: Reel (se non riesce, immagine)
+                try:
+                    publish_reel(video_url(base, it["reel"]), it["caption"], token)
+                    has_reel = False  # già usato come post principale
+                except Exception as ex:
+                    print(f"Reel non riuscito ({it['name']}), pubblico l'immagine: {ex}", file=sys.stderr)
+                    has_reel = False
+                    publish_one(f"{base}/{it['image']}", it["caption"], token)
+            else:
+                publish_one(f"{base}/{it['image']}", it["caption"], token)
+            state[it["sid"]] = now.isoformat()
+            done += 1
+            print("pubblicato:", it["name"])
+            if has_reel:  # Reel in più dopo il carosello della gara
+                try:
+                    publish_reel(video_url(base, it["reel"]), it["caption"].replace("👉 Scorri per la top 10", "👉 Top 10 nel post del podio"), token)
+                except Exception as ex:
+                    print(f"Reel non pubblicato ({it['name']}): {ex}", file=sys.stderr)
             if it.get("story"):
                 try:
                     publish_one(f"{base}/{it['story']}", "", token, story=True)
                 except Exception as ex:  # la storia è un extra: se fallisce il post resta valido
                     print(f"Storia non pubblicata ({it['name']}): {ex}", file=sys.stderr)
-            state[it["sid"]] = now.isoformat()
-            done += 1
-            print("pubblicato:", it["name"])
-            # stesso post sulla Pagina Facebook (tentato una sola volta: se manca il permesso, lo segnala e basta)
+            # stesso post sulla Pagina Facebook (tentato una sola volta)
             try:
-                msg = it["caption"].replace("link in bio (motortimeitalia.it)", f"https://motortimeitalia.it/{SLUG.get(it['key'], '')}/")
-                api(f"{FB_PAGE}/photos", {"url": f"{base}/{it['image']}", "message": msg}, token)
+                fb_post(it, base, token)
                 state["fb:" + it["sid"]] = now.isoformat()
                 print("pubblicato su Facebook:", it["name"])
             except Exception as ex:

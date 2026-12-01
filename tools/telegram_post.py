@@ -21,6 +21,9 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fast_results  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "tools", "telegram_state.json")
 SITE = "https://motortimeitalia.it"
@@ -122,12 +125,25 @@ def reminder_msgs(now, state):
 def results_msgs(now, state):
     """Un messaggio per ogni sessione con classifica appena conclusa: qualifiche, sprint e gara.
     WEC: solo la classe Hypercar."""
-    out = []
+    out, seen = [], set()
     for key, name, slug, em in SERIES:
-        r = load(key).get("results") or {}
+        d = load(key)
+        sources = []
+        fast = fast_results.fetch(key, d, now)  # classifiche ufficiali appena finita la sessione
+        if fast:
+            sources.append(fast)
+        r = d.get("results") or {}
         upd = parse(r.get("updated"))
-        if not r.get("gp") or not upd or now - upd > timedelta(hours=30):
-            continue
+        if r.get("gp") and upd and now - upd <= timedelta(hours=30):
+            sources.append(r)
+        for r in sources:
+            out += session_msgs(key, name, slug, r, state, seen)
+    return out
+
+
+def session_msgs(key, name, slug, r, state, seen):
+    out = []
+    if True:
         tabs = [t for t in (r.get("tabs") or []) if t.get("rows") and t.get("kind") in ("race", "quali")]
         if key == "wec":
             tabs = [t for t in tabs if (t.get("cls") or "Hypercar") == "Hypercar"]
@@ -135,8 +151,9 @@ def results_msgs(now, state):
         for t in sorted(tabs, key=rank):
             label = t.get("label") or "Gara"
             sid = f"results:{key}:{r['gp']}:{t.get('cls') or ''}:{label}"
-            if sid in state:
+            if sid in state or sid in seen:
                 continue
+            seen.add(sid)
             pod = [x for x in t["rows"] if str(x.get("pos")) in ("1", "2", "3")][:3]
             if not pod:
                 continue
@@ -151,7 +168,7 @@ def results_msgs(now, state):
                 who = f"{e(x.get('team'))} <i>({e(x.get('name'))})</i>" if endu else f"{e(x.get('name'))} <i>({e(x.get('team'))})</i>"
                 extra = f" · {e(x['time'])}" if quali and str(x.get("time") or "").strip("—- ") else ""
                 lines.append(f"{medal} {who}{extra}")
-            if main and r.get("summary"):
+            if main and r.get("summary") and not r.get("fast"):
                 summ = r["summary"]
                 lines += ["", e(summ if len(summ) < 400 else summ[:397].rsplit(" ", 1)[0] + "…")]
             lines += ["", link(slug, "Griglia completa" if quali else "Ordine d'arrivo completo e classifica")]
