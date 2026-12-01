@@ -481,6 +481,22 @@ def news_card(fonts, now, story=False):
     return page("f1", 1920 if story else 1350, body, fonts, tag="News")
 
 
+def day_news_card(fonts, x, story=False, reel=False):
+    """Notizia del giorno: titolo grande, riassunto e fonte."""
+    key = x["key"]
+    tall = story or reel
+    body = (f'<style>.hl{{font-size:{80 if tall else 68}px;line-height:1.06;font-weight:900;font-stretch:104%;margin-top:{60 if tall else 40}px;position:relative}}'
+            f'.sm{{font-size:{42 if tall else 36}px;line-height:1.42;color:#d8d6d0;margin-top:{40 if tall else 28}px;position:relative}}'
+            f'.src{{font-size:{28 if tall else 25}px;color:#a3a6ad;margin-top:26px;position:relative}}'
+            f'.reel .hl{{animation:mtSlide .7s .4s both}}.reel .sm{{animation:mtFade .8s 1.4s both}}.reel .src{{animation:mtFade .6s 2.2s both}}</style>'
+            f'<div class="kicker"><b>Notizia del giorno</b> · {e(SERIES[key][0])}</div>'
+            f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:{220 if reel else 40}px">'
+            f'<div class="hl">{e(x["title"])}</div><div class="sm">{e(x.get("summary"))}</div>'
+            f'<div class="src">Fonte: {e(x.get("source"))}</div></div>'
+            f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">Tutte le notizie<br>aggiornate ogni giorno</span></div>')
+    return page(key, 1920 if tall else 1350, body, fonts, reel=reel)
+
+
 def calendar_card(key, fonts):
     cal = load(key).get("calendar") or {}
     rounds = sorted([r for r in cal.get("rounds") or [] if r.get("date")], key=lambda r: r["date"])

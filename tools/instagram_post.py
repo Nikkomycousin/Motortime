@@ -57,6 +57,7 @@ ASK = {
     "race": ["Voto da 1 a 10 alla gara? 👇", "Chi è il vostro pilota del giorno? 👇", "Gara da ricordare o da dimenticare? 👇"],
     "news": ["Qual è la notizia più importante della settimana? 👇", "Quale notizia vi ha sorpreso di più? 👇"],
     "calendar": ["Quale gara aspettate di più? 👇", "Quale gara andrete a vedere dal vivo? 👇"],
+    "daynews": ["Cosa ne pensate? Scrivetelo nei commenti 👇", "Siete d'accordo? 👇", "Buona o cattiva notizia? 👇"],
 }
 
 
@@ -249,6 +250,45 @@ def news_items(now, state):
              "kind": "news", "key": "f1", "caption": cap}]
 
 
+def race_day(now):
+    """Oggi c'è una qualifica, una sprint o una gara di F1, MotoGP o WEC?"""
+    today = now.astimezone(sc.ROME).date()
+    for key in MAIN:
+        for s in (sc.load(key).get("weekend") or {}).get("sessions") or []:
+            d = sc.parse(s.get("start"))
+            if s.get("key") and d and d.astimezone(sc.ROME).date() == today:
+                return True
+    return False
+
+
+def day_news_items(now, state):
+    """Ogni giorno verso pranzo la notizia più importante delle ultime 24 ore (non nei giorni di gara)."""
+    loc = now.astimezone(sc.ROME)
+    if not (12 <= loc.hour < 20):
+        return []
+    sid = f"daynews:{loc:%Y%m%d}"
+    if sid in state or race_day(now):
+        return []
+    rank = {"f1": 0, "motogp": 1, "wec": 2}
+    cands = []
+    for key in MAIN:
+        for x in sc.load(key).get("news") or []:
+            d = sc.parse(x.get("published"))
+            if d and now - timedelta(hours=24) <= d <= now and x.get("title") and x.get("summary") \
+                    and f"newsid:{x.get('id')}" not in state:
+                cands.append({**x, "key": key, "_d": d})
+    if not cands:
+        return []
+    cands.sort(key=lambda x: (not x.get("top"), rank[x["key"]], -x["_d"].timestamp()))
+    x = cands[0]
+    x.pop("_d")
+    cap = (f"🗞️ {x['title']}\n\n{x['summary']}\n\nFonte: {x.get('source')}\n\n"
+           "📲 Tutte le notizie, aggiornate ogni giorno: link in bio (motortimeitalia.it)"
+           "\n🔔 Orari e risultati anche su Telegram @motortimeitalia\n\n" + ask("daynews", sid) + "\n\n" + TAGS[x["key"]])
+    return [{"sid": sid, "newsid": f"newsid:{x.get('id')}", "ig": True, "name": f"daynews-{x['key']}-{loc:%Y%m%d}",
+             "kind": "daynews", "key": x["key"], "news": x, "caption": cap}]
+
+
 def calendar_items(now, state):
     """Quando esce il calendario della nuova stagione: un post con tutte le gare (una volta sola)."""
     items = []
@@ -276,7 +316,7 @@ def calendar_items(now, state):
 
 def with_link(it):
     """Nella didascalia l'indirizzo della pagina del campionato (su Instagram si clicca dalla bio)."""
-    slug = "" if it["kind"] == "news" else SLUG.get(it["key"], "")
+    slug = "" if it["kind"] in ("news", "daynews") else SLUG.get(it["key"], "")
     site = "motortimeitalia.it" + (f"/{slug}" if slug else "")
     return it["caption"].replace(": link in bio (motortimeitalia.it)", f" 👉 {site} (link cliccabile in bio)")
 
@@ -313,7 +353,7 @@ def plan():
     extra = sys.argv[sys.argv.index("--extra-reel") + 1] if "--extra-reel" in sys.argv else ""
     items = ((extra_reel_items(extra, state) if extra else [])
              + results_items(now, state) + day_items(now, state) + weekend_items(now, state)
-             + calendar_items(now, state) + news_items(now, state))
+             + calendar_items(now, state) + news_items(now, state) + day_news_items(now, state))
     if first_run:  # al primo avvio non pubblica risultati vecchi
         for it in [i for i in items if i["kind"] == "results"]:
             state[it["sid"]] = now.isoformat()
@@ -340,6 +380,10 @@ def plan():
             pages[n] = sc.news_card(fonts, now)
             if it["ig"]:
                 pages[n + "-story"] = sc.news_card(fonts, now, story=True)
+        elif it["kind"] == "daynews":
+            pages[n] = sc.day_news_card(fonts, it["news"])
+            pages[n + "-story"] = sc.day_news_card(fonts, it["news"], story=True)
+            pages[n + "-reel"] = sc.day_news_card(fonts, it["news"], reel=True)
         elif it["kind"] == "calendar":
             pages[n] = sc.calendar_card(k, fonts)
         if not pages.get(n):
@@ -355,6 +399,7 @@ def plan():
         if it.get("carousel") and pages.get(n + "-2"):
             it["slides"] = [n + ".png"] + [f"{n}-{i}.png" for i in (2, 3) if pages.get(f"{n}-{i}")]
         it.pop("res", None)
+        it.pop("news", None)
         it["caption"] = with_link(it)
         pending.append(it)
     json.dump(pending, open(os.path.join(BUILD, "pending.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -503,6 +548,8 @@ def publish():
             else:
                 publish_one(f"{base}/{it['image']}", it["caption"], token)
             state[it["sid"]] = now.isoformat()
+            if it.get("newsid"):
+                state[it["newsid"]] = now.isoformat()
             done += 1
             print("pubblicato:", it["name"])
             if has_reel:  # Reel in più dopo il carosello della gara
