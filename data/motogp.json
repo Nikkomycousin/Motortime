@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-01-quartararo-davanti-test-valencia-honda",
+      "title": "Test di Valencia, Quartararo chiude in testa al debutto con la Honda",
+      "summary": "Nel primo giorno ufficiale delle nuove 850 con gomme Pirelli il francese ha firmato il miglior tempo alla prima uscita con la Honda, beffando le Ducati che avevano comandato a lungo la giornata.",
+      "tag": "Paddock",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/motogp-valencia-test-quartararo-fastest-on-honda-debut/10879728/",
+      "published": "2026-12-01T16:30:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-01-test-valencia-mattina-aldeguer",
       "title": "Test di Valencia, Aldeguer il più veloce nella prima mattinata delle 850",
       "summary": "Nella prima parte del test post-stagionale la Ducati di Fermín Aldeguer ha firmato il miglior tempo con la nuova moto 850 e le gomme Pirelli. In pista anche Marc Márquez, sempre nelle posizioni di vertice nel corso della mattinata.",
@@ -580,7 +590,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-01T13:55:00Z",
+    "updated": "2026-12-01T18:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

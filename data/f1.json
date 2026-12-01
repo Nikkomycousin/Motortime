@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-01-russell-salta-fp1-abu-dhabi",
+      "title": "Abu Dhabi, Russell non sarà in pista nelle prove libere 1",
+      "summary": "La Mercedes ha comunicato che il britannico cederà la sua vettura nella prima sessione di prove a Yas Marina. Russell tornerà al volante dalle libere 2, nel weekend in cui si gioca il terzo posto iridato.",
+      "tag": "Mercedes",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/f1/articles/russell-miss-opening-practice-session-160700492.html",
+      "published": "2026-12-01T16:07:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-01-hamilton-deficit-potenza",
       "title": "Hamilton: la Ferrari paga ancora un gap di potenza su Mercedes e Red Bull",
       "summary": "Alla vigilia dell'ultimo GP Hamilton ha spiegato quanto la power unit Ferrari resti indietro rispetto a Mercedes e Red Bull, un limite che pesa soprattutto sui rettilinei. Ad Abu Dhabi il britannico si gioca il terzo posto nel Mondiale.",
@@ -1097,19 +1107,10 @@
       "source": "Automoto.it",
       "url": "https://www.automoto.it/formula1/f1-leclerc-papa-nascita-bianca-ferrari-beganovic-gp-brasile-haas-camara.html",
       "published": "2026-11-04T15:00:00Z"
-    },
-    {
-      "id": "2026-11-04-hamilton-400-gp",
-      "title": "Hamilton taglia il traguardo dei 400 Gran Premi in Brasile",
-      "summary": "A Interlagos il pilota Ferrari disputerà il suo 400° GP in carriera, diventando solo il secondo nella storia della F1 a raggiungere questa cifra.",
-      "tag": "Ferrari",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/lewis-hamilton-key-milestones-ahead-of-landmark-400th-f1-grand-prix",
-      "published": "2026-11-04T10:40:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-01T13:55:00Z",
+    "updated": "2026-12-01T18:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
