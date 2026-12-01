@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-01-hamilton-deficit-potenza",
+      "title": "Hamilton: la Ferrari paga ancora un gap di potenza su Mercedes e Red Bull",
+      "summary": "Alla vigilia dell'ultimo GP Hamilton ha spiegato quanto la power unit Ferrari resti indietro rispetto a Mercedes e Red Bull, un limite che pesa soprattutto sui rettilinei. Ad Abu Dhabi il britannico si gioca il terzo posto nel Mondiale.",
+      "tag": "Ferrari",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
+      "published": "2026-12-01T09:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-30-terzo-posto-otto-punti",
       "title": "Russell, Hamilton e Norris in otto punti: il terzo posto si decide ad Abu Dhabi",
       "summary": "Dopo Lusail la lotta per il gradino più basso del podio mondiale è apertissima: Russell guida con 282 punti, Hamilton e Norris inseguono a 275 e 274. Ad Abu Dhabi si chiude anche la sfida a pari punti tra Red Bull e McLaren per il terzo posto costruttori.",
@@ -11,23 +21,13 @@
       "top": false
     },
     {
-      "id": "2026-11-29-qatar-antonelli-vince",
-      "title": "Antonelli domina in Qatar: doppietta Mercedes con Russell secondo",
-      "summary": "Il campione del mondo vince a Lusail con oltre mezzo minuto di vantaggio sul compagno, frenato da detriti raccolti nei primi giri. Terzo Piastri.",
-      "tag": "Gare",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
-      "published": "2026-11-29T17:40:00Z",
-      "top": true
-    },
-    {
-      "id": "2026-11-29-qatar-russell-detriti",
-      "title": "Russell, la pole sfuma per un cartello distrutto finito sulla Mercedes",
-      "summary": "Partito davanti a tutti, l'inglese ha raccolto pezzi di un segnale in polistirolo nelle prime fasi e ha dovuto accontentarsi del secondo posto.",
-      "tag": "Mercedes",
-      "source": "Mercedes-AMG F1",
-      "url": "https://www.mercedesamgf1.com/reports/race-report-eventful-sunday-in-doha",
-      "published": "2026-11-29T18:00:00Z",
+      "id": "2026-11-29-qatar-costruttori-pari",
+      "title": "Red Bull e McLaren a pari punti per il terzo posto tra i costruttori",
+      "summary": "Dopo Lusail le due squadre sono appaiate a 456 punti: tutto si decide ad Abu Dhabi, con Verstappen ormai sicuro del secondo posto tra i piloti.",
+      "tag": "Mondiale",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/2026-f1-qatar-grand-prix-results",
+      "published": "2026-11-29T18:20:00Z",
       "top": false
     },
     {
@@ -41,14 +41,24 @@
       "top": false
     },
     {
-      "id": "2026-11-29-qatar-costruttori-pari",
-      "title": "Red Bull e McLaren a pari punti per il terzo posto tra i costruttori",
-      "summary": "Dopo Lusail le due squadre sono appaiate a 456 punti: tutto si decide ad Abu Dhabi, con Verstappen ormai sicuro del secondo posto tra i piloti.",
-      "tag": "Mondiale",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/2026-f1-qatar-grand-prix-results",
-      "published": "2026-11-29T18:20:00Z",
+      "id": "2026-11-29-qatar-russell-detriti",
+      "title": "Russell, la pole sfuma per un cartello distrutto finito sulla Mercedes",
+      "summary": "Partito davanti a tutti, l'inglese ha raccolto pezzi di un segnale in polistirolo nelle prime fasi e ha dovuto accontentarsi del secondo posto.",
+      "tag": "Mercedes",
+      "source": "Mercedes-AMG F1",
+      "url": "https://www.mercedesamgf1.com/reports/race-report-eventful-sunday-in-doha",
+      "published": "2026-11-29T18:00:00Z",
       "top": false
+    },
+    {
+      "id": "2026-11-29-qatar-antonelli-vince",
+      "title": "Antonelli domina in Qatar: doppietta Mercedes con Russell secondo",
+      "summary": "Il campione del mondo vince a Lusail con oltre mezzo minuto di vantaggio sul compagno, frenato da detriti raccolti nei primi giri. Terzo Piastri.",
+      "tag": "Gare",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
+      "published": "2026-11-29T17:40:00Z",
+      "top": true
     },
     {
       "id": "2026-11-28-qatar-ferrari-quali",
@@ -1096,19 +1106,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/lewis-hamilton-key-milestones-ahead-of-landmark-400th-f1-grand-prix",
       "published": "2026-11-04T10:40:00Z"
-    },
-    {
-      "id": "2026-11-04-herta-fp1-interlagos",
-      "title": "Herta ci riprova: FP1 a Interlagos con Cadillac per la superlicenza",
-      "summary": "Colton Herta guiderà la Cadillac al posto di Pérez nelle prime libere in Brasile per completare i 100 km necessari a ottenere l'ultimo punto della superlicenza. In Messico un errore nel calcolo dei punti lo aveva lasciato a un passo dall'obiettivo.",
-      "tag": "Team",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/colton-herta-takes-second-stab-at-overcoming-crucial-fia-hurdle-in-pursuit-of-f1",
-      "published": "2026-11-04T09:50:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-01T10:55:00Z",
+    "updated": "2026-12-01T13:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",

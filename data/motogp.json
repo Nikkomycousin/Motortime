@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-01-test-valencia-mattina-aldeguer",
+      "title": "Test di Valencia, Aldeguer il più veloce nella prima mattinata delle 850",
+      "summary": "Nella prima parte del test post-stagionale la Ducati di Fermín Aldeguer ha firmato il miglior tempo con la nuova moto 850 e le gomme Pirelli. In pista anche Marc Márquez, sempre nelle posizioni di vertice nel corso della mattinata.",
+      "tag": "Ducati",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/01/fermin-aldeguer-fastest-in-valencia-post-season-test-morning-session/",
+      "published": "2026-12-01T12:30:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-01-test-valencia-850-al-via",
       "title": "Test di Valencia al via: in pista le prime MotoGP 850 con le gomme Pirelli",
       "summary": "A Valencia è cominciata la giornata di test che apre il nuovo ciclo tecnico: le moto da 850 cc girano per la prima volta in un test ufficiale con le coperture Pirelli. Tra gli osservati speciali Bagnaia al debutto con l'Aprilia e Márquez, in pista con la Ducati dopo il ritiro.",
@@ -570,7 +580,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-01T10:55:00Z",
+    "updated": "2026-12-01T13:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
