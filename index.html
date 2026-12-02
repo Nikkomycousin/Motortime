@@ -700,6 +700,10 @@ document.head.appendChild(l)})()</script>
   html.v7 .calmap .nm{margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
   html.v7 .cal .who .cf{height:12px;width:auto;border-radius:2px;margin-right:7px;vertical-align:-1px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
   :root[data-theme=light].v7 .cal .who .cf{box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+  html.v7 .cal .who b{overflow:visible;text-overflow:clip}
+  html.v7 .cal .who .badge{display:inline-block;white-space:nowrap;max-width:none;overflow:visible}
+  html.v4 .tgfab{transition:transform .25s,opacity .25s}
+  html.v4 .tgfab.away{transform:translateY(90px);opacity:0;pointer-events:none}
   /* animazioni morbide al cambio di sezione */
   html.v7 .maincol>section:not([hidden]){animation:secin .32s cubic-bezier(.2,.7,.2,1)}
   @keyframes secin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -707,6 +711,18 @@ document.head.appendChild(l)})()</script>
   html.v7 .table .row:nth-child(2){animation-delay:.03s}html.v7 .table .row:nth-child(3){animation-delay:.06s}html.v7 .table .row:nth-child(4){animation-delay:.09s}html.v7 .table .row:nth-child(5){animation-delay:.12s}html.v7 .table .row:nth-child(6){animation-delay:.15s}html.v7 .table .row:nth-child(7){animation-delay:.18s}html.v7 .table .row:nth-child(n+8){animation-delay:.21s}
   @keyframes rowin{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){html.v7 .calmap .halo{display:none}}
+  /* iPhone/Safari meno recenti (prima di iOS 16.2): colori di riserva senza color-mix */
+  @supports not (color:color-mix(in srgb,red 50%,blue)){
+    html.v4 body.prem .hero:after{background:linear-gradient(90deg,var(--tarmac) 45%,rgba(0,0,0,0))}
+    html.v4 .trk-base{stroke:rgba(128,128,128,.12)}
+    html.v4 .mt-status{background:var(--tint)}
+    html.v4 .mt-status.live{background:rgba(47,211,107,.18)}
+    html.v4 .lights-str:before{border-bottom-color:rgba(128,128,128,.4)}
+    html.v4 body.prem .rhead .podium div:nth-child(2){background:var(--tint)}
+    html.v5 body.prem .hero.live{box-shadow:inset 0 0 0 1px var(--sector-green),0 0 34px -10px var(--sector-green)}
+    html.v5 .mt-recap{background:var(--tint);border-color:var(--tint)}
+    html.v7 .calmap .land{fill:rgba(128,128,128,.14);stroke:rgba(128,128,128,.22)}
+  }
   @media (prefers-reduced-motion:reduce){html.v4 .trk-line{animation:none;stroke-dashoffset:0}html.v4 .snow,html.v4 .trk-car{display:none}html.v4 .lights-str b{animation:none}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   /* logo Tricolore */
@@ -1708,6 +1724,8 @@ if(V4){
   {const b=applySeriesUI;applySeriesUI=function applySeriesUI(){b();decorate()}}
   {const c=renderStandings;renderStandings=function renderStandings(){c();decorateStandings()}}
   setInterval(()=>{if(!document.hidden)decorate()},60e3);
+  // il pulsante Telegram si nasconde mentre scorri verso il basso e riappare quando risali
+  {let ly=scrollY;addEventListener("scroll",()=>{const f=$(".tgfab");if(!f)return;const y=scrollY;if(Math.abs(y-ly)<8)return;f.classList.toggle("away",y>ly&&y>200);ly=y},{passive:true})}
 }
 </script>
 </body>
