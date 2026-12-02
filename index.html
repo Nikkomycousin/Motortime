@@ -16,7 +16,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Motortime"><meta property="og:title" content="Motortime · Orari TV in ora italiana di F1, MotoGP, Superbike ed endurance"><meta property="og:description" content="Orari italiani, canali TV, risultati, classifiche e notizie di Formula 1, F2, F3, MotoGP, Moto2, Moto3, Superbike ed endurance."><meta property="og:url" content="https://motortimeitalia.it/"><meta property="og:image" content="https://motortimeitalia.it/icon-512.png"><meta property="og:locale" content="it_IT">
 <script>(function(){var v2=true,q=location.search;try{if(/[?&]classico/.test(q))localStorage.setItem("mt:v2","0");if(/[?&](anteprima|nuovo)/.test(q))localStorage.removeItem("mt:v2");v2=localStorage.getItem("mt:v2")!=="0"}catch(e){}
 var l=document.createElement("link");l.rel="stylesheet";
-if(v2){document.documentElement.classList.add("v2");try{if(/[?&]prova/.test(q))localStorage.removeItem("mt:v3");if(/[?&]attuale/.test(q))localStorage.setItem("mt:v3","0");if(localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v3")}catch(e){}l.href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap"}
+if(v2){document.documentElement.classList.add("v2");try{if(/[?&]prova/.test(q))localStorage.removeItem("mt:v3");if(/[?&]attuale/.test(q))localStorage.setItem("mt:v3","0");if(localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v3");if(/[?&]vetrina/.test(q))localStorage.setItem("mt:v4","1");if(/[?&]standard/.test(q))localStorage.removeItem("mt:v4");if(localStorage.getItem("mt:v4")==="1"&&localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v4")}catch(e){}l.href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap"}
 else l.href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,900&display=swap";
 document.head.appendChild(l)})()</script>
 <script>(function(){var t=null;try{t=localStorage.getItem("mt:theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})()</script>
@@ -600,6 +600,54 @@ document.head.appendChild(l)})()</script>
   @media (max-width:370px){html.v3 .stamp{display:none}html.v3 .grpbar{gap:4px}html.v3 .grpbar button{padding:8px 5px;font-size:11.5px;letter-spacing:0}}
   @media (max-width:1023px){html.v3 .tabs button.on:before{background:var(--text)}}
   @media (min-width:1024px){html.v3 .tabs button{font-size:15px;padding:11px 14px;gap:12px}html.v3 .tabs button svg{width:22px;height:22px}}
+
+  /* ===== ANTEPRIMA "VETRINA" (html.v4): solo F1, F2, MotoGP, WEC (body.prem). Attiva con ?vetrina, torna con ?standard ===== */
+  html.v4 body.prem .hero{overflow:hidden;min-height:228px;padding-top:12px}
+  html.v4 body.prem .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--tarmac) 42%,color-mix(in srgb,var(--tarmac) 70%,transparent) 64%,color-mix(in srgb,var(--tarmac) 25%,transparent));pointer-events:none;z-index:0}
+  html.v4 body.prem .hero>*{position:relative;z-index:1}
+  html.v4 body.prem .hero>.trk{position:absolute;z-index:0;right:-2%;top:54%;transform:translateY(-50%);height:76%;width:auto;max-width:46%;pointer-events:none;opacity:.8}
+  html.v4 .trk-base{fill:none;stroke:color-mix(in srgb,var(--text) 9%,transparent);stroke-width:46;stroke-linejoin:round;stroke-linecap:round}
+  html.v4 .trk-line{fill:none;stroke:var(--red);stroke-width:13;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 14px var(--red));stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:trkdraw 2.2s cubic-bezier(.6,0,.2,1) .15s forwards}
+  html.v4 body.prem .side .hero>.trk{opacity:.5;max-width:42%}
+  html.v4 body.prem .who b{white-space:normal}
+  html.v4 .trk-car{fill:#fff;filter:drop-shadow(0 0 10px #fff)}
+  @keyframes trkdraw{to{stroke-dashoffset:0}}
+  html.v4 body.prem .hero .gp{font-size:clamp(30px,8.4vw,46px)}
+  html.v4 body.prem .hero .gp em{display:block;font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:-.015em;font-stretch:normal;color:var(--red);line-height:1.02}
+  html.v4 body.prem .hero .gp .pre{display:block;font-size:.5em;letter-spacing:.02em;opacity:.85}
+  html.v4 .mt-status{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--text);margin:2px 0 10px}
+  html.v4 .mt-status i{width:8px;height:8px;border-radius:50%;background:var(--red);flex:none}
+  html.v4 .mt-status.live{background:color-mix(in srgb,var(--sector-green) 18%,transparent)}
+  html.v4 .mt-status.live i{background:var(--sector-green);animation:blink 1.2s ease-in-out infinite;box-shadow:0 0 10px var(--sector-green)}
+  html.v4 .mt-status.off i{background:#8fd3ff}
+  html.v4 .mt-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;font-size:13px;color:var(--muted);margin-top:8px}
+  html.v4 .mt-meta img{height:16px;width:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+  html.v4 .mt-meta .wxc{color:var(--text);font-weight:600}
+  /* lucine e neve nella pausa invernale */
+  html.v4 body.prem .hero.winter{padding-top:26px}
+  html.v4 .lights-str{position:absolute;left:0;right:0;top:0;height:22px;display:flex;justify-content:space-around;align-items:flex-start;z-index:2;pointer-events:none}
+  html.v4 .lights-str:before{content:"";position:absolute;left:-2%;right:-2%;top:-10px;height:20px;border-bottom:1.5px solid color-mix(in srgb,var(--text) 30%,transparent);border-radius:0 0 50% 50%/0 0 100% 100%}
+  html.v4 .lights-str b{width:7px;height:11px;margin-top:6px;border-radius:50% 50% 45% 45%;background:var(--lc);box-shadow:0 0 10px var(--lc);animation:twinkle 2.4s ease-in-out infinite;animation-delay:var(--dl)}
+  @keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+  html.v4 .snow{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+  html.v4 .snow i{position:absolute;top:-10px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.7;animation:snow linear infinite}
+  @keyframes snow{to{transform:translate(var(--dx),260px)}}
+  /* classifiche: barra del distacco nel colore del team */
+  html.v4 body.prem #drivers .row,html.v4 body.prem #teams .row{position:relative}
+  html.v4 .gapbar{position:absolute;left:0;bottom:0;height:3px;width:var(--w);background:linear-gradient(90deg,transparent,var(--tc));opacity:.75;border-radius:0 2px 2px 0;transition:width .6s}
+  /* podio a gradini */
+  html.v4 body.prem .rhead .podium{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;gap:8px}
+  html.v4 body.prem .rhead .podium div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:10px 6px;border-radius:8px 8px 2px 2px;min-height:78px}
+  html.v4 body.prem .rhead .podium div:nth-child(2){min-height:104px;background:color-mix(in srgb,var(--red) 22%,var(--tarmac-2))}
+  html.v4 body.prem .rhead .podium div:nth-child(3){min-height:64px}
+  html.v4 body.prem .rhead .podium span{font-weight:700;font-size:13.5px;line-height:1.2;margin-top:6px}
+  /* pulsante Telegram */
+  html.v4 .tgfab{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;width:46px;height:46px;opacity:.94;border-radius:50%;background:#229ED9;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .2s}
+  html.v4 .tgfab:hover{transform:scale(1.06)}
+  html.v4 .tgfab svg{width:22px;height:22px;fill:#fff;margin-left:-2px}
+  html.v4 .tgfab[hidden]{display:none}
+  @media (min-width:1024px){html.v4 .tgfab{bottom:24px;right:24px}}
+  @media (prefers-reduced-motion:reduce){html.v4 .trk-line{animation:none;stroke-dashoffset:0}html.v4 .snow,html.v4 .trk-car{display:none}html.v4 .lights-str b{animation:none}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   /* logo Tricolore */
   .logo.mtl,html.v2 .logo.mtl{display:inline-flex;align-items:center;font-size:0;color:var(--text)}
@@ -1461,6 +1509,70 @@ if("ResizeObserver" in window){new ResizeObserver(()=>document.documentElement.s
   document.addEventListener("visibilitychange",()=>{if(!document.hidden){askedFor=null;load(false);if(weekend&&series!=="all"){checkSpoiler();render();renderStandings();renderResults();renderVideos();renderCal();renderH2H()}}});
   if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
 })();
+
+/* ===== Anteprima "vetrina" (html.v4) ===== */
+const V4=document.documentElement.classList.contains("v4"), PREM=["f1","f2","motogp","wec"];
+let TRACKS=null;
+const CCX=[[/qatar|lusail|losail/,"qa"],[/valencia|cheste|jerez|arag|barcel|catalu|madrid|spagna/,"es"],[/portim|algarve|portogallo|estoril/,"pt"],[/abu dhabi|yas marina/,"ae"],[/bahrain|sakhir/,"bh"],[/jeddah|arabia/,"sa"],[/las vegas|americas|austin|miami|daytona|sebring|indianapolis|watkins|stati uniti/,"us"],[/monza|imola|mugello|misano|italia/,"it"],[/phillip island|albert park|melbourne|australia/,"au"],[/silverstone|gran bretagna/,"gb"],[/\bspa\b|francorchamps|belgio/,"be"],[/zandvoort|assen|olanda/,"nl"],[/le mans|sarthe|paul ricard|castellet|francia/,"fr"],[/sachsenring|n.rburgring|germania/,"de"],[/brno|ceca/,"cz"],[/balaton|hungaroring|ungheria/,"hu"],[/red bull ring|spielberg|austria/,"at"],[/monaco|monte.?carlo/,"mc"],[/montr.al|canada/,"ca"],[/messico|mexico|hermanos/,"mx"],[/interlagos|s.o paulo|goi.nia|brasile/,"br"],[/baku|azerbaigian/,"az"],[/singapore|marina bay/,"sg"],[/suzuka|motegi|fuji|giappone/,"jp"],[/shanghai|cina/,"cn"],[/sepang|malesia/,"my"],[/mandalika|indonesia/,"id"],[/buriram|chang|thailandia/,"th"],[/termas|argentina/,"ar"]];
+function trackFor(txt){txt=txt.toLowerCase();for(const t of TRACKS||[])if(t.keys.some(k=>k.length>3&&txt.includes(k)))return t;return null}
+function ccFor(txt){txt=txt.toLowerCase();for(const [re,c] of CCX)if(re.test(txt))return c;return null}
+function heroStatus(n){
+  const now=Date.now(), ss=(weekend?.sessions||[]).map(s=>({...s,a:+new Date(s.start),b:s.end?+new Date(s.end):+new Date(s.start)+2*3600e3})).filter(s=>s.a).sort((x,y)=>x.a-y.a);
+  const live=ss.find(s=>s.a<=now&&now<s.b);
+  if(live) return {cls:"live",t:`In pista ora · ${live.name}`};
+  const nx=ss.find(s=>s.a>now), dur=ms=>{const m=Math.round(ms/60e3),d=Math.floor(m/1440),h=Math.floor(m%1440/60);return d?`${d} g ${h} h`:h?`${h} h ${m%60} min`:`${m} min`};
+  if(nx&&nx.a-now<10*86400e3) return {cls:"",t:`Prossima: ${nx.name} tra ${dur(nx.a-now)}`};
+  const gd=n?.date?(new Date(n.date)-now)/86400e3:0;
+  if(gd>21) return {cls:"off",t:`Pausa invernale · si riparte tra ${Math.ceil(gd)} giorni`,winter:true};
+  return null;
+}
+function decorate(){
+  if(!V4) return;
+  const prem=PREM.includes(series), hero=$("#hero");
+  document.body.classList.toggle("prem",prem);
+  let fab=$(".tgfab");
+  if(!fab){fab=document.createElement("a");fab.className="tgfab";fab.href="https://t.me/motortimeitalia";fab.target="_blank";fab.rel="noopener";fab.setAttribute("aria-label","Canale Telegram di Motortime");
+    fab.innerHTML='<svg viewBox="0 0 24 24"><path d="M9.8 15.3l-.4 5.4c.6 0 .8-.3 1.1-.6l2.7-2.6 5.6 4.1c1 .6 1.8.3 2-.9l3.7-17.3c.3-1.5-.6-2.1-1.6-1.7L1.2 9.9c-1.5.6-1.4 1.4-.3 1.7l5.6 1.7 13-8.2c.6-.4 1.2-.2.7.2z"/></svg>';document.body.appendChild(fab)}
+  fab.hidden=!(prem||series==="all");
+  hero.querySelectorAll(".trk,.mt-status,.mt-meta,.lights-str,.snow").forEach(x=>x.remove());
+  hero.classList.remove("winter");
+  const n=info?.nextGp;
+  if(!prem||!n||hero.hidden){ if(n) $("#gpName").textContent=n.name; return }
+  // titolo: "GP di" normale, nome del luogo in corsivo elegante
+  const m=String(n.name).match(/^((?:GP|Gran Premio)\s+(?:di|del|della|dell'|d'|degli|dei)\s*|Round\s+\d+\s*·\s*)?(.*)$/i);
+  $("#gpName").innerHTML=(m[1]?`<span class="pre">${esc(m[1].replace(/\s*·\s*$/,""))}</span>`:"")+`<em>${esc(m[2])}</em>`;
+  const txt=`${n.circuit||""} ${n.name}`, tr=trackFor(txt), cc=tr?.cc||ccFor(txt), st=heroStatus(n);
+  if(st){const e=document.createElement("div");e.className="mt-status "+st.cls;e.innerHTML=`<i></i>${esc(st.t)}`;hero.querySelector(".lbl").after(e);
+    if(st.winter){hero.classList.add("winter");
+      const L=document.createElement("div");L.className="lights-str";const cols=["#00a651","#f3f1ec","#e8002d","var(--red)"];L.innerHTML=Array.from({length:14},(_,i)=>`<b style="--lc:${cols[i%4]};--dl:${(i*.37)%2.4}s"></b>`).join("");hero.prepend(L);
+      const S2=document.createElement("div");S2.className="snow";S2.innerHTML=Array.from({length:16},(_,i)=>`<i style="left:${(i*6.3+3)%100}%;--dx:${(i%5-2)*12}px;animation-duration:${7+(i*1.7)%6}s;animation-delay:-${(i*1.3)%8}s;transform:scale(${.6+(i%3)*.25})"></i>`).join("");hero.prepend(S2)}}
+  const meta=[];
+  if(cc) meta.push(`<img src="assets/flags/${cc}.svg" alt="">`);
+  if(cc){let cn="";try{cn=new Intl.DisplayNames(["it"],{type:"region"}).of(cc.toUpperCase())}catch(e){}if(cn)meta.push(`<span>${esc(cn)}</span>`)}
+  if(!n.dateOnly&&typeof wxFor==="function"){const w=wxFor(n.date);if(w) meta.push(`<span class="wxc">${wxIcon(w.c)} ${w.t}°C${w.p!=null?` · pioggia ${w.p}%`:""}</span>`)}
+  if(meta.length){const e=document.createElement("div");e.className="mt-meta";e.innerHTML=meta.join("");$("#gpWhen").after(e)}
+  if(tr){
+    const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("class","trk");svg.setAttribute("viewBox",tr.vb);svg.setAttribute("aria-hidden","true");
+    svg.innerHTML=`<path class="trk-base" d="${tr.d}"/><path class="trk-line" d="${tr.d}"/><circle class="trk-car" r="15"><animateMotion dur="11s" repeatCount="indefinite" path="${tr.d}"/></circle>`;
+    hero.prepend(svg);const pl=svg.querySelector(".trk-line");try{svg.style.setProperty("--len",Math.ceil(pl.getTotalLength()))}catch(e){}
+  }
+}
+function decorateStandings(){
+  if(!V4||!PREM.includes(series)) return;
+  const s=standData(); if(!s) return;
+  [["#drivers",s.drivers],["#teams",s.constructors]].forEach(([id,list])=>{
+    const rows=$(id).querySelectorAll(".row"), top=+(list?.[0]?.points)||0;
+    if(!top||rows.length!==(list||[]).length) return;
+    rows.forEach((r,i)=>{const x=list[i];r.insertAdjacentHTML("beforeend",`<i class="gapbar" style="--w:${Math.max(2,(+x.points||0)/top*100)}%;--tc:${teamColor(x.team)}"></i>`)})});
+}
+if(V4){
+  const fl=document.createElement("link");fl.rel="stylesheet";fl.href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap";document.head.appendChild(fl);
+  fetch("data/tracks.json").then(r=>r.json()).then(t=>{TRACKS=t;decorate()}).catch(()=>{});
+  {const a=renderInfo;renderInfo=function renderInfo(){a();decorate()}}
+  {const b=applySeriesUI;applySeriesUI=function applySeriesUI(){b();decorate()}}
+  {const c=renderStandings;renderStandings=function renderStandings(){c();decorateStandings()}}
+  setInterval(()=>{if(!document.hidden)decorate()},60e3);
+}
 </script>
 </body>
 </html>
