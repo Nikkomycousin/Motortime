@@ -109,6 +109,23 @@ def chain(lines):
     return [list(p) for p in path]
 
 
+# circuiti senza disegno affidabile: solo posizione (per la mappa del calendario) e paese
+PLACES = [
+    ("us-daytona", "Daytona International Speedway", "us", ["daytona"], [29.19, -81.07]),
+    ("us-longbeach", "Long Beach", "us", ["long beach"], [33.76, -118.19]),
+    ("us-detroit", "Detroit", "us", ["detroit"], [42.33, -83.04]),
+    ("us-vir", "Virginia International Raceway", "us", ["virginia"], [36.57, -79.21]),
+    ("cz-most", "Autodrom Most", "cz", ["most"], [50.52, 13.60]),
+    ("it-cremona", "Cremona Circuit", "it", ["cremona"], [45.08, 10.13]),
+    ("cz-brno", "Automotodrom Brno", "cz", ["brno"], [49.20, 16.44]),
+    ("br-goiania", "Autódromo de Goiânia", "br", ["goiânia", "goiania"], [-16.72, -49.19]),
+    ("au-adelaide", "Adelaide", "au", ["adelaide"], [-34.93, 138.62]),
+    ("fr-bugatti", "Circuit Bugatti", "fr", ["le mans"], [47.95, 0.21]),
+    ("ae-dubai", "Dubai Autodrome", "ae", ["dubai"], [25.05, 55.24]),
+    ("hu-balaton", "Balaton Park", "hu", ["balaton"], [46.99, 18.06]),
+]
+
+
 def main(src):
     out = [t for t in json.load(open(os.path.join(ROOT, "data", "tracks.json"), encoding="utf-8")) if t.get("src") != "otd"]
     for slug, (tid, name, cc, keys) in WANT.items():
@@ -127,8 +144,11 @@ def main(src):
         pts = simplify(pts[: far + 1], 1.6)[:-1] + simplify(pts[far:], 1.6)
         d = "M" + " L".join(f"{x:.0f} {y:.0f}" for x, y in pts) + " Z"
         out.append({"id": tid, "name": name, "cc": cc, "keys": keys, "src": "otd",
-                    "vb": f"-30 -30 {round(w * s) + 60} {round(h * s) + 60}", "d": d})
+                    "vb": f"-30 -30 {round(w * s) + 60} {round(h * s) + 60}", "d": d,
+                    "ll": g["properties"].get("center")})
         print(f"{slug}: {len(lines)} tratti, {len(pts)} punti")
+    for tid, name, cc, keys, ll in PLACES:
+        out.append({"id": tid, "name": name, "cc": cc, "keys": keys, "src": "otd", "ll": ll})
     json.dump(out, open(os.path.join(ROOT, "data", "tracks.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 

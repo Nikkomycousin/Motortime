@@ -76,7 +76,8 @@ def build(src, flags_src):
         loc = locs.get(cid, {})
         keys = sorted(set([loc.get("name", "").lower(), loc.get("location", "").lower()] + EXTRA.get(cid, [])) - {""})
         out.append({"id": cid, "name": loc.get("name", cid), "cc": cid.split("-")[0], "keys": keys,
-                    "vb": f"-30 -30 {vw + 60} {vh + 60}", "d": d})
+                    "vb": f"-30 -30 {vw + 60} {vh + 60}", "d": d,
+                    "ll": [loc.get("lat"), loc.get("lon")] if loc else None})
     json.dump(out, open(os.path.join(ROOT, "data", "tracks.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     # bandiere: quelle dei tracciati più i paesi delle altre gare in calendario
     need = {t["cc"] for t in out} | {"th", "es", "jp", "gb", "fr", "it", "de", "nl", "cz", "hu", "at", "id", "ar", "us", "au", "my", "pt", "qa", "br", "in", "kz", "ae", "bh", "sa", "be", "ca", "mx", "sg", "az", "cn", "mc"}

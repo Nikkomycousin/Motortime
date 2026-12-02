@@ -16,7 +16,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Motortime"><meta property="og:title" content="Motortime · Orari TV in ora italiana di F1, MotoGP, Superbike ed endurance"><meta property="og:description" content="Orari italiani, canali TV, risultati, classifiche e notizie di Formula 1, F2, F3, MotoGP, Moto2, Moto3, Superbike ed endurance."><meta property="og:url" content="https://motortimeitalia.it/"><meta property="og:image" content="https://motortimeitalia.it/icon-512.png"><meta property="og:locale" content="it_IT">
 <script>(function(){var v2=true,q=location.search;try{if(/[?&]classico/.test(q))localStorage.setItem("mt:v2","0");if(/[?&](anteprima|nuovo)/.test(q))localStorage.removeItem("mt:v2");v2=localStorage.getItem("mt:v2")!=="0"}catch(e){}
 var l=document.createElement("link");l.rel="stylesheet";
-if(v2){document.documentElement.classList.add("v2");try{if(/[?&]prova/.test(q))localStorage.removeItem("mt:v3");if(/[?&]attuale/.test(q))localStorage.setItem("mt:v3","0");if(localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v3");if(/[?&]vetrina/.test(q))localStorage.removeItem("mt:v4");if(/[?&]standard/.test(q))localStorage.setItem("mt:v4","0");if(localStorage.getItem("mt:v4")!=="0"&&localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v4");if(/[?&]nofase2/.test(q))localStorage.setItem("mt:v5","0");else if(/[?&]fase2/.test(q))localStorage.removeItem("mt:v5");if(localStorage.getItem("mt:v5")!=="0"&&document.documentElement.classList.contains("v4"))document.documentElement.classList.add("v5");if(/[?&]notutte/.test(q))localStorage.setItem("mt:v6","0");else if(/[?&]tutte/.test(q))localStorage.removeItem("mt:v6");if(localStorage.getItem("mt:v6")!=="0"&&document.documentElement.classList.contains("v5"))document.documentElement.classList.add("v6")}catch(e){}l.href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap"}
+if(v2){document.documentElement.classList.add("v2");try{if(/[?&]prova/.test(q))localStorage.removeItem("mt:v3");if(/[?&]attuale/.test(q))localStorage.setItem("mt:v3","0");if(localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v3");if(/[?&]vetrina/.test(q))localStorage.removeItem("mt:v4");if(/[?&]standard/.test(q))localStorage.setItem("mt:v4","0");if(localStorage.getItem("mt:v4")!=="0"&&localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v4");if(/[?&]nofase2/.test(q))localStorage.setItem("mt:v5","0");else if(/[?&]fase2/.test(q))localStorage.removeItem("mt:v5");if(localStorage.getItem("mt:v5")!=="0"&&document.documentElement.classList.contains("v4"))document.documentElement.classList.add("v5");if(/[?&]notutte/.test(q))localStorage.setItem("mt:v6","0");else if(/[?&]tutte/.test(q))localStorage.removeItem("mt:v6");if(localStorage.getItem("mt:v6")!=="0"&&document.documentElement.classList.contains("v5"))document.documentElement.classList.add("v6");if(/[?&]fase3/.test(q))localStorage.setItem("mt:v7","1");if(/[?&]nofase3/.test(q))localStorage.removeItem("mt:v7");if(localStorage.getItem("mt:v7")==="1"&&document.documentElement.classList.contains("v4"))document.documentElement.classList.add("v7")}catch(e){}l.href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap"}
 else l.href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,900&display=swap";
 document.head.appendChild(l)})()</script>
 <script>(function(){var t=null;try{t=localStorage.getItem("mt:theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})()</script>
@@ -683,6 +683,30 @@ document.head.appendChild(l)})()</script>
   html.v5 .mt-recap b{font-weight:700}
   html.v5 .mt-recap svg{width:13px;height:13px;fill:#f5c542;flex:none;align-self:center}
   @media (prefers-reduced-motion:reduce){html.v5 .idn2{animation:none}}
+  /* ===== ANTEPRIMA FASE 3 (html.v7): mappa del calendario, bandiere, animazioni. ?fase3 / ?nofase3 ===== */
+  html.v7 .calmap{margin:0 0 14px;padding:12px 12px 8px;border:1px solid var(--seam);border-radius:8px;background:var(--tarmac);position:relative;overflow:hidden}
+  html.v7 .calmap svg{display:block;width:100%;height:auto}
+  html.v7 .calmap .land{fill:color-mix(in srgb,var(--text) 9%,transparent);stroke:color-mix(in srgb,var(--text) 14%,transparent);stroke-width:calc(.25px * var(--k,1))}
+  html.v7 .calmap .route{fill:none;stroke:var(--red);stroke-width:calc(.55px * var(--k,1));stroke-dasharray:calc(1.6px * var(--k,1)) calc(1.4px * var(--k,1));opacity:.55;stroke-linecap:round}
+  html.v7 .calmap .route.done{stroke-dasharray:none;opacity:.9}
+  html.v7 .calmap .pt{fill:var(--tarmac);stroke:var(--red);stroke-width:calc(.7px * var(--k,1))}
+  html.v7 .calmap .pt.done{fill:var(--red)}
+  html.v7 .calmap .pt.next{fill:#fff;stroke:var(--red);stroke-width:calc(1px * var(--k,1))}
+  html.v7 .calmap .halo{fill:var(--red);opacity:.35;transform-box:fill-box;transform-origin:center;animation:halo 1.8s ease-out infinite}
+  @keyframes halo{from{transform:scale(1);opacity:.5}to{transform:scale(3.2);opacity:0}}
+  html.v7 .calmap .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--muted);margin-top:6px}
+  html.v7 .calmap .lg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:0;border:1.5px solid var(--red)}
+  html.v7 .calmap .lg i.d{background:var(--red)}html.v7 .calmap .lg i.n{background:#fff}
+  html.v7 .calmap .nm{margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  html.v7 .cal .who .cf{height:12px;width:auto;border-radius:2px;margin-right:7px;vertical-align:-1px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+  :root[data-theme=light].v7 .cal .who .cf{box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+  /* animazioni morbide al cambio di sezione */
+  html.v7 .maincol>section:not([hidden]){animation:secin .32s cubic-bezier(.2,.7,.2,1)}
+  @keyframes secin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  html.v7 .table .row{animation:rowin .4s cubic-bezier(.2,.7,.2,1) both}
+  html.v7 .table .row:nth-child(2){animation-delay:.03s}html.v7 .table .row:nth-child(3){animation-delay:.06s}html.v7 .table .row:nth-child(4){animation-delay:.09s}html.v7 .table .row:nth-child(5){animation-delay:.12s}html.v7 .table .row:nth-child(6){animation-delay:.15s}html.v7 .table .row:nth-child(7){animation-delay:.18s}html.v7 .table .row:nth-child(n+8){animation-delay:.21s}
+  @keyframes rowin{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){html.v7 .calmap .halo{display:none}}
   @media (prefers-reduced-motion:reduce){html.v4 .trk-line{animation:none;stroke-dashoffset:0}html.v4 .snow,html.v4 .trk-car{display:none}html.v4 .lights-str b{animation:none}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   /* logo Tricolore */
@@ -1587,7 +1611,7 @@ function decorate(){
   if(cc){let cn="";try{cn=new Intl.DisplayNames(["it"],{type:"region"}).of(cc.toUpperCase())}catch(e){}if(cn)meta.push(`<span>${esc(cn)}</span>`)}
   if(!n.dateOnly&&typeof wxFor==="function"){const w=wxFor(n.date);if(w) meta.push(`<span class="wxc">${wxIcon(w.c)} ${w.t}°C${w.p!=null?` · pioggia ${w.p}%`:""}</span>`)}
   if(meta.length){const e=document.createElement("div");e.className="mt-meta";e.innerHTML=meta.join("");$("#gpWhen").after(e)}
-  if(tr){
+  if(tr?.d){
     const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("class","trk");svg.setAttribute("viewBox",tr.vb);svg.setAttribute("aria-hidden","true");
     svg.innerHTML=`<path class="trk-base" d="${tr.d}"/><path class="trk-line" d="${tr.d}"/><circle class="trk-car" r="15"><animateMotion dur="11s" repeatCount="indefinite" path="${tr.d}"/></circle>`;
     hero.prepend(svg);const pl=svg.querySelector(".trk-line");try{svg.style.setProperty("--len",Math.ceil(pl.getTotalLength()))}catch(e){}
@@ -1639,6 +1663,43 @@ function decorate2(){
 if(V5){
   {const a=decorate;decorate=function decorate(){a();decorate2()}}
   {const c=renderStandings;renderStandings=function renderStandings(){c();decorate2()}}
+}
+// ===== FASE 3: mappa del calendario, bandiere, animazioni =====
+const V7=document.documentElement.classList.contains("v7");
+let WORLD=null;
+function placeFor(x){const t=x.circuit?trackFor(x.circuit):trackFor(x.name||"");return t||null}
+function decorateCal(){
+  if(!V7) return;
+  const c=calendar, el=$("#cal"); if(!c?.rounds?.length||!el) return;
+  const rows=el.querySelectorAll(".table.cal .row");
+  c.rounds.forEach((x,i)=>{const r=rows[i];if(!r)return;const t=placeFor(x),cc=t?.cc||ccFor(`${x.circuit||""} ${x.name||""}`);const b=r.querySelector(".who b");
+    if(cc&&b&&!b.querySelector(".cf"))b.insertAdjacentHTML("afterbegin",`<img class="cf" src="assets/flags/${cc}.svg" alt="">`)});
+  if(!WORLD){fetch("data/world.json").then(r=>r.json()).then(w=>{WORLD=w;decorateCal()}).catch(()=>{});return}
+  el.querySelector(".calmap")?.remove();
+  const today=new Date().toISOString().slice(0,10), canc=x=>/^annullat/i.test(x.status||"");
+  const nextR=c.rounds.find(x=>!x.winner&&!canc(x)&&x.date>=today);
+  const pts=[];
+  c.rounds.forEach(x=>{if(canc(x))return;const t=placeFor(x);if(!t?.ll)return;const [la,lo]=t.ll;
+    pts.push({x:lo+180,y:(WORLD.n||75)-la,done:!!x.winner||x.date<today,next:nextR&&x.round===nextR.round,n:x.round,name:x.name})});
+  if(pts.length<2) return;
+  const seg=(a,b)=>{const mx=(a.x+b.x)/2,my=(a.y+b.y)/2-Math.min(18,Math.hypot(b.x-a.x,b.y-a.y)*.18)*(1);return `M${a.x.toFixed(1)} ${a.y.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${b.x.toFixed(1)} ${b.y.toFixed(1)}`};
+  let route="";for(let i=1;i<pts.length;i++)route+=`<path class="route${pts[i].done?" done":""}" d="${seg(pts[i-1],pts[i])}"/>`;
+  const K=Math.max(.35,Math.min(1,(Math.max(...pts.map(p=>p.x))-Math.min(...pts.map(p=>p.x))+24)/360*1.4));
+  const dots=pts.map(p=>`${p.next?`<circle class="halo" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${(1.6*K).toFixed(2)}"/>`:""}<circle class="pt${p.done?" done":""}${p.next?" next":""}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${((p.next?2:1.35)*K).toFixed(2)}"><title>${esc(p.n+" · "+p.name)}</title></circle>`).join("");
+  const box=document.createElement("div");box.className="calmap";
+  const xs=pts.map(p=>p.x),ys=pts.map(p=>p.y),[,vy,VW,VH]=WORLD.vb.split(" ").map(Number),AR=VW/VH;
+  let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+  let w=Math.max(x1-x0+24,70),h=Math.max(y1-y0+20,w/AR);w=Math.max(w,h*AR);h=w/AR;
+  let vx=Math.max(0,Math.min(VW-w,(x0+x1)/2-w/2)),vy2=Math.max(vy,Math.min(vy+VH-h,(y0+y1)/2-h/2));
+  if(w>=VW){vx=0;vy2=vy;w=VW;h=VH}
+  const k=w/VW;
+  box.style.setProperty("--k",k.toFixed(3));
+  box.innerHTML=`<div class="nm">Le tappe ${esc(c.season)}</div><svg viewBox="${vx.toFixed(1)} ${vy2.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}" role="img" aria-label="Mappa delle gare della stagione"><path class="land" d="${WORLD.d}"/>${route}${dots}</svg><div class="lg"><span><i class="d"></i>Corse</span><span><i class="n"></i>Prossima</span><span><i></i>Da correre</span></div>`;
+  const tb=el.querySelector(".table.cal");tb?.before(box);
+}
+if(V7){
+  {const a=renderCal;renderCal=function renderCal(){a();decorateCal()}}
+  if(!TRACKS) fetch("data/tracks.json").then(r=>r.json()).then(t=>{TRACKS=TRACKS||t;decorateCal()}).catch(()=>{});
 }
 if(V4){
   const fl=document.createElement("link");fl.rel="stylesheet";fl.href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap";document.head.appendChild(fl);
