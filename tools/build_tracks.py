@@ -22,7 +22,7 @@ EXTRA = {
     "br-1940": ["interlagos", "san paolo", "são paulo", "sao paulo", "brasile"], "ca-1978": ["gilles", "montreal", "montréal", "canada"],
     "cn-2004": ["shanghai", "cina"], "es-1991": ["catalunya", "barcellona", "barcelona", "montmel"], "es-2026": ["madring", "madrid"],
     "gb-1948": ["silverstone", "gran bretagna"], "hu-1986": ["hungaroring", "ungheria", "budapest"], "it-1922": ["monza"],
-    "it-1953": ["imola", "enzo e dino"], "it-1914": ["mugello"], "jp-1962": ["suzuka", "giappone"], "mc-1929": ["monaco", "monte carlo", "montecarlo"],
+    "it-1953": ["imola", "enzo e dino"], "it-1914": ["mugello"], "jp-1962": ["suzuka", "giappone"], "mc-1929": ["monaco", "monte carlo", "montecarlo", "monte-carlo"],
     "mx-1962": ["hermanos", "messico", "mexico"], "my-1999": ["sepang", "malesia"], "nl-1948": ["zandvoort", "olanda"],
     "pt-2008": ["portim", "algarve", "portogallo"], "pt-1972": ["estoril"], "qa-2004": ["lusail", "losail", "qatar"],
     "sa-2021": ["jeddah", "arabia"], "sg-2008": ["marina bay", "singapore"], "us-2012": ["americas", "austin", "cota"],
