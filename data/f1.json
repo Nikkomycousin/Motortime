@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-02-vasseur-preview-abu-dhabi",
+      "title": "Vasseur verso Abu Dhabi: chiudere bene la stagione, poi i test con Beganovic",
+      "summary": "Il team principal Ferrari presenta l'ultima gara spiegando che le prove recenti hanno lasciato molti spunti su cui lavorare. Dopo il GP la squadra resterà a Yas Marina per i test, con Hamilton, Leclerc e il giovane Beganovic.",
+      "tag": "Ferrari",
+      "source": "AutoRacer.it",
+      "url": "https://autoracer.it/gp-abu-dhabi-2026-ferrari-preview-vasseur-test-beganovic/",
+      "published": "2026-12-02T11:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-02-verstappen-salta-test-abu-dhabi",
       "title": "Verstappen non correrà il test post-stagione di Abu Dhabi",
       "summary": "Dopo il Gran Premio finale Verstappen lascerà la Red Bull ad altri nel test di Yas Marina dedicato a gomme e giovani. La squadra ha già individuato chi guiderà la sua monoposto.",
@@ -1099,19 +1109,10 @@
       "source": "Formula1.it",
       "url": "https://www.formula1.it/news/33735/1/la-mercedes-si-tinge-di-viola-in-brasile-svelate-le-tute-speciali-per-il-gp",
       "published": "2026-11-04T16:25:00Z"
-    },
-    {
-      "id": "2026-11-04-vasseur-anteprima-brasile",
-      "title": "Vasseur verso Interlagos: Ferrari compatta per cogliere ogni occasione",
-      "summary": "Dopo i progressi visti in Messico e le polemiche sul duello interno, il team principal della Ferrari chiede alla squadra di restare concentrata nel weekend sprint brasiliano per massimizzare il risultato.",
-      "tag": "Ferrari",
-      "source": "Motorsport.com",
-      "url": "https://it.motorsport.com/f1/news/f1-vasseur-a-interlagos-dovremo-rimanere-concentrati-per-sfruttare-al-meglio-ogni-opportunita/10871514/",
-      "published": "2026-11-04T16:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-02T10:55:00Z",
+    "updated": "2026-12-02T13:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
