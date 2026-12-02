@@ -26,6 +26,12 @@ WANT = {
     "motegi": ("jp-motegi", "Mobility Resort Motegi", "jp", ["motegi"]),
     "fuji": ("jp-fuji", "Fuji Speedway", "jp", ["fuji"]),
     "phillip-island": ("au-phillip", "Phillip Island", "au", ["phillip island"]),
+    "sebring": ("us-sebring", "Sebring International Raceway", "us", ["sebring"]),
+    "laguna-seca": ("us-laguna", "WeatherTech Raceway Laguna Seca", "us", ["laguna seca"]),
+    "mosport": ("ca-mosport", "Canadian Tire Motorsport Park", "ca", ["canadian tire", "mosport"]),
+    "road-america": ("us-roadamerica", "Road America", "us", ["road america"]),
+    "road-atlanta": ("us-roadatlanta", "Michelin Raceway Road Atlanta", "us", ["road atlanta"]),
+    "donington": ("gb-donington", "Donington Park", "gb", ["donington"]),
     "termas-rio-hondo": ("ar-termas", "Termas de Río Hondo", "ar", ["termas", "río hondo", "rio hondo"]),
 }
 
