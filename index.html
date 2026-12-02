@@ -16,7 +16,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Motortime"><meta property="og:title" content="Motortime · Orari TV in ora italiana di F1, MotoGP, Superbike ed endurance"><meta property="og:description" content="Orari italiani, canali TV, risultati, classifiche e notizie di Formula 1, F2, F3, MotoGP, Moto2, Moto3, Superbike ed endurance."><meta property="og:url" content="https://motortimeitalia.it/"><meta property="og:image" content="https://motortimeitalia.it/icon-512.png"><meta property="og:locale" content="it_IT">
 <script>(function(){var v2=true,q=location.search;try{if(/[?&]classico/.test(q))localStorage.setItem("mt:v2","0");if(/[?&](anteprima|nuovo)/.test(q))localStorage.removeItem("mt:v2");v2=localStorage.getItem("mt:v2")!=="0"}catch(e){}
 var l=document.createElement("link");l.rel="stylesheet";
-if(v2){document.documentElement.classList.add("v2");try{if(/[?&]prova/.test(q))localStorage.removeItem("mt:v3");if(/[?&]attuale/.test(q))localStorage.setItem("mt:v3","0");if(localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v3");if(/[?&]vetrina/.test(q))localStorage.removeItem("mt:v4");if(/[?&]standard/.test(q))localStorage.setItem("mt:v4","0");if(localStorage.getItem("mt:v4")!=="0"&&localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v4")}catch(e){}l.href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap"}
+if(v2){document.documentElement.classList.add("v2");try{if(/[?&]prova/.test(q))localStorage.removeItem("mt:v3");if(/[?&]attuale/.test(q))localStorage.setItem("mt:v3","0");if(localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v3");if(/[?&]vetrina/.test(q))localStorage.removeItem("mt:v4");if(/[?&]standard/.test(q))localStorage.setItem("mt:v4","0");if(localStorage.getItem("mt:v4")!=="0"&&localStorage.getItem("mt:v3")!=="0")document.documentElement.classList.add("v4");if(/[?&]fase2/.test(q))localStorage.setItem("mt:v5","1");if(/[?&]nofase2/.test(q))localStorage.removeItem("mt:v5");if(localStorage.getItem("mt:v5")==="1"&&document.documentElement.classList.contains("v4"))document.documentElement.classList.add("v5")}catch(e){}l.href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap"}
 else l.href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,900&display=swap";
 document.head.appendChild(l)})()</script>
 <script>(function(){var t=null;try{t=localStorage.getItem("mt:theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})()</script>
@@ -647,6 +647,39 @@ document.head.appendChild(l)})()</script>
   html.v4 .tgfab svg{width:22px;height:22px;fill:#fff;margin-left:-2px}
   html.v4 .tgfab[hidden]{display:none}
   @media (min-width:1024px){html.v4 .tgfab{bottom:24px;right:24px}}
+  /* ===== ANTEPRIMA FASE 2 (html.v5): identità per campionato e atmosfera. Attiva con ?fase2, torna con ?nofase2 ===== */
+  html.v5 body.prem{background-image:radial-gradient(900px 360px at 50% -140px,var(--tint),transparent 70%);background-repeat:no-repeat}
+  html.v5 body.prem .hero .idn{position:absolute;left:0;right:0;bottom:0;height:5px;z-index:2;pointer-events:none}
+  html.v5 body.prem[data-ser=f1] .hero .idn,html.v5 body.prem[data-ser=f2] .hero .idn{background:repeating-linear-gradient(90deg,var(--red) 0 22px,#f3f1ec 22px 44px);opacity:.85}
+  html.v5 body.prem[data-ser=motogp] .hero .idn{height:7px;background:repeating-linear-gradient(118deg,var(--red) 0 9px,transparent 9px 17px);opacity:.9}
+  html.v5 body.prem[data-ser=motogp] .hero .idn2{position:absolute;right:-18px;top:-10px;width:150px;height:84px;z-index:0;pointer-events:none;background:repeating-linear-gradient(118deg,var(--red) 0 10px,transparent 10px 26px);opacity:.16;-webkit-mask:linear-gradient(200deg,#000,transparent 75%);mask:linear-gradient(200deg,#000,transparent 75%)}
+  html.v5 body.prem[data-ser=wec] .hero .idn{background:linear-gradient(90deg,transparent,var(--red) 30%,#fff 50%,var(--red) 70%,transparent);height:3px;opacity:.8}
+  html.v5 body.prem[data-ser=wec] .hero .idn2,html.v5 body.prem .hero.night .idn2{position:absolute;inset:0 0 40% 35%;z-index:0;pointer-events:none;opacity:.55;background-image:radial-gradient(1.2px 1.2px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 34% 64%,#fff,transparent),radial-gradient(1.4px 1.4px at 58% 18%,#fff,transparent),radial-gradient(1px 1px at 77% 48%,#fff,transparent),radial-gradient(1.2px 1.2px at 90% 12%,#fff,transparent),radial-gradient(1px 1px at 46% 38%,#fff,transparent),radial-gradient(1px 1px at 22% 80%,#fff,transparent),radial-gradient(1.3px 1.3px at 68% 76%,#fff,transparent);animation:stars 5s ease-in-out infinite alternate}
+  @keyframes stars{to{opacity:.25}}
+  :root[data-theme=light].v5 .idn2{display:none}
+  /* gara in notturna: fari e cielo scuro */
+  html.v5 body.prem .hero.night{background:linear-gradient(180deg,#0a1222 0%,var(--tarmac) 75%)}
+  :root[data-theme=light].v5 body.prem .hero.night{background:linear-gradient(180deg,#e7ebf3 0%,var(--tarmac) 75%)}
+  html.v5 .flood{position:absolute;inset:0 0 auto 0;height:120px;z-index:0;pointer-events:none;background:radial-gradient(60px 46px at 18% 0,rgba(255,244,214,.38),transparent 70%),radial-gradient(70px 50px at 52% 0,rgba(255,244,214,.3),transparent 70%),radial-gradient(60px 46px at 86% 0,rgba(255,244,214,.38),transparent 70%)}
+  html.v5 .mt-meta .nightc{display:inline-flex;align-items:center;gap:5px;color:#ffe9a8;font-weight:600}
+  :root[data-theme=light].v5 .mt-meta .nightc{color:#7a5a00}
+  html.v5 .mt-meta .nightc svg{width:14px;height:14px;fill:currentColor}
+  /* sessione in corso: il riquadro si accende e parte il semaforo */
+  html.v5 body.prem .hero.live{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--sector-green) 70%,transparent),0 0 34px -10px var(--sector-green)}
+  html.v5 .mt-start{display:flex;gap:6px;margin:10px 0 2px}
+  html.v5 .mt-start i{width:16px;height:16px;border-radius:50%;background:#2c2f34;box-shadow:inset 0 2px 3px rgba(0,0,0,.6);transition:background .15s,box-shadow .15s}
+  html.v5 .mt-start i.r{background:radial-gradient(circle at 40% 35%,#ff6a6a,#e10600 60%,#8a0400);box-shadow:0 0 10px rgba(255,30,30,.6)}
+  html.v5 .mt-start i.g{background:radial-gradient(circle at 40% 35%,#9dffb4,#19c54a 60%,#0a6b25);box-shadow:0 0 10px rgba(40,220,90,.6)}
+  html.v5 body.prem .hero.live .mt-status{font-size:14px;padding:8px 14px}
+  /* pausa invernale: riepilogo della stagione */
+  html.v5 .mt-recap{margin:12px 0 2px;padding:10px 12px;border-radius:8px;background:color-mix(in srgb,var(--red) 10%,transparent);border:1px solid color-mix(in srgb,var(--red) 28%,transparent);max-width:520px}
+  html.v5 .mt-recap h4{margin:0 0 6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  html.v5 .mt-recap div{display:flex;gap:8px;align-items:baseline;font-size:14px;line-height:1.35;margin-top:3px}
+  html.v5 .mt-recap div span{color:var(--muted);font-size:12px;width:78px;flex:none}
+  html.v5 .mt-recap div p{margin:0;min-width:0}
+  html.v5 .mt-recap b{font-weight:700}
+  html.v5 .mt-recap svg{width:13px;height:13px;fill:#f5c542;flex:none;align-self:center}
+  @media (prefers-reduced-motion:reduce){html.v5 .idn2{animation:none}}
   @media (prefers-reduced-motion:reduce){html.v4 .trk-line{animation:none;stroke-dashoffset:0}html.v4 .snow,html.v4 .trk-car{display:none}html.v4 .lights-str b{animation:none}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   /* logo Tricolore */
@@ -1564,6 +1597,45 @@ function decorateStandings(){
     const rows=$(id).querySelectorAll(".row"), top=+(list?.[0]?.points)||0;
     if(!top||rows.length!==(list||[]).length) return;
     rows.forEach((r,i)=>{const x=list[i];r.insertAdjacentHTML("beforeend",`<i class="gapbar" style="--w:${Math.max(2,(+x.points||0)/top*100)}%;--tc:${teamColor(x.team)}"></i>`)})});
+}
+// ===== FASE 2: identità per campionato e atmosfera =====
+const V5=document.documentElement.classList.contains("v5");
+const NIGHT=/yas marina|abu dhabi|marina bay|singapore|las vegas|lusail|losail|qatar|sakhir|bahrain|jeddah/i;
+let startTimer=null;
+function startLights(el){
+  clearInterval(startTimer);let k=0;const L=el.querySelectorAll("i");
+  startTimer=setInterval(()=>{if(!el.isConnected){clearInterval(startTimer);return}
+    k=(k+1)%14;L.forEach((x,i)=>{x.classList.toggle("r",k<8&&i<Math.min(k,5));x.classList.toggle("g",k>=9&&k<13)})},650)}
+function recapHTML(n){
+  const st=standData(standings); if(!st?.drivers?.length) return "";
+  const yr=(n?.date?new Date(n.date).getFullYear():new Date().getFullYear())-1;
+  const cup='<svg viewBox="0 0 24 24"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3zm-1 4v1a2 2 0 0 0 2 2V7H6zm10 0v3a2 2 0 0 0 2-2V7h-2z"/></svg>';
+  const ch=st.drivers.filter(d=>d.champion), top=ch.length?ch:[st.drivers[0]];
+  const rows=[];
+  if(series==="wec") rows.push(`<div>${cup}<span>${esc(st.cls||"Hypercar")}</span><p><b>${esc(top.map(d=>d.name.split(" ").slice(-1)[0]).join(", "))}</b> · ${esc(top[0].team||"")}</p></div>`);
+  else rows.push(`<div>${cup}<span>Piloti</span><p><b>${esc(top[0].name)}</b> · ${esc(top[0].team||"")}</p></div>`);
+  const t=(st.constructors||[])[0]; if(t&&series!=="wec") rows.push(`<div>${cup}<span>${esc(S().teams||"Squadre")}</span><p><b>${esc(t.name||t.team||"")}</b></p></div>`);
+  const fin=ch.length?`Campioni ${yr}`:`Stagione ${yr} · classifica finale`;
+  return `<h4>${fin}</h4>${rows.join("")}`;
+}
+function decorate2(){
+  if(!V5) return;
+  const prem=PREM.includes(series), hero=$("#hero");
+  document.body.dataset.ser=series;
+  hero.querySelectorAll(".idn,.idn2,.flood,.mt-start,.mt-recap,.nightc").forEach(x=>x.remove());
+  hero.classList.remove("live","night");
+  const n=info?.nextGp; if(!prem||!n||hero.hidden) return;
+  const i1=document.createElement("i");i1.className="idn";hero.append(i1);
+  const i2=document.createElement("i");i2.className="idn2";hero.prepend(i2);
+  const st=heroStatus(n);
+  if(st?.cls==="live"){hero.classList.add("live");const sl=document.createElement("div");sl.className="mt-start";sl.setAttribute("aria-hidden","true");sl.innerHTML="<i></i><i></i><i></i><i></i><i></i>";hero.querySelector(".mt-status")?.after(sl);startLights(sl)}
+  if(!st?.winter&&NIGHT.test(`${n.circuit||""} ${n.name}`)){hero.classList.add("night");const f=document.createElement("i");f.className="flood";hero.prepend(f);
+    const m=hero.querySelector(".mt-meta");if(m)m.insertAdjacentHTML("beforeend",'<span class="nightc"><svg viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>Gara in notturna</span>')}
+  if(st?.winter){const h=recapHTML(n);if(h){const r=document.createElement("div");r.className="mt-recap";r.innerHTML=h;(hero.querySelector(".mt-meta")||$("#gpWhen")).after(r)}}
+}
+if(V5){
+  {const a=decorate;decorate=function decorate(){a();decorate2()}}
+  {const c=renderStandings;renderStandings=function renderStandings(){c();decorate2()}}
 }
 if(V4){
   const fl=document.createElement("link");fl.rel="stylesheet";fl.href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap";document.head.appendChild(fl);
