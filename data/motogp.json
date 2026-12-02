@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-02-valencia-850-numeri",
+      "title": "Test di Valencia, il confronto dei tempi tra le 1000 e le nuove 850",
+      "summary": "GPOne mette a confronto i tempi del primo test delle MotoGP 850 con quelli del weekend di gara a Valencia, per capire quali piloti e costruttori hanno perso meno nel passaggio al nuovo regolamento.",
+      "tag": "Paddock",
+      "source": "gpone.com",
+      "url": "https://www.gpone.com/it/2026/12/02/motogp/la-rivoluzione-850-in-numeri-chi-ha-guadagnato-e-chi-ha-perso-a-valencia.html",
+      "published": "2026-12-02T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-01-quartararo-davanti-test-valencia-honda",
       "title": "Test di Valencia, Quartararo chiude in testa al debutto con la Honda",
       "summary": "Nel primo giorno ufficiale delle nuove 850 con gomme Pirelli il francese ha firmato il miglior tempo alla prima uscita con la Honda, beffando le Ducati che avevano comandato a lungo la giornata.",
@@ -590,7 +600,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-02T20:50:00Z",
+    "updated": "2026-12-02T22:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

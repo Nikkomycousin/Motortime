@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-02-abu-dhabi-temi-finale",
+      "title": "Abu Dhabi, i temi del gran finale: in palio il terzo posto piloti e costruttori",
+      "summary": "La F1 presenta i motivi di interesse dell'ultimo GP della stagione a Yas Marina: Russell, Hamilton e Norris si giocano il terzo posto tra i piloti, mentre Red Bull e McLaren sono appaiate nella lotta per il bronzo tra i costruttori.",
+      "tag": "Mondiale",
+      "source": "formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
+      "published": "2026-12-02T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-02-vasseur-preview-abu-dhabi",
       "title": "Vasseur verso Abu Dhabi: chiudere bene la stagione, poi i test con Beganovic",
       "summary": "Il team principal Ferrari presenta l'ultima gara spiegando che le prove recenti hanno lasciato molti spunti su cui lavorare. Dopo il GP la squadra resterà a Yas Marina per i test, con Hamilton, Leclerc e il giovane Beganovic.",
@@ -1100,19 +1110,10 @@
       "source": "Grande Prêmio",
       "url": "https://grandepremio.com/en/f1/f1-today-liverpool-owners-linked-with-cadillac-leclerc-becomes-a-father-and-hamilton-nears-400/",
       "published": "2026-11-04T22:30:00Z"
-    },
-    {
-      "id": "2026-11-04-mercedes-tute-viola",
-      "title": "Mercedes in viola a Interlagos: tute speciali per Antonelli e Russell",
-      "summary": "Nel weekend brasiliano i due piloti Mercedes indosseranno tute viola nate dalla collaborazione con un marchio bancario locale, protagonista anche di una fan zone a San Paolo con una replica della W17.",
-      "tag": "Mercedes",
-      "source": "Formula1.it",
-      "url": "https://www.formula1.it/news/33735/1/la-mercedes-si-tinge-di-viola-in-brasile-svelate-le-tute-speciali-per-il-gp",
-      "published": "2026-11-04T16:25:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-02T20:50:00Z",
+    "updated": "2026-12-02T22:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
