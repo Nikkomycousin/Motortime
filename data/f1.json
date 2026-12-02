@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-02-verstappen-salta-test-abu-dhabi",
+      "title": "Verstappen non correrà il test post-stagione di Abu Dhabi",
+      "summary": "Dopo il Gran Premio finale Verstappen lascerà la Red Bull ad altri nel test di Yas Marina dedicato a gomme e giovani. La squadra ha già individuato chi guiderà la sua monoposto.",
+      "tag": "Red Bull",
+      "source": "f1ingenerale.com",
+      "url": "https://f1ingenerale.com/f1/news-f1-oggi/pillole-di-f1-hamilton-rinnova-al-ribasso-con-ferrari-e-si-prende-i-meriti-della-crescita-verstappen-salta-lultimo-appuntamento-della-stagione-le-notizie-di-oggi-2-dicembre/",
+      "published": "2026-12-02T07:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-01-russell-salta-fp1-abu-dhabi",
       "title": "Abu Dhabi, Russell non sarà in pista nelle prove libere 1",
       "summary": "La Mercedes ha comunicato che il britannico cederà la sua vettura nella prima sessione di prove a Yas Marina. Russell tornerà al volante dalle libere 2, nel weekend in cui si gioca il terzo posto iridato.",
@@ -1098,19 +1108,10 @@
       "source": "Motorsport.com",
       "url": "https://it.motorsport.com/f1/news/f1-vasseur-a-interlagos-dovremo-rimanere-concentrati-per-sfruttare-al-meglio-ogni-opportunita/10871514/",
       "published": "2026-11-04T16:00:00Z"
-    },
-    {
-      "id": "2026-11-04-leclerc-papa-beganovic-fp1",
-      "title": "Leclerc diventa papà: salta le FP1 di Interlagos, al suo posto Beganovic",
-      "summary": "Martedì è nata Bianca, la prima figlia di Charles e Alexandra: il monegasco salterà gli impegni media del giovedì e la prima sessione di libere. Sulla SF-26 in FP1 salirà Dino Beganovic della Ferrari Driver Academy, mentre Leclerc è atteso in Brasile venerdì.",
-      "tag": "Ferrari",
-      "source": "Automoto.it",
-      "url": "https://www.automoto.it/formula1/f1-leclerc-papa-nascita-bianca-ferrari-beganovic-gp-brasile-haas-camara.html",
-      "published": "2026-11-04T15:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-01T23:50:00Z",
+    "updated": "2026-12-02T07:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
