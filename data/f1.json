@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-03-aston-martin-fp1-crawford-vandoorne",
+      "title": "Abu Dhabi, Aston Martin cambia entrambi i piloti in PL1: dentro Crawford e Vandoorne",
+      "summary": "Alonso e Stroll lasceranno la vettura nella prima sessione di prove libere: Jak Crawford prenderà il posto dello spagnolo, mentre Stoffel Vandoorne sostituirà il canadese, che deve fare i conti con un problema alla schiena.",
+      "tag": "Team",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/news/1111789/1/aston-martin-swaps-out-both-drivers-abu-dhabi-gp-fp1-amid-lance-stroll-back",
+      "published": "2026-12-03T09:30:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-03-fia-procedura-partenza-sicurezza",
       "title": "La FIA rafforza le procedure di sicurezza in partenza dopo l'episodio del Qatar",
       "summary": "Dopo l'incidente che a Lusail ha coinvolto un commissario di pista, la Federazione ha rivisto le regole sulla fase di partenza delle gare: le modifiche saranno in vigore già ad Abu Dhabi.",
@@ -1103,19 +1113,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/audi-take-covers-off-striking-sao-paulo-grand-prix-special-livery",
       "published": "2026-11-05T07:33:00Z"
-    },
-    {
-      "id": "2026-11-05-norris-aggiornamenti-mclaren",
-      "title": "Norris scettico sulle novità McLaren per Interlagos: «La macchina è difficile»",
-      "summary": "La McLaren porta in Brasile ala anteriore, ala posteriore e fondo nuovi, ma Norris dubita che bastino a risolvere i problemi di guida della vettura. Il britannico rifiuta però di parlare di stagione fallimentare.",
-      "tag": "McLaren",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13607894/lando-norris-mclaren-driver-unsure-if-sao-paulo-grand-prix-upgrades-will-improve-horrible-mclaren-car",
-      "published": "2026-11-05T06:07:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-03T08:05:00Z",
+    "updated": "2026-12-03T10:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
