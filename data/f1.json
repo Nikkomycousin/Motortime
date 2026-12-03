@@ -1,6 +1,36 @@
 {
   "news": [
     {
+      "id": "2026-12-03-verstappen-daytona-per-vincere",
+      "title": "Verstappen: «Alla 24 Ore di Daytona vado per vincere»",
+      "summary": "Nel giovedì di Abu Dhabi l'olandese ha confermato le ambizioni per la sua partecipazione alla classica endurance di gennaio, commentando anche le esperienze di Antonelli al Nordschleife.",
+      "tag": "Paddock",
+      "source": "OA Sport",
+      "url": "https://www.oasport.it/2026/12/f1-max-verstappen-andro-alla-24-ore-di-daytona-per-vincere-su-antonelli-al-nordschleife/amp/",
+      "published": "2026-12-03T13:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-03-antonelli-endurance-verstappen-2028",
+      "title": "Antonelli: in coppia con Verstappen nell'endurance non nel 2027, forse nel 2028",
+      "summary": "Il pilota Mercedes ha spiegato in conferenza stampa che un programma endurance condiviso con Verstappen non sarà possibile la prossima stagione, ma potrebbe concretizzarsi nel 2028.",
+      "tag": "Mercedes",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/formula-1/2026/12/03/formula-1-conferenza-gp-abu-dhabi-yas-marina-live-streaming",
+      "published": "2026-12-03T12:30:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-03-norris-riprenderci-mondiale-2027",
+      "title": "Norris guarda già al 2027: «Vogliamo riprenderci il titolo»",
+      "summary": "Alla vigilia dell'ultima gara il pilota McLaren ha indicato nella riconquista del Mondiale l'obiettivo per la prossima stagione.",
+      "tag": "McLaren",
+      "source": "Formula1.it",
+      "url": "https://www.formula1.it/news/34401/1/norris-guarda-al-2027-vogliamo-riprenderci-il-mondiale",
+      "published": "2026-12-03T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-03-aston-martin-fp1-crawford-vandoorne",
       "title": "Abu Dhabi, Aston Martin cambia entrambi i piloti in PL1: dentro Crawford e Vandoorne",
       "summary": "Alonso e Stroll lasceranno la vettura nella prima sessione di prove libere: Jak Crawford prenderà il posto dello spagnolo, mentre Stoffel Vandoorne sostituirà il canadese, che deve fare i conti con un problema alla schiena.",
@@ -1086,37 +1116,10 @@
       "source": "F1 Live Pulse",
       "url": "https://blog.f1livepulse.com/it/stroll-non-sara-al-media-day-di-san-paolo-colpito-da-uninfezione",
       "published": "2026-11-05T12:19:00Z"
-    },
-    {
-      "id": "2026-11-05-leclerc-hamilton-chiarimento",
-      "title": "Leclerc: parlerò con Hamilton del duello in Messico, regole da chiarire",
-      "summary": "Il monegasco annuncia un confronto con il compagno sul contatto di Città del Messico, giudicando anche la manovra di Hamilton al limite. Chiede inoltre regole più rigide per eliminare le zone grigie dei tracciati.",
-      "tag": "Ferrari",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/charles-leclerc-confirms-lewis-hamilton-talks-intention-after-grey-area-exposed",
-      "published": "2026-11-05T09:40:00Z"
-    },
-    {
-      "id": "2026-11-05-morto-alan-jones",
-      "title": "Addio ad Alan Jones, campione del mondo 1980 con la Williams",
-      "summary": "L'australiano è scomparso a 80 anni, pochi giorni dopo il compleanno, dopo una breve malattia. Portò alla Williams il primo titolo piloti e in carriera vinse 12 Gran Premi, prima di diventare commentatore e commissario FIA.",
-      "tag": "Paddock",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/williams-release-statement-after-legend-alan-jones-saddening-death",
-      "published": "2026-11-05T08:19:00Z"
-    },
-    {
-      "id": "2026-11-05-audi-livrea-interlagos",
-      "title": "Audi, livrea speciale per Interlagos dedicata a Bortoleto",
-      "summary": "Per la gara di casa del brasiliano la monoposto sfoggia il motivo della pavimentazione tipica di San Paolo. Lo stesso disegno compare su tute, abbigliamento dei meccanici e box.",
-      "tag": "Team",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/audi-take-covers-off-striking-sao-paulo-grand-prix-special-livery",
-      "published": "2026-11-05T07:33:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-03T10:55:00Z",
+    "updated": "2026-12-03T13:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
