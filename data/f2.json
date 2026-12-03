@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-03-abu-dhabi-finale-dunne-tsolov",
+      "title": "F2, titolo all'ultimo round: Dunne +6 su Tsolov, Câmara a 12 punti",
+      "summary": "Il campionato si decide ad Abu Dhabi tra Sprint e Feature Race: Dunne (Rodin) arriva in testa con 219 punti, Tsolov (Campos) insegue a 213 e Câmara (Invicta) a 207. Aperta anche la sfida tra le squadre, con Campos davanti a Rodin.",
+      "tag": "Mondiale",
+      "source": "formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
+      "published": "2026-12-03T12:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-03-f2-abu-dhabi-sfida-titolo",
+      "title": "F2, ad Abu Dhabi si decide il titolo: Dunne, Tsolov e Câmara in 12 punti",
+      "summary": "All'ultimo round di Yas Marina Dunne arriva con 6 punti su Tsolov e 12 su Câmara: con Sprint e Feature ancora da correre, tutti e tre possono ancora laurearsi campioni.",
+      "tag": "Mondiale",
+      "source": "Pit Debrief",
+      "url": "https://www.pitdebrief.com/post/the-championship-permutations-for-the-2026-f2-finale/",
+      "published": "2026-12-03T09:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-29-slater-penalita-feature",
       "title": "Lusail, Slater penalizzato dopo la Feature: pit stop obbligatorio all'ultimo giro",
       "summary": "I commissari hanno punito Freddie Slater (Invicta) per aver effettuato la sosta obbligatoria nell'ultimo giro, vietato dal regolamento: la penalità, convertita in 30 secondi, lo fa scivolare in 20ª posizione.",
@@ -192,20 +212,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/2026-f2-championship-standings-after-baku-sprint-race",
       "published": "2026-09-25T08:00:00Z"
-    },
-    {
-      "id": "2026-12-03-f2-abu-dhabi-sfida-titolo",
-      "title": "F2, ad Abu Dhabi si decide il titolo: Dunne, Tsolov e Câmara in 12 punti",
-      "summary": "All'ultimo round di Yas Marina Dunne arriva con 6 punti su Tsolov e 12 su Câmara: con Sprint e Feature ancora da correre, tutti e tre possono ancora laurearsi campioni.",
-      "tag": "Mondiale",
-      "source": "Pit Debrief",
-      "url": "https://www.pitdebrief.com/post/the-championship-permutations-for-the-2026-f2-finale/",
-      "published": "2026-12-03T09:00:00Z",
-      "top": true
     }
   ],
   "info": {
-    "updated": "2026-12-03T13:55:00Z",
+    "updated": "2026-12-03T18:55:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",

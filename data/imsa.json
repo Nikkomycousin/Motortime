@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-01-unconventional-racing-habsburg",
+      "title": "Unconventional Racing debutta in LMP2 con Habsburg, Rao e Laursen",
+      "summary": "La nuova squadra fondata da Naveen Rao affronterà la sua prima stagione IMSA nel 2027 in classe LMP2: Ferdinand Habsburg guiderà la formazione insieme allo stesso Rao e a Conrad Laursen.",
+      "tag": "Team",
+      "source": "racer.com",
+      "url": "https://racer.com/2026/12/01/habsburg-headlines-unconventional-racing-s-line-up-for-debut-imsa-season",
+      "published": "2026-12-01T17:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-09-conquest-franco-2027",
       "title": "Conquest completa la formazione 2027 con il ritorno di Franco",
       "summary": "La squadra annuncia il pilota che chiude il suo equipaggio a tempo pieno per la prossima stagione IMSA.",
@@ -52,7 +62,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-03T13:55:00Z",
+    "updated": "2026-12-03T18:55:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",

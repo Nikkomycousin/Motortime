@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-03-dalligna-saluta-marquez-bagnaia",
+      "title": "Dall'Igna saluta Márquez e Bagnaia: «Resterete nel mio cuore»",
+      "summary": "Il direttore generale di Ducati Corse ha salutato i due piloti che lasciano la squadra ufficiale: Bagnaia resterà per sempre legato alla Ducati, mentre di Márquez ha ricordato la capacità di spingersi oltre il limite.",
+      "tag": "Ducati",
+      "source": "oasport.it",
+      "url": "https://oasport.it/2026/12/dalligna-saluta-i-suoi-piloti-pecco-legato-per-sempre-alla-ducati-marquez-si-e-spinto-oltre-il-limite",
+      "published": "2026-12-03T10:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-02-valencia-850-numeri",
       "title": "Test di Valencia, il confronto dei tempi tra le 1000 e le nuove 850",
       "summary": "GPOne mette a confronto i tempi del primo test delle MotoGP 850 con quelli del weekend di gara a Valencia, per capire quali piloti e costruttori hanno perso meno nel passaggio al nuovo regolamento.",
@@ -600,7 +610,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-03T13:55:00Z",
+    "updated": "2026-12-03T18:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-03-hamilton-leclerc-ordini-abu-dhabi",
+      "title": "Hamilton e gli ordini di squadra: «Ho un mio piano». Leclerc: «È tutto chiaro»",
+      "summary": "Nel giovedì di Yas Marina Hamilton ha spiegato di non volere ordini di scuderia come regola e di avere in mente un modo per evitare nuovi contatti con il compagno. Leclerc ha detto che con la Ferrari la situazione per l'ultima gara è stata chiarita, senza entrare nei dettagli.",
+      "tag": "Ferrari",
+      "source": "formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
+      "published": "2026-12-03T15:30:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-03-verstappen-daytona-per-vincere",
       "title": "Verstappen: «Alla 24 Ore di Daytona vado per vincere»",
       "summary": "Nel giovedì di Abu Dhabi l'olandese ha confermato le ambizioni per la sua partecipazione alla classica endurance di gennaio, commentando anche le esperienze di Antonelli al Nordschleife.",
@@ -1107,19 +1117,10 @@
       "source": "OA Sport",
       "url": "https://www.oasport.it/2026/11/f1-kimi-antonelli-avra-una-livrea-speciale-in-brasile-nel-ricordo-del-mito-ayrton-senna/",
       "published": "2026-11-05T14:00:00Z"
-    },
-    {
-      "id": "2026-11-05-stroll-salta-media-day",
-      "title": "Stroll salta il media day di Interlagos per un'infezione virale",
-      "summary": "Il pilota Aston Martin si sta riprendendo da un virus contratto dopo il GP del Messico e non sarà in pista con i media giovedì. Il team è fiducioso di riaverlo nel paddock già venerdì; Alonso lo sostituisce in conferenza stampa.",
-      "tag": "Paddock",
-      "source": "F1 Live Pulse",
-      "url": "https://blog.f1livepulse.com/it/stroll-non-sara-al-media-day-di-san-paolo-colpito-da-uninfezione",
-      "published": "2026-11-05T12:19:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-03T13:55:00Z",
+    "updated": "2026-12-03T18:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
