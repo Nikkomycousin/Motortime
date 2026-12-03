@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-03-fia-procedura-partenza-sicurezza",
+      "title": "La FIA rafforza le procedure di sicurezza in partenza dopo l'episodio del Qatar",
+      "summary": "Dopo l'incidente che a Lusail ha coinvolto un commissario di pista, la Federazione ha rivisto le regole sulla fase di partenza delle gare: le modifiche saranno in vigore già ad Abu Dhabi.",
+      "tag": "Mondiale",
+      "source": "Scuderia Fans",
+      "url": "https://scuderiafans.com/fia-strengthens-f1-race-start-safety-procedures-after-qatar-gp-marshal-incident/",
+      "published": "2026-12-03T07:30:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-03-ferrari-hamilton-leclerc-liberi",
+      "title": "Ad Abu Dhabi la Ferrari potrebbe lasciare liberi Hamilton e Leclerc di sfidarsi",
+      "summary": "Nell'ultima gara della stagione il muretto di Maranello valuta di non imporre gerarchie tra i due piloti, protagonisti nelle ultime settimane di una rivalità sempre più accesa.",
+      "tag": "Ferrari",
+      "source": "Scuderia Fans",
+      "url": "https://scuderiafans.com/ferrari-could-allow-lewis-hamilton-and-charles-leclerc-to-race-freely-at-abu-dhabi-gp/",
+      "published": "2026-12-03T07:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-02-abu-dhabi-temi-finale",
       "title": "Abu Dhabi, i temi del gran finale: in palio il terzo posto piloti e costruttori",
       "summary": "La F1 presenta i motivi di interesse dell'ultimo GP della stagione a Yas Marina: Russell, Hamilton e Norris si giocano il terzo posto tra i piloti, mentre Red Bull e McLaren sono appaiate nella lotta per il bronzo tra i costruttori.",
@@ -1092,28 +1112,10 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13607894/lando-norris-mclaren-driver-unsure-if-sao-paulo-grand-prix-upgrades-will-improve-horrible-mclaren-car",
       "published": "2026-11-05T06:07:00Z"
-    },
-    {
-      "id": "2026-11-04-fsg-cadillac",
-      "title": "Il gruppo proprietario del Liverpool tratta una quota di maggioranza Cadillac",
-      "summary": "Secondo il Guardian, Fenway Sports Group ha avviato colloqui per rilevare la maggioranza della squadra Cadillac con un'operazione che potrebbe superare i 2 miliardi di sterline. TWG precisa però che una cessione non è imminente e nessun accordo è stato annunciato.",
-      "tag": "Team",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/f1-today-liverpool-owners-linked-with-cadillac-leclerc-becomes-a-father-and-hamilton-nears-400/",
-      "published": "2026-11-04T22:30:00Z"
-    },
-    {
-      "id": "2026-11-04-cadillac-sospensione-bottas",
-      "title": "Cadillac: l'incidente di Bottas in Messico causato da una sospensione",
-      "summary": "La squadra ha individuato in un cedimento della sospensione l'origine del violento impatto di Bottas e ha già adottato contromisure per Interlagos, senza specificare il componente coinvolto.",
-      "tag": "Team",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/f1-today-liverpool-owners-linked-with-cadillac-leclerc-becomes-a-father-and-hamilton-nears-400/",
-      "published": "2026-11-04T22:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-02T23:50:00Z",
+    "updated": "2026-12-03T08:05:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
