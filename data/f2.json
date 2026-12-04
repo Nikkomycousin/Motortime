@@ -212,7 +212,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-04T14:05:00Z",
+    "updated": "2026-12-04T14:25:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",
@@ -260,7 +260,7 @@
   "results": {
     "gp": "Yas Marina (Abu Dhabi)",
     "round": 14,
-    "updated": "2026-12-04T14:05:00Z",
+    "updated": "2026-12-04T14:25:00Z",
     "summary": "Freddie Slater conquista la sua prima pole in Formula 2 nelle qualifiche di Yas Marina, davanti a Ugo Ugochukwu. Alex Dunne, leader del campionato, è terzo dopo essere scivolato fuori dalla top 10 a metà sessione, mentre il rivale Nikola Tsolov partirà settimo nella Feature Race. Con la griglia invertita della top 10, Noel León scatterà dalla pole nella Sprint di sabato. Il titolo si decide domenica.",
     "tabs": [
       {
@@ -277,56 +277,128 @@
             "pos": "2",
             "name": "Ugo Ugochukwu",
             "team": "Van Amersfoort Racing",
-            "time": ""
+            "time": "+0.268s"
           },
           {
             "pos": "3",
             "name": "Alex Dunne",
             "team": "Rodin Motorsport",
-            "time": ""
+            "time": "+0.348s"
           },
           {
             "pos": "4",
             "name": "Oliver Goethe",
             "team": "MP Motorsport",
-            "time": ""
+            "time": "+0.380s"
           },
           {
             "pos": "5",
             "name": "Joshua Dürksen",
             "team": "Invicta Racing",
-            "time": ""
+            "time": "+0.530s"
           },
           {
             "pos": "6",
             "name": "Laurens van Hoepen",
             "team": "Trident",
-            "time": ""
+            "time": "+0.548s"
           },
           {
             "pos": "7",
             "name": "Nikola Tsolov",
             "team": "Campos Racing",
-            "time": ""
+            "time": "+0.631s"
           },
           {
             "pos": "8",
             "name": "Gabriele Minì",
             "team": "MP Motorsport",
-            "time": ""
+            "time": "+0.654s"
           },
           {
             "pos": "9",
             "name": "Dino Beganovic",
             "team": "DAMS Lucas Oil",
-            "time": ""
+            "time": "+0.752s"
           },
           {
             "pos": "10",
             "name": "Noel León",
             "team": "Campos Racing",
-            "time": "",
+            "time": "+0.794s",
             "note": "Pole della Sprint (griglia invertita)"
+          },
+          {
+            "pos": "11",
+            "name": "Tuukka Taponen",
+            "team": "ART Grand Prix",
+            "time": "+0.815s"
+          },
+          {
+            "pos": "12",
+            "name": "Tasanapol Inthraphuvasak",
+            "team": "ART Grand Prix",
+            "time": "+0.891s"
+          },
+          {
+            "pos": "13",
+            "name": "Ritomo Miyata",
+            "team": "Hitech",
+            "time": "+0.901s"
+          },
+          {
+            "pos": "14",
+            "name": "John Bennett",
+            "team": "Trident",
+            "time": "+0.919s"
+          },
+          {
+            "pos": "15",
+            "name": "Rafael Villagómez",
+            "team": "Van Amersfoort Racing",
+            "time": "+0.964s"
+          },
+          {
+            "pos": "16",
+            "name": "Roman Bilinski",
+            "team": "Hitech",
+            "time": "+0.994s"
+          },
+          {
+            "pos": "17",
+            "name": "Martinius Stenshorne",
+            "team": "Rodin Motorsport",
+            "time": "+1.068s"
+          },
+          {
+            "pos": "18",
+            "name": "Mari Boya",
+            "team": "Prema Racing",
+            "time": "Senza tempo"
+          },
+          {
+            "pos": "19",
+            "name": "Sebastián Montoya",
+            "team": "DAMS Lucas Oil",
+            "time": "+1.331s"
+          },
+          {
+            "pos": "20",
+            "name": "Emerson Fittipaldi Jr.",
+            "team": "AIX Racing",
+            "time": "+1.749s"
+          },
+          {
+            "pos": "21",
+            "name": "Nicola Lacorte",
+            "team": "Prema Racing",
+            "time": "+2.051s"
+          },
+          {
+            "pos": "22",
+            "name": "Nico Pino",
+            "team": "AIX Racing",
+            "time": "+2.838s"
           }
         ]
       }
