@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-04-abu-dhabi-ferrari-mercedes-passo-gara",
+      "title": "Abu Dhabi, Ferrari e Mercedes dietro McLaren e Red Bull sul passo gara",
+      "summary": "Nelle simulazioni di gara del venerdì a Yas Marina McLaren e Red Bull hanno mostrato il ritmo migliore, con Mercedes e Ferrari più indietro. Hamilton ammette che alla Ferrari manca ancora prestazione da trovare prima delle qualifiche.",
+      "tag": "Ferrari",
+      "source": "The Race",
+      "url": "https://the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice",
+      "published": "2026-12-04T18:30:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-04-abu-dhabi-pl2-norris",
       "title": "Abu Dhabi, Norris al comando nelle PL2: Verstappen secondo a 141 millesimi",
       "summary": "Nella seconda sessione di prove libere a Yas Marina il campione McLaren ha preceduto Verstappen di poco più di un decimo. Sul passo gara la Ferrari è sembrata un gradino sotto McLaren, Red Bull e Mercedes.",
@@ -1110,19 +1120,10 @@
       "source": "Napoli Magazine",
       "url": "https://www.napolimagazine.com/motori/articolo/f1-camara-al-debutto-nel-suo-brasile-prover-a-divertirmi-05-11-2026",
       "published": "2026-11-05T17:36:00Z"
-    },
-    {
-      "id": "2026-11-05-allerta-pioggia-interlagos",
-      "title": "Allerta maltempo a Interlagos: rischio allagamenti per le qualifiche",
-      "summary": "La F1 ha avvisato le squadre che forti piogge potrebbero creare pozze d'acqua in pista, con le qualifiche di sabato come sessione più esposta. Anche domenica sono previsti temporali, con temperature massime intorno ai 19 gradi.",
-      "tag": "Gare",
-      "source": "Read Motorsport",
-      "url": "https://readmotorsport.com/2026/11/05/f1-warns-of-possible-flooding-at-interlagos-ahead-of-sao-paulo-grand-prix/",
-      "published": "2026-11-05T15:56:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-04T18:55:00Z",
+    "updated": "2026-12-04T20:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
