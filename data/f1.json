@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-04-abu-dhabi-pl2-norris",
+      "title": "Abu Dhabi, Norris al comando nelle PL2: Verstappen secondo a 141 millesimi",
+      "summary": "Nella seconda sessione di prove libere a Yas Marina il campione McLaren ha preceduto Verstappen di poco più di un decimo. Sul passo gara la Ferrari è sembrata un gradino sotto McLaren, Red Bull e Mercedes.",
+      "tag": "Gare",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
+      "published": "2026-12-04T14:15:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-04-abu-dhabi-pl1-verstappen",
       "title": "Abu Dhabi, Verstappen il più veloce nelle PL1 davanti alle due Ferrari",
       "summary": "Nel primo turno di libere a Yas Marina Verstappen ha chiuso in testa con margine, con le due Ferrari alle sue spalle. Antonelli ha svolto un turno di lavoro in chiave 2027.",
@@ -1109,19 +1119,10 @@
       "source": "Read Motorsport",
       "url": "https://readmotorsport.com/2026/11/05/f1-warns-of-possible-flooding-at-interlagos-ahead-of-sao-paulo-grand-prix/",
       "published": "2026-11-05T15:56:00Z"
-    },
-    {
-      "id": "2026-11-05-sette-rookie-fp1-interlagos",
-      "title": "Sette debuttanti al volante nelle FP1 di Interlagos",
-      "summary": "Nella prima sessione di prove a San Paolo scenderanno in pista Fornaroli (McLaren), Beganovic (Ferrari), Browning (Williams), Slater (Audi), Mini (Alpine) e Herta (Cadillac), oltre a Câmara che con la Haas correrà l'intero weekend.",
-      "tag": "Paddock",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/the-seven-f1-rookies-who-will-drive-in-sao-paulo-grand-prix-fp1",
-      "published": "2026-11-05T14:50:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-04T14:05:00Z",
+    "updated": "2026-12-04T18:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
