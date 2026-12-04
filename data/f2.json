@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-04-yas-marina-qualifiche-slater",
+      "title": "F2 a Yas Marina, prima pole per Slater: Dunne terzo, Tsolov settimo",
+      "summary": "Freddie Slater firma la sua prima pole in F2 davanti a Ugochukwu. Nella lotta per il titolo Dunne si mette davanti a Tsolov, che partirà settimo nella Feature Race di domenica.",
+      "tag": "Gare",
+      "source": "fiaformula2.com",
+      "url": "https://www.fiaformula2.com/en/latest/article/qualifying-slater-flies-to-yas-marina-pole-with-dunne-third-and-tsolov-seventh.47ztFvoiY2AOd4TQSy3g5l",
+      "published": "2026-12-04T11:45:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-03-abu-dhabi-finale-dunne-tsolov",
       "title": "F2, titolo all'ultimo round: Dunne +6 su Tsolov, Câmara a 12 punti",
       "summary": "Il campionato si decide ad Abu Dhabi tra Sprint e Feature Race: Dunne (Rodin) arriva in testa con 219 punti, Tsolov (Campos) insegue a 213 e Câmara (Invicta) a 207. Aperta anche la sfida tra le squadre, con Campos davanti a Rodin.",
@@ -27,8 +37,7 @@
       "tag": "Gare",
       "source": "fiaformula2.com",
       "url": "https://www.fiaformula2.com/en/latest/article/slater-penalised-following-lusail-feature-race.4ytpsxA87urMzhEdS7CPe8",
-      "published": "2026-11-29T15:30:00Z",
-      "top": false
+      "published": "2026-11-29T15:30:00Z"
     },
     {
       "id": "2026-11-29-lusail-feature-dunne",
@@ -37,8 +46,7 @@
       "tag": "Gare",
       "source": "LiveGP",
       "url": "https://www.livegp.it/velocita/f2-lusail-dunne-vince-la-feature-e-guida-la-classifica-mini-sforunato",
-      "published": "2026-11-29T13:15:00Z",
-      "top": true
+      "published": "2026-11-29T13:15:00Z"
     },
     {
       "id": "2026-11-28-lusail-sprint-stenshorne",
@@ -47,8 +55,7 @@
       "tag": "Gare",
       "source": "Sky Sport",
       "url": "https://sport.sky.it/formula-1/2026/11/28/f2-gp-qatar-2026-sprint-race-risultati",
-      "published": "2026-11-28T17:15:00Z",
-      "top": true
+      "published": "2026-11-28T17:15:00Z"
     },
     {
       "id": "2026-11-27-lusail-ugochukwu-pole-debutto",
@@ -57,8 +64,7 @@
       "tag": "Gare",
       "source": "Sky Sport",
       "url": "https://sport.sky.it/formula-1/2026/11/27/f2-gp-qatar-qualifiche-risultati",
-      "published": "2026-11-27T16:00:00Z",
-      "top": true
+      "published": "2026-11-27T16:00:00Z"
     },
     {
       "id": "2026-11-27-stenshorne-libere-qatar",
@@ -67,8 +73,7 @@
       "tag": "Gare",
       "source": "F1 Live Pulse",
       "url": "https://blog.f1livepulse.com/2026-f2-qatar-practice-stenshorne-red-flag",
-      "published": "2026-11-27T12:00:00Z",
-      "top": false
+      "published": "2026-11-27T12:00:00Z"
     },
     {
       "id": "2026-11-14-camara-slater-invicta",
@@ -77,8 +82,7 @@
       "tag": "Mondiale",
       "source": "formula1.it",
       "url": "https://www.formula1.it/news/33728/1/haas-camara-dice-addio-al-titolo-di-formula-2-slater-pronto-a-sostituirlo",
-      "published": "2026-11-14T08:00:00Z",
-      "top": true
+      "published": "2026-11-14T08:00:00Z"
     },
     {
       "id": "2026-11-12-tsolov-riserva-red-bull",
@@ -87,8 +91,7 @@
       "tag": "Mercato",
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/red-bull-nikola-tsolov-f1-2027-reserve-driver",
-      "published": "2026-11-12T15:29:00Z",
-      "top": false
+      "published": "2026-11-12T15:29:00Z"
     },
     {
       "id": "2026-11-10-documentario-dieci-anni",
@@ -97,8 +100,7 @@
       "tag": "Mondiale",
       "source": "RacingNews365",
       "url": "https://racingnews365.com/star-studded-documentary-to-celebrate-decade-of-formula-2",
-      "published": "2026-11-10T14:34:00Z",
-      "top": false
+      "published": "2026-11-10T14:34:00Z"
     },
     {
       "id": "2026-11-10-finale-qatar-abu-dhabi-confermato",
@@ -107,8 +109,7 @@
       "tag": "Calendario",
       "source": "GrandPrix.com",
       "url": "https://www.grandprix.com/news/qatar-and-abu-dhabi-confirmed-as-2026-finale.html",
-      "published": "2026-11-10T13:00:00Z",
-      "top": true
+      "published": "2026-11-10T13:00:00Z"
     },
     {
       "id": "2026-11-05-camara-decisione-titolo",
@@ -117,8 +118,7 @@
       "tag": "Mondiale",
       "source": "RacingNews365",
       "url": "https://racingnews365.com/rafael-camara-addresses-key-f2-question-ahead-of-surprise-f1-debut",
-      "published": "2026-11-05T17:27:00Z",
-      "top": true
+      "published": "2026-11-05T17:27:00Z"
     },
     {
       "id": "2026-11-03-camara-esordio-f1",
@@ -127,8 +127,7 @@
       "tag": "Mercato",
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13607256/esteban-ocon-will-not-race-for-haas-again-this-season-as-rafael-camara-replaces-him-at-sao-paulo-grand-prix",
-      "published": "2026-11-03T20:31:00Z",
-      "top": true
+      "published": "2026-11-03T20:31:00Z"
     },
     {
       "id": "2026-10-30-cargo-europa",
@@ -137,8 +136,7 @@
       "tag": "Calendario",
       "source": "GrandPrix.com",
       "url": "https://www.grandprix.com/news/formula-2-season-may-already-be-over-as-freight-returns-to-europe.html",
-      "published": "2026-10-30T12:00:00Z",
-      "top": true
+      "published": "2026-10-30T12:00:00Z"
     },
     {
       "id": "2026-10-28-ln4-fusion",
@@ -192,8 +190,7 @@
       "tag": "Gare",
       "source": "GrandePremio",
       "url": "https://grandepremio.com/en/f2/f2s-baku-title-fight-delivers-a-thriller-but-calendar-uncertainty-leaves-its-ending-unresolved/",
-      "published": "2026-09-26T13:00:00Z",
-      "top": true
+      "published": "2026-09-26T13:00:00Z"
     },
     {
       "id": "2026-09-25-dunne-feature1",
@@ -215,7 +212,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-04T10:55:00Z",
+    "updated": "2026-12-04T14:05:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",
@@ -261,242 +258,75 @@
     ]
   },
   "results": {
-    "gp": "Lusail (Qatar)",
-    "round": 13,
-    "updated": "2026-11-30T10:10:00Z",
-    "summary": "Alex Dunne vince la Feature Race di Lusail, interrotta da una bandiera rossa dopo l'uscita di Villagómez all'ultima curva e chiusa a tempo, e passa in testa al campionato con 6 punti su Tsolov, solo sesto. Sul podio salgono Noel León e Oliver Goethe; Minì, partito secondo, chiude quinto dietro a Miyata. Nella Sprint di sabato aveva dominato Martinius Stenshorne, firmando la doppietta Rodin del weekend. Il titolo si decide ad Abu Dhabi.",
-    "podium": [
-      {
-        "name": "Alex Dunne"
-      },
-      {
-        "name": "Noel León"
-      },
-      {
-        "name": "Oliver Goethe"
-      }
-    ],
+    "gp": "Yas Marina (Abu Dhabi)",
+    "round": 14,
+    "updated": "2026-12-04T14:05:00Z",
+    "summary": "Freddie Slater conquista la sua prima pole in Formula 2 nelle qualifiche di Yas Marina, davanti a Ugo Ugochukwu. Alex Dunne, leader del campionato, è terzo dopo essere scivolato fuori dalla top 10 a metà sessione, mentre il rivale Nikola Tsolov partirà settimo nella Feature Race. Con la griglia invertita della top 10, Noel León scatterà dalla pole nella Sprint di sabato. Il titolo si decide domenica.",
     "tabs": [
       {
-        "label": "Feature",
-        "kind": "race",
+        "label": "Qualifiche",
+        "kind": "quali",
         "rows": [
           {
             "pos": "1",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "gap": "31 giri · 1:27'37.200",
-            "points": 26,
-            "note": "Giro più veloce (+1)"
+            "name": "Freddie Slater",
+            "team": "Invicta Racing",
+            "time": "1:35.320"
           },
           {
             "pos": "2",
-            "name": "Noel León",
-            "team": "Campos Racing",
-            "gap": "+3.321s",
-            "points": 18
+            "name": "Ugo Ugochukwu",
+            "team": "Van Amersfoort Racing",
+            "time": ""
           },
           {
             "pos": "3",
-            "name": "Oliver Goethe",
-            "team": "MP Motorsport",
-            "gap": "+3.888s",
-            "points": 15
+            "name": "Alex Dunne",
+            "team": "Rodin Motorsport",
+            "time": ""
           },
           {
             "pos": "4",
-            "name": "Ritomo Miyata",
-            "team": "Hitech",
-            "gap": "+12.298s",
-            "points": 12
+            "name": "Oliver Goethe",
+            "team": "MP Motorsport",
+            "time": ""
           },
           {
             "pos": "5",
-            "name": "Gabriele Minì",
-            "team": "MP Motorsport",
-            "gap": "+14.071s",
-            "points": 10
+            "name": "Joshua Dürksen",
+            "team": "Invicta Racing",
+            "time": ""
           },
           {
             "pos": "6",
-            "name": "Nikola Tsolov",
-            "team": "Campos Racing",
-            "gap": "+17.243s",
-            "points": 8
+            "name": "Laurens van Hoepen",
+            "team": "Trident",
+            "time": ""
           },
           {
             "pos": "7",
-            "name": "Laurens van Hoepen",
-            "team": "Trident",
-            "gap": "+18.638s",
-            "points": 6
+            "name": "Nikola Tsolov",
+            "team": "Campos Racing",
+            "time": ""
           },
           {
             "pos": "8",
-            "name": "Joshua Dürksen",
-            "team": "Invicta Racing",
-            "gap": "",
-            "points": 4
+            "name": "Gabriele Minì",
+            "team": "MP Motorsport",
+            "time": ""
           },
           {
             "pos": "9",
-            "name": "Kush Maini",
-            "team": "ART Grand Prix",
-            "gap": "",
-            "points": 2
+            "name": "Dino Beganovic",
+            "team": "DAMS Lucas Oil",
+            "time": ""
           },
           {
             "pos": "10",
-            "name": "Sebastián Montoya",
-            "team": "DAMS Lucas Oil",
-            "gap": "+26.138s",
-            "points": 1
-          },
-          {
-            "pos": "11",
-            "name": "Ugo Ugochukwu",
-            "team": "Van Amersfoort Racing",
-            "gap": "+27.617s",
-            "points": 0
-          },
-          {
-            "pos": "12",
-            "name": "Martinius Stenshorne",
-            "team": "Rodin Motorsport",
-            "gap": "+29.331s",
-            "points": 0
-          },
-          {
-            "pos": "13",
-            "name": "Nicola Lacorte",
-            "team": "Prema Racing",
-            "gap": "+36.295s",
-            "points": 0
-          },
-          {
-            "pos": "14",
-            "name": "Roman Bilinski",
-            "team": "Hitech",
-            "gap": "+36.967s",
-            "points": 0
-          },
-          {
-            "pos": "15",
-            "name": "Emerson Fittipaldi Jr.",
-            "team": "AIX Racing",
-            "gap": "+38.302s",
-            "points": 0
-          },
-          {
-            "pos": "16",
-            "name": "John Bennett",
-            "team": "Trident",
-            "gap": "+39.251s",
-            "points": 0
-          },
-          {
-            "pos": "17",
-            "name": "Dino Beganovic",
-            "team": "DAMS Lucas Oil",
-            "gap": "+40.026s",
-            "points": 0
-          },
-          {
-            "pos": "18",
-            "name": "Tasanapol Inthraphuvasak",
-            "team": "ART Grand Prix",
-            "gap": "+44.937s",
-            "points": 0
-          },
-          {
-            "pos": "19",
-            "name": "Mari Boya",
-            "team": "Prema Racing",
-            "gap": "+51.532s",
-            "points": 0
-          },
-          {
-            "pos": "20",
-            "name": "Freddie Slater",
-            "team": "Invicta Racing",
-            "gap": "+57.295s",
-            "points": 0
-          },
-          {
-            "pos": "RIT",
-            "name": "Nicolás Pino",
-            "team": "AIX Racing",
-            "gap": "21 giri",
-            "points": 0
-          },
-          {
-            "pos": "RIT",
-            "name": "Rafael Villagómez",
-            "team": "Van Amersfoort Racing",
-            "gap": "5 giri · incidente",
-            "points": 0
-          }
-        ]
-      },
-      {
-        "label": "Sprint",
-        "kind": "race",
-        "rows": [
-          {
-            "pos": "1",
-            "name": "Martinius Stenshorne",
-            "team": "Rodin Motorsport",
-            "gap": "41:48.605",
-            "points": 11
-          },
-          {
-            "pos": "2",
-            "name": "Joshua Dürksen",
-            "team": "Invicta Racing",
-            "gap": "+10.960s",
-            "points": 8
-          },
-          {
-            "pos": "3",
             "name": "Noel León",
             "team": "Campos Racing",
-            "gap": "+14.245s",
-            "points": 6
-          },
-          {
-            "pos": "4",
-            "name": "Nikola Tsolov",
-            "team": "Campos Racing",
-            "gap": "+14.688s",
-            "points": 5
-          },
-          {
-            "pos": "5",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "gap": "+16.017s",
-            "points": 4
-          },
-          {
-            "pos": "6",
-            "name": "Oliver Goethe",
-            "team": "MP Motorsport",
-            "gap": "",
-            "points": 3
-          },
-          {
-            "pos": "7",
-            "name": "Gabriele Minì",
-            "team": "MP Motorsport",
-            "gap": "",
-            "points": 2
-          },
-          {
-            "pos": "8",
-            "name": "Rafael Villagómez",
-            "team": "Van Amersfoort Racing",
-            "gap": "",
-            "points": 1
+            "time": "",
+            "note": "Pole della Sprint (griglia invertita)"
           }
         ]
       }
