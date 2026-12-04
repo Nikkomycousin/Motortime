@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-04-abu-dhabi-pl1-verstappen",
+      "title": "Abu Dhabi, Verstappen il più veloce nelle PL1 davanti alle due Ferrari",
+      "summary": "Nel primo turno di libere a Yas Marina Verstappen ha chiuso in testa con margine, con le due Ferrari alle sue spalle. Antonelli ha svolto un turno di lavoro in chiave 2027.",
+      "tag": "Gare",
+      "source": "OA Sport",
+      "url": "https://www.oasport.it/2026/12/f1-risultati-e-classifica-fp1-gp-abu-dhabi-2026-verstappen-davanti-alle-ferrari-antonelli-osserva/",
+      "published": "2026-12-04T10:40:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-03-hamilton-leclerc-ordini-abu-dhabi",
       "title": "Hamilton e gli ordini di squadra: «Ho un mio piano». Leclerc: «È tutto chiaro»",
       "summary": "Nel giovedì di Yas Marina Hamilton ha spiegato di non volere ordini di scuderia come regola e di avere in mente un modo per evitare nuovi contatti con il compagno. Leclerc ha detto che con la Ferrari la situazione per l'ultima gara è stata chiarita, senza entrare nei dettagli.",
@@ -1108,19 +1118,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/the-seven-f1-rookies-who-will-drive-in-sao-paulo-grand-prix-fp1",
       "published": "2026-11-05T14:50:00Z"
-    },
-    {
-      "id": "2026-11-06-antonelli-livrea-senna",
-      "title": "Antonelli porta i colori di Senna a Interlagos con una livrea speciale",
-      "summary": "Il neo campione del mondo correrà in Brasile con una Mercedes dalla grafica dedicata ad Ayrton Senna, omaggio al tre volte iridato nel suo Gran Premio di casa.",
-      "tag": "Mercedes",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/f1-kimi-antonelli-avra-una-livrea-speciale-in-brasile-nel-ricordo-del-mito-ayrton-senna/",
-      "published": "2026-11-05T14:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-04T07:55:00Z",
+    "updated": "2026-12-04T10:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
