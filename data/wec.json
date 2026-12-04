@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-11-30-edgar-pilota-ufficiale-corvette",
+      "title": "Edgar diventa pilota ufficiale Corvette e resta nel WEC con TF Sport",
+      "summary": "Edgar ottiene lo status di pilota ufficiale Corvette e correrà un'altra stagione nel Mondiale Endurance nella classe LMGT3 con la squadra TF Sport.",
+      "tag": "Piloti",
+      "source": "RACER",
+      "url": "https://racer.com/2026/11/30/edgar-carrying-new-corvette-factory-status-into-wec-encore-with-tf-sport",
+      "published": "2026-11-30T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-23-stellantis-chiude-peugeot-hypercar",
       "title": "Ufficiale: Stellantis chiude il programma Peugeot, niente WEC nel 2027",
       "summary": "Il gruppo ha confermato lo stop immediato del progetto 9X8 nell'ambito del piano di tagli ai costi, cancellando anche l'evoluzione prevista per il 2027. Peugeot non sarà quindi al via del Mondiale Endurance e della 24 Ore di Le Mans della prossima stagione.",
@@ -295,7 +305,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-03T23:55:00Z",
+    "updated": "2026-12-04T07:55:00Z",
     "nextGp": {
       "name": "Qatar 1812 km",
       "circuit": "Lusail",
