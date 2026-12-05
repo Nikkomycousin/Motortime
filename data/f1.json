@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-04-hamilton-venerdi-difficile-abu-dhabi",
+      "title": "Hamilton dopo un venerdì in salita: «Dobbiamo trovare ancora prestazione»",
+      "summary": "Il pilota Ferrari ammette che la SF-26 non ha il passo di McLaren e Red Bull sul giro secco ad Abu Dhabi. Il team lavorerà sulla messa a punto in vista di qualifiche e gara.",
+      "tag": "Ferrari",
+      "source": "formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/weve-got-some-more-performance-to-find-hamilton-reflects-on-difficult-friday-for-ferrari-in-abu-dhabi.2rYF4nC2MEQtP5sHjT1N3o",
+      "published": "2026-12-04T20:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-04-abu-dhabi-ferrari-mercedes-passo-gara",
       "title": "Abu Dhabi, Ferrari e Mercedes dietro McLaren e Red Bull sul passo gara",
       "summary": "Nelle simulazioni di gara del venerdì a Yas Marina McLaren e Red Bull hanno mostrato il ritmo migliore, con Mercedes e Ferrari più indietro. Hamilton ammette che alla Ferrari manca ancora prestazione da trovare prima delle qualifiche.",
@@ -1111,19 +1121,10 @@
       "source": "f1world.it",
       "url": "https://f1world.it/gp-brasile-la-conferenza-stampa-alonso-camara-e-verstappen/",
       "published": "2026-11-05T17:48:00Z"
-    },
-    {
-      "id": "2026-11-05-camara-conferenza",
-      "title": "Câmara in conferenza: «A Interlagos voglio capire la Haas e divertirmi»",
-      "summary": "Il brasiliano, al debutto in F1 al posto di Ocon, non ha mai girato a Interlagos e si è preparato al simulatore. Sul possibile addio alla corsa al titolo F2 dice che con il team non se n'è ancora parlato.",
-      "tag": "Paddock",
-      "source": "Napoli Magazine",
-      "url": "https://www.napolimagazine.com/motori/articolo/f1-camara-al-debutto-nel-suo-brasile-prover-a-divertirmi-05-11-2026",
-      "published": "2026-11-05T17:36:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-04T23:50:00Z",
+    "updated": "2026-12-05T07:55:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
