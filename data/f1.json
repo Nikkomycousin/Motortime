@@ -1,6 +1,36 @@
 {
   "news": [
     {
+      "id": "2026-12-05-abu-dhabi-ferrari-qualifiche",
+      "title": "Ferrari, qualifica dai due volti: Hamilton sesto, Leclerc ottavo",
+      "summary": "A Yas Marina i due piloti della Rossa hanno letto la sessione in modo opposto: Hamilton soddisfatto di aver estratto il massimo, Leclerc più deluso per il distacco dai primi.",
+      "tag": "Ferrari",
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
+      "published": "2026-12-05T16:30:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-05-antonelli-prima-fila-abu-dhabi",
+      "title": "Antonelli in prima fila ad Abu Dhabi: «Contento della reazione della squadra»",
+      "summary": "Il campione del mondo partirà secondo nell'ultima gara della stagione e ha elogiato i passi avanti fatti dalla Mercedes dopo un venerdì difficile.",
+      "tag": "Mercedes",
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC",
+      "published": "2026-12-05T16:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-05-abu-dhabi-pole-hadjar",
+      "title": "Abu Dhabi, prima pole in carriera per Hadjar: dietro le due Mercedes",
+      "summary": "Isack Hadjar firma la pole nell'ultima qualifica dell'anno a Yas Marina, precedendo Antonelli e Russell. Verstappen parte quarto, Piastri quinto davanti a Hamilton.",
+      "tag": "Gare",
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q",
+      "published": "2026-12-05T15:05:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-05-abu-dhabi-pl3-norris",
       "title": "Abu Dhabi, PL3: Norris davanti a Russell e Piastri, guai per Verstappen",
       "summary": "Nell'ultima sessione di prove libere della stagione Lando Norris firma il miglior tempo, precedendo George Russell e Oscar Piastri. Turno complicato per Max Verstappen, frenato da un problema sulla sua Red Bull.",
@@ -1095,37 +1125,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/f1-boss-gives-cautious-at-this-stage-verdict-on-season-ending-middle-east-races",
       "published": "2026-11-06T10:55:00Z"
-    },
-    {
-      "id": "2026-11-06-russell-penalita-motore",
-      "title": "Russell partirà cinque posizioni più indietro a Interlagos per il motore",
-      "summary": "La Mercedes ha montato un nuovo motore termico oltre il limite stagionale sulla vettura di Russell, che sconterà cinque posizioni sulla griglia del GP del Brasile. Il pilota ha spiegato che la squadra ha scelto questo weekend per assorbire la penalità.",
-      "tag": "Mercedes",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/george-russell-eyes-lewis-hamilton-heroics-as-brazil-grid-penalty-confirmed",
-      "published": "2026-11-06T09:40:00Z"
-    },
-    {
-      "id": "2026-11-06-permane-rinnovo-racing-bulls",
-      "title": "Racing Bulls, Permane rinnova da team principal fino al 2031",
-      "summary": "Alan Permane ha firmato un nuovo contratto di lungo periodo con la Racing Bulls, dove resterà team principal e co-amministratore delegato per la parte sportiva fino alla fine del 2031.",
-      "tag": "Team",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/red-bull-make-key-decision-as-senior-racing-bulls-figure-handed-contract-extension",
-      "published": "2026-11-06T09:05:00Z"
-    },
-    {
-      "id": "2026-11-05-verstappen-interlagos",
-      "title": "Verstappen: «Interlagos imprevedibile, il secondo posto nel Mondiale è una sorpresa»",
-      "summary": "Nella conferenza del giovedì l'olandese della Red Bull ha elogiato la pista brasiliana, dove pioggia e consumo delle gomme possono rimescolare le carte. Si è detto stupito di trovarsi secondo in classifica alle spalle del campione Antonelli.",
-      "tag": "Red Bull",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/f1-max-verstappen-interlagos-e-fantastica-ci-sono-tante-variabili-essere-secondo-nel-mondiale-e-una-sorpresa/",
-      "published": "2026-11-05T17:51:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-05T14:25:00Z",
+    "updated": "2026-12-05T18:50:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
@@ -1184,323 +1187,151 @@
     ]
   },
   "results": {
-    "gp": "GP del Qatar",
-    "round": 22,
-    "updated": "2026-11-29T19:20:00Z",
-    "summary": "Kimi Antonelli vince il GP del Qatar con oltre 31 secondi di margine e firma la doppietta Mercedes davanti a George Russell, partito dalla pole ma rallentato da detriti di un cartello in polistirolo finiti sulla vettura nei primi giri. Oscar Piastri completa il podio davanti a Verstappen e Norris, mentre le Ferrari chiudono sesta (Hamilton) e settima (Leclerc). Lawson e Bortoleto prendono gli ultimi punti; fuori Lindblad e tutte e due le Aston Martin.",
+    "gp": "GP di Abu Dhabi",
+    "round": 23,
+    "updated": "2026-12-05T18:50:00Z",
+    "summary": "Isack Hadjar centra la prima pole position della carriera nell'ultima qualifica della stagione, girando in 1:23.956 e lasciando a oltre un decimo le due Mercedes di Kimi Antonelli e George Russell. Max Verstappen completa la seconda fila davanti a Oscar Piastri, mentre Lewis Hamilton è sesto e precede Norris e Leclerc. Le Racing Bulls di Lindblad e Lawson chiudono la top 10; in fondo alla griglia le Aston Martin e le Cadillac.",
     "tabs": [
-      {
-        "label": "Gara",
-        "kind": "race",
-        "rows": [
-          {
-            "pos": "1",
-            "name": "Kimi Antonelli",
-            "team": "Mercedes",
-            "gap": "57 giri",
-            "points": 25
-          },
-          {
-            "pos": "2",
-            "name": "George Russell",
-            "team": "Mercedes",
-            "gap": "+31.4s",
-            "points": 18
-          },
-          {
-            "pos": "3",
-            "name": "Oscar Piastri",
-            "team": "McLaren",
-            "gap": "+33.0s",
-            "points": 15
-          },
-          {
-            "pos": "4",
-            "name": "Max Verstappen",
-            "team": "Red Bull",
-            "gap": "+34.2s",
-            "points": 12
-          },
-          {
-            "pos": "5",
-            "name": "Lando Norris",
-            "team": "McLaren",
-            "gap": "+39.1s",
-            "points": 10
-          },
-          {
-            "pos": "6",
-            "name": "Lewis Hamilton",
-            "team": "Ferrari",
-            "gap": "+57.5s",
-            "points": 8
-          },
-          {
-            "pos": "7",
-            "name": "Charles Leclerc",
-            "team": "Ferrari",
-            "gap": "+58.0s",
-            "points": 6
-          },
-          {
-            "pos": "8",
-            "name": "Isack Hadjar",
-            "team": "Red Bull",
-            "gap": "+59.3s",
-            "points": 4
-          },
-          {
-            "pos": "9",
-            "name": "Liam Lawson",
-            "team": "Racing Bulls",
-            "gap": "+1 giro",
-            "points": 2
-          },
-          {
-            "pos": "10",
-            "name": "Gabriel Bortoleto",
-            "team": "Audi",
-            "gap": "+1 giro",
-            "points": 1
-          },
-          {
-            "pos": "11",
-            "name": "Oliver Bearman",
-            "team": "Haas",
-            "gap": "+1 giro",
-            "points": 0
-          },
-          {
-            "pos": "12",
-            "name": "Nico Hülkenberg",
-            "team": "Audi",
-            "gap": "+1 giro",
-            "points": 0
-          },
-          {
-            "pos": "13",
-            "name": "Franco Colapinto",
-            "team": "Alpine",
-            "gap": "+1 giro",
-            "points": 0
-          },
-          {
-            "pos": "14",
-            "name": "Pierre Gasly",
-            "team": "Alpine",
-            "gap": "+1 giro",
-            "points": 0
-          },
-          {
-            "pos": "15",
-            "name": "Carlos Sainz",
-            "team": "Williams",
-            "gap": "+1 giro",
-            "points": 0
-          },
-          {
-            "pos": "16",
-            "name": "Rafael Câmara",
-            "team": "Haas",
-            "gap": "+1 giro",
-            "points": 0
-          },
-          {
-            "pos": "17",
-            "name": "Alexander Albon",
-            "team": "Williams",
-            "gap": "+2 giri",
-            "points": 0
-          },
-          {
-            "pos": "18",
-            "name": "Sergio Pérez",
-            "team": "Cadillac",
-            "gap": "+2 giri",
-            "points": 0
-          },
-          {
-            "pos": "19",
-            "name": "Valtteri Bottas",
-            "team": "Cadillac",
-            "gap": "+3 giri",
-            "points": 0
-          },
-          {
-            "pos": "RIT",
-            "name": "Fernando Alonso",
-            "team": "Aston Martin",
-            "gap": "Ritirato",
-            "points": 0
-          },
-          {
-            "pos": "RIT",
-            "name": "Lance Stroll",
-            "team": "Aston Martin",
-            "gap": "Ritirato",
-            "points": 0
-          },
-          {
-            "pos": "RIT",
-            "name": "Arvid Lindblad",
-            "team": "Racing Bulls",
-            "gap": "Ritirato",
-            "points": 0
-          }
-        ]
-      },
       {
         "label": "Qualifiche",
         "kind": "quali",
         "rows": [
           {
             "pos": "1",
-            "name": "George Russell",
-            "team": "Mercedes",
-            "time": "1:21.695",
-            "note": "Pole position"
+            "name": "Isack Hadjar",
+            "team": "Red Bull",
+            "time": "1:23.956",
+            "note": "Prima pole in carriera"
           },
           {
             "pos": "2",
             "name": "Kimi Antonelli",
             "team": "Mercedes",
-            "time": "1:21.823"
+            "time": "1:24.073"
           },
           {
             "pos": "3",
-            "name": "Lando Norris",
-            "team": "McLaren",
-            "time": "1:22.175"
+            "name": "George Russell",
+            "team": "Mercedes",
+            "time": "1:24.160"
           },
           {
             "pos": "4",
-            "name": "Oscar Piastri",
-            "team": "McLaren",
-            "time": "1:22.245"
+            "name": "Max Verstappen",
+            "team": "Red Bull",
+            "time": "1:24.164"
           },
           {
             "pos": "5",
-            "name": "Isack Hadjar",
-            "team": "Red Bull",
-            "time": "1:22.291"
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "time": "1:24.222"
           },
           {
             "pos": "6",
-            "name": "Max Verstappen",
-            "team": "Red Bull",
-            "time": ""
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "time": "1:24.225"
           },
           {
             "pos": "7",
-            "name": "Charles Leclerc",
-            "team": "Ferrari",
-            "time": ""
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "time": "1:24.309"
           },
           {
             "pos": "8",
-            "name": "Arvid Lindblad",
-            "team": "Racing Bulls",
-            "time": ""
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "time": "1:24.390"
           },
           {
             "pos": "9",
-            "name": "Lewis Hamilton",
-            "team": "Ferrari",
-            "time": ""
+            "name": "Arvid Lindblad",
+            "team": "Racing Bulls",
+            "time": "1:24.966"
           },
           {
             "pos": "10",
             "name": "Liam Lawson",
             "team": "Racing Bulls",
-            "time": ""
+            "time": "1:25.219"
           },
           {
             "pos": "11",
-            "name": "Oliver Bearman",
-            "team": "Haas",
-            "time": "",
+            "name": "Pierre Gasly",
+            "team": "Alpine",
+            "time": "1:25.169",
             "note": "Primo degli esclusi dalla Q3"
           },
           {
             "pos": "12",
-            "name": "Pierre Gasly",
-            "team": "Alpine",
-            "time": ""
+            "name": "Nico Hülkenberg",
+            "team": "Audi",
+            "time": "1:25.210"
           },
           {
             "pos": "13",
-            "name": "Gabriel Bortoleto",
-            "team": "Audi",
-            "time": "",
-            "note": "Sotto investigazione per presunto impeding su Câmara"
+            "name": "Franco Colapinto",
+            "team": "Alpine",
+            "time": "1:25.320"
           },
           {
             "pos": "14",
-            "name": "Franco Colapinto",
-            "team": "Alpine",
-            "time": ""
+            "name": "Oliver Bearman",
+            "team": "Haas",
+            "time": "1:25.548"
           },
           {
             "pos": "15",
-            "name": "Rafael Câmara",
-            "team": "Haas",
-            "time": ""
+            "name": "Carlos Sainz",
+            "team": "Williams",
+            "time": "1:25.801"
           },
           {
             "pos": "16",
-            "name": "Nico Hülkenberg",
+            "name": "Gabriel Bortoleto",
             "team": "Audi",
-            "time": ""
+            "time": "1:25.476",
+            "note": "Nessun tempo in Q2"
           },
           {
             "pos": "17",
-            "name": "Carlos Sainz",
+            "name": "Alexander Albon",
             "team": "Williams",
-            "time": ""
+            "time": "1:26.102"
           },
           {
             "pos": "18",
-            "name": "Alexander Albon",
-            "team": "Williams",
-            "time": ""
+            "name": "Rafael Câmara",
+            "team": "Haas",
+            "time": "1:26.458"
           },
           {
             "pos": "19",
             "name": "Fernando Alonso",
             "team": "Aston Martin",
-            "time": ""
+            "time": "1:26.513"
           },
           {
             "pos": "20",
             "name": "Lance Stroll",
             "team": "Aston Martin",
-            "time": ""
+            "time": "1:26.810"
           },
           {
             "pos": "21",
             "name": "Valtteri Bottas",
             "team": "Cadillac",
-            "time": ""
+            "time": "1:26.851"
           },
           {
             "pos": "22",
             "name": "Sergio Pérez",
             "team": "Cadillac",
-            "time": "",
-            "note": "Penalità di 5 posizioni in griglia (da Las Vegas)"
+            "time": "1:26.994"
           }
         ]
-      }
-    ],
-    "podium": [
-      {
-        "name": "Kimi Antonelli"
-      },
-      {
-        "name": "George Russell"
-      },
-      {
-        "name": "Oscar Piastri"
       }
     ]
   },
@@ -1948,8 +1779,8 @@
     ]
   },
   "h2h": {
-    "after": "dopo il GP del Qatar",
-    "updated": "2026-11-29T19:20:00Z",
+    "after": "dopo le qualifiche del GP di Abu Dhabi",
+    "updated": "2026-12-05T18:50:00Z",
     "source": "Sky Sports",
     "pairs": [
       {
@@ -1958,7 +1789,7 @@
         "b": "Kimi Antonelli",
         "quali": [
           10,
-          12
+          13
         ],
         "race": [
           6,
@@ -1971,7 +1802,7 @@
         "b": "Lewis Hamilton",
         "quali": [
           13,
-          9
+          10
         ],
         "race": [
           10,
@@ -1984,7 +1815,7 @@
         "b": "Oscar Piastri",
         "quali": [
           15,
-          7
+          8
         ],
         "race": [
           13,
@@ -1997,7 +1828,7 @@
         "b": "Isack Hadjar",
         "quali": [
           13,
-          6
+          7
         ],
         "race": [
           16,
@@ -2011,7 +1842,7 @@
         "b": "Arvid Lindblad",
         "quali": [
           10,
-          9
+          10
         ],
         "race": [
           15,
@@ -2024,7 +1855,7 @@
         "a": "Pierre Gasly",
         "b": "Franco Colapinto",
         "quali": [
-          18,
+          19,
           4
         ],
         "race": [
@@ -2044,14 +1875,14 @@
           10,
           7
         ],
-        "extra": "Con Hirakawa (Messico): Bearman 1-0 in qualifica, 1-0 in gara, 0-1 in gara · Con Câmara (Brasile, Las Vegas, Qatar): Bearman 2-1 in qualifica, 3-0 in gara"
+        "extra": "Con Hirakawa (Messico): Bearman 1-0 in qualifica, 1-0 in gara, 0-1 in gara · Con Câmara (Brasile, Las Vegas, Qatar, Abu Dhabi): Bearman 3-1 in qualifica, 3-0 in gara"
       },
       {
         "team": "Audi",
         "a": "Nico Hülkenberg",
         "b": "Gabriel Bortoleto",
         "quali": [
-          12,
+          13,
           10
         ],
         "race": [
@@ -2065,7 +1896,7 @@
         "b": "Carlos Sainz",
         "quali": [
           5,
-          17
+          18
         ],
         "race": [
           9,
@@ -2077,7 +1908,7 @@
         "a": "Fernando Alonso",
         "b": "Lance Stroll",
         "quali": [
-          20,
+          21,
           2
         ],
         "race": [
@@ -2091,7 +1922,7 @@
         "b": "Valtteri Bottas",
         "quali": [
           12,
-          10
+          11
         ],
         "race": [
           14,

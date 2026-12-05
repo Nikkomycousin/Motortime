@@ -222,7 +222,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-05T14:25:00Z",
+    "updated": "2026-12-05T18:50:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",
@@ -270,9 +270,73 @@
   "results": {
     "gp": "Yas Marina (Abu Dhabi)",
     "round": 14,
-    "updated": "2026-12-04T14:25:00Z",
-    "summary": "Freddie Slater conquista la sua prima pole in Formula 2 nelle qualifiche di Yas Marina, davanti a Ugo Ugochukwu. Alex Dunne, leader del campionato, è terzo dopo essere scivolato fuori dalla top 10 a metà sessione, mentre il rivale Nikola Tsolov partirà settimo nella Feature Race. Con la griglia invertita della top 10, Noel León scatterà dalla pole nella Sprint di sabato. Il titolo si decide domenica.",
+    "updated": "2026-12-05T18:50:00Z",
+    "summary": "Dino Beganovic vince l'ultima Sprint Race della stagione con un doppio sorpasso al penultimo giro su Minì e León, scattato dalla pole della griglia invertita. Nikola Tsolov chiude quarto e si porta a tre punti da Alex Dunne, sesto dopo la penalità di 5 secondi inflitta a Slater per i limiti della pista. Il titolo si decide nella Feature Race di domenica, con Slater in pole davanti a Ugochukwu e Dunne.",
     "tabs": [
+      {
+        "label": "Sprint",
+        "kind": "race",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Dino Beganovic",
+            "team": "DAMS Lucas Oil",
+            "gap": "Vincitore",
+            "points": 10
+          },
+          {
+            "pos": "2",
+            "name": "Gabriele Minì",
+            "team": "MP Motorsport",
+            "gap": "+1.4s",
+            "points": 8
+          },
+          {
+            "pos": "3",
+            "name": "Noel León",
+            "team": "Campos Racing",
+            "gap": "",
+            "points": 6
+          },
+          {
+            "pos": "4",
+            "name": "Nikola Tsolov",
+            "team": "Campos Racing",
+            "gap": "",
+            "points": 6,
+            "note": "Punto del giro veloce incluso"
+          },
+          {
+            "pos": "5",
+            "name": "Joshua Dürksen",
+            "team": "Invicta Racing",
+            "gap": "",
+            "points": 4
+          },
+          {
+            "pos": "6",
+            "name": "Alex Dunne",
+            "team": "Rodin Motorsport",
+            "gap": "",
+            "points": 3
+          },
+          {
+            "pos": "7",
+            "name": "Freddie Slater",
+            "team": "Invicta Racing",
+            "gap": "",
+            "points": 2,
+            "note": "5 s di penalità per limiti della pista"
+          },
+          {
+            "pos": "8",
+            "name": "Oliver Goethe",
+            "team": "MP Motorsport",
+            "gap": "",
+            "points": 1
+          }
+        ]
+      },
       {
         "label": "Qualifiche",
         "kind": "quali",
@@ -412,6 +476,17 @@
           }
         ]
       }
+    ],
+    "podium": [
+      {
+        "name": "Dino Beganovic"
+      },
+      {
+        "name": "Gabriele Minì"
+      },
+      {
+        "name": "Noel León"
+      }
     ]
   },
   "videos": [
@@ -444,20 +519,20 @@
     }
   ],
   "standings": {
-    "updated": "2026-11-29T19:20:00Z",
-    "after": "dopo la Feature Race di Lusail",
+    "updated": "2026-12-05T18:50:00Z",
+    "after": "dopo la Sprint Race di Yas Marina",
     "drivers": [
       {
         "pos": 1,
         "name": "Alex Dunne",
         "team": "Rodin Motorsport",
-        "points": 219
+        "points": 222
       },
       {
         "pos": 2,
         "name": "Nikola Tsolov",
         "team": "Campos Racing",
-        "points": 213
+        "points": 219
       },
       {
         "pos": 3,
@@ -469,19 +544,19 @@
         "pos": 4,
         "name": "Gabriele Minì",
         "team": "MP Motorsport",
-        "points": 175
+        "points": 183
       },
       {
         "pos": 5,
         "name": "Noel León",
         "team": "Campos Racing",
-        "points": 157
+        "points": 163
       },
       {
         "pos": 6,
         "name": "Dino Beganovic",
         "team": "DAMS Lucas Oil",
-        "points": 137
+        "points": 147
       },
       {
         "pos": 7,
@@ -493,7 +568,7 @@
         "pos": 8,
         "name": "Joshua Dürksen",
         "team": "Invicta Racing",
-        "points": 102
+        "points": 106
       },
       {
         "pos": 9,
@@ -523,7 +598,7 @@
         "pos": 13,
         "name": "Oliver Goethe",
         "team": "MP Motorsport",
-        "points": 55
+        "points": 56
       },
       {
         "pos": 14,
@@ -584,37 +659,43 @@
         "name": "Hiyu Yamakoshi",
         "team": "Van Amersfoort Racing",
         "points": 2
+      },
+      {
+        "pos": 24,
+        "name": "Freddie Slater",
+        "team": "Invicta Racing",
+        "points": 2
       }
     ],
     "constructors": [
       {
         "pos": 1,
         "team": "Campos Racing",
-        "points": 370,
+        "points": 382,
         "drivers": "Tsolov · León"
       },
       {
         "pos": 2,
         "team": "Rodin Motorsport",
-        "points": 337,
+        "points": 340,
         "drivers": "Dunne · Stenshorne"
       },
       {
         "pos": 3,
         "team": "Invicta Racing",
-        "points": 307,
+        "points": 313,
         "drivers": "Câmara · Dürksen"
       },
       {
         "pos": 4,
         "team": "MP Motorsport",
-        "points": 230,
+        "points": 239,
         "drivers": "Minì · Goethe"
       },
       {
         "pos": 5,
         "team": "DAMS Lucas Oil",
-        "points": 174,
+        "points": 184,
         "drivers": "Beganovic · Bilinski"
       },
       {
@@ -784,7 +865,8 @@
         "round": 14,
         "name": "Yas Marina (Abu Dhabi)",
         "circuit": "Yas Marina",
-        "date": "2026-12-06"
+        "date": "2026-12-06",
+        "sprintWinner": "Dino Beganovic"
       }
     ]
   }
