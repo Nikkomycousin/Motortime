@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-05-abu-dhabi-pl3-norris",
+      "title": "Abu Dhabi, PL3: Norris davanti a Russell e Piastri, guai per Verstappen",
+      "summary": "Nell'ultima sessione di prove libere della stagione Lando Norris firma il miglior tempo, precedendo George Russell e Oscar Piastri. Turno complicato per Max Verstappen, frenato da un problema sulla sua Red Bull.",
+      "tag": "Gare",
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+      "published": "2026-12-05T11:45:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-04-hamilton-venerdi-difficile-abu-dhabi",
       "title": "Hamilton dopo un venerdì in salita: «Dobbiamo trovare ancora prestazione»",
       "summary": "Il pilota Ferrari ammette che la SF-26 non ha il passo di McLaren e Red Bull sul giro secco ad Abu Dhabi. Il team lavorerà sulla messa a punto in vista di qualifiche e gara.",
@@ -1112,19 +1122,10 @@
       "source": "OA Sport",
       "url": "https://www.oasport.it/2026/11/f1-max-verstappen-interlagos-e-fantastica-ci-sono-tante-variabili-essere-secondo-nel-mondiale-e-una-sorpresa/",
       "published": "2026-11-05T17:51:00Z"
-    },
-    {
-      "id": "2026-11-05-alonso-interlagos",
-      "title": "Alonso frena le attese a Interlagos: «Per noi competitivi vuol dire 12° o 13°»",
-      "summary": "Il pilota Aston Martin, che a Interlagos ha vinto entrambi i suoi titoli, vede la squadra in crescita da Sepang ma punta a una qualifica a centro gruppo per raccogliere punti. Non teme problemi in caso di pioggia, pur ricordando quanto la salita della pista renda insidioso il bagnato.",
-      "tag": "Team",
-      "source": "f1world.it",
-      "url": "https://f1world.it/gp-brasile-la-conferenza-stampa-alonso-camara-e-verstappen/",
-      "published": "2026-11-05T17:48:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-05T10:55:00Z",
+    "updated": "2026-12-05T14:25:00Z",
     "nextGp": {
       "name": "GP di Abu Dhabi",
       "circuit": "Yas Marina Circuit",
