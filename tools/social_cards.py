@@ -497,6 +497,137 @@ def day_news_card(fonts, x, story=False, reel=False):
     return page(key, 1920 if tall else 1350, body, fonts, reel=reel)
 
 
+STORY_STYLES = 4
+
+_STORY_CSS = {
+    0: """
+body{background:#050506;color:#f4f2ee}
+.zw{padding:110px 70px 0}.zh{display:flex;justify-content:space-between;align-items:center}
+.zt{font-size:30px;color:var(--c);margin-top:70px}.zg{font-size:96px;font-weight:900;font-stretch:118%;line-height:.95;margin:14px 0 50px;text-transform:uppercase}
+.zr{display:flex;align-items:center;gap:22px;height:104px;border-bottom:2px solid #1c1e23;font-size:40px}
+.zr .p{width:76px;height:76px;border-radius:10px;background:#1a1c21;display:flex;align-items:center;justify-content:center;font-family:JBM;font-weight:700}
+.zr.w{background:var(--c);border-radius:16px;border:0;padding:0 18px;margin:0 -18px 6px}.zr.w .p{background:rgba(0,0,0,.25)}
+.zr .n{flex:1;min-width:0;font-weight:800;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zr .n small{display:block;font-size:24px;font-weight:600;text-transform:none;opacity:.65;letter-spacing:0}
+.zr .v{font-family:JBM;font-weight:700;font-size:32px;opacity:.9}
+.zf{position:absolute;bottom:90px;left:70px;right:70px;text-align:center;font-family:JBM;font-size:28px;color:#8d9097}
+""",
+    1: """
+body{background:radial-gradient(120% 80% at 80% 10%,color-mix(in srgb,var(--c) 80%,#fff 20%),var(--c) 45%,color-mix(in srgb,var(--c) 45%,#000) 100%);color:#fff}
+.zw{padding:110px 70px 0;position:relative;height:100%;box-sizing:border-box}
+.zbig{position:absolute;right:-30px;top:330px;font-family:JBM;font-weight:700;font-size:700px;line-height:.8;color:transparent;-webkit-text-stroke:5px rgba(255,255,255,.3)}
+.zt{font-size:34px;margin-top:110px;position:relative}.zg{font-size:44px;font-weight:700;opacity:.9;margin-top:6px;position:relative}
+.zn{position:relative;margin-top:290px;font-size:190px;font-weight:900;font-stretch:125%;font-style:italic;line-height:.85;text-transform:uppercase;letter-spacing:-.02em;word-break:break-word}
+.zs{position:relative;font-size:44px;font-weight:600;margin-top:24px}.zv{position:relative;font-family:JBM;font-weight:700;font-size:40px;margin-top:10px;opacity:.9}
+.zo{position:absolute;left:70px;right:70px;bottom:190px;display:flex;flex-direction:column;gap:14px}
+.zo div{background:rgba(0,0,0,.28);border-radius:16px;padding:22px 28px;font-size:38px;font-weight:700;display:flex;gap:22px}
+.zo b{font-family:JBM}.zo span{opacity:.75;font-weight:600;margin-left:auto;font-size:30px;align-self:center}
+.zf{position:absolute;bottom:100px;left:70px;font-family:JBM;font-size:28px;opacity:.85}
+.mtlogo{--logo-w:#fff}.zw .mtlogo [stroke="#e8002d"]{stroke:#fff}.zw .mtlogo [fill="#e8002d"]{fill:#fff}
+""",
+    2: """
+body{background:#f3f1ec;color:#0d0e10}
+.zk2{height:26px;background:repeating-linear-gradient(90deg,var(--c) 0 60px,#fff 60px 120px)}
+.zw{padding:90px 70px 0}.mtlogo{--logo-w:#cfcac1;color:#0d0e10}
+.zt{font-size:30px;color:var(--c);margin-top:90px}.zg{font-size:104px;font-weight:900;font-stretch:112%;line-height:.92;margin:16px 0 70px;letter-spacing:-.02em}
+.zc{display:flex;align-items:center;gap:34px;background:#fff;border-radius:26px;padding:40px 42px;margin-bottom:26px;box-shadow:0 18px 50px rgba(0,0,0,.08)}
+.zc .p{font-family:JBM;font-weight:700;font-size:110px;line-height:1;width:110px;text-align:center}
+.zc .n{font-size:54px;font-weight:900;line-height:1.02;min-width:0}.zc .n small{display:block;font-size:30px;font-weight:600;color:#6b6e75;margin-top:8px}
+.zc .v{margin-left:auto;font-family:JBM;font-weight:700;font-size:30px;color:#3b3e44;white-space:nowrap}
+.zc.first{padding:56px 42px;border:5px solid var(--c)}.zc.first .n{font-size:66px}
+.zf{position:absolute;bottom:0;left:0;right:0;background:#0d0e10;color:#f3f1ec;padding:44px 70px;font-family:JBM;font-size:30px}
+""",
+    3: """
+body{background:#0b0c0e;color:#fff}
+.zd{position:absolute;left:-10%;right:-10%;top:1000px;height:1400px;background:var(--c);transform:rotate(-9deg);transform-origin:left top}
+.zw{position:relative;padding:110px 70px 0}
+.zt{font-size:32px;color:var(--c);margin-top:120px}.zg{font-size:52px;font-weight:800;margin-top:8px;color:#cfd0d4}
+.zn{font-size:150px;font-weight:900;font-stretch:122%;line-height:.88;margin-top:70px;text-transform:uppercase;font-style:italic;word-break:break-word}
+.zs{font-size:40px;font-weight:600;color:#cfd0d4;margin-top:22px}.zv{font-family:JBM;font-weight:700;font-size:44px;margin-top:16px}
+.zo{position:absolute;left:70px;right:70px;top:1330px;display:flex;flex-direction:column;gap:34px}
+.zo div{display:flex;align-items:baseline;gap:30px;font-size:58px;font-weight:900;text-transform:uppercase;font-style:italic}
+.zo b{font-family:JBM;font-style:normal;font-size:76px;opacity:.55}.zo small{display:block;font-size:30px;font-weight:600;text-transform:none;font-style:normal;opacity:.85}
+.zf{position:absolute;bottom:90px;left:70px;font-family:JBM;font-size:28px;color:#fff;opacity:.9}
+""",
+}
+
+
+def result_story(key, fonts, tab, r=None, style=0):
+    """Storia dei risultati (qualifiche, sprint, gara) con uno stile che cambia ogni volta:
+    0 torre dei tempi, 1 manifesto, 2 chiaro, 3 diagonale."""
+    d = load(key)
+    r = r or d.get("results") or {}
+    t = next((x for x in (r.get("tabs") or []) if x.get("rows") and x.get("label") == tab.get("label")
+              and (x.get("cls") or None) == (tab.get("cls") or None)), None)
+    if not t or not r.get("gp"):
+        return None
+    rows = [x for x in t["rows"] if str(x.get("pos")).isdigit()]
+    if len(rows) < 3:
+        return None
+    name, tag, color = SERIES[key]
+    endu = key in ("wec", "elms", "imsa", "alms")
+    quali = t.get("kind") == "quali"
+    label = t.get("label") or "Gara"
+    gp = short_gp(r["gp"])
+
+    def nm(x):
+        return car_name(x.get("team")) if endu else (x.get("name") or "")
+
+    def sub(x):
+        return x.get("name") if endu else (x.get("team") or "")
+
+    def val(x):
+        v = x.get("time") if quali else x.get("gap")
+        return "" if str(v or "").strip("—- ") == "" else str(v)
+
+    def last(n):
+        return n if endu else n.split(" ")[-1]
+
+    def full(x):
+        return e(sub(x)) if endu else e(nm(x)) + " · " + e(sub(x))
+
+    def fit(txt, mx, k=.8):  # dimensione del nome grande, perché stia su una riga senza spezzarsi
+        longest = max((len(p) for p in str(txt).split()), default=1)
+        return min(mx, int(930 / (k * max(longest, 1))))
+    head = "Pole position" if quali else ("Vince" if label.startswith(("Gara", "Feature")) else f"Vince la {label}")
+    style = style % STORY_STYLES
+    w = rows[0]
+    foot = '<div class="zf">motortimeitalia.it · link in bio</div>'
+    if style == 0:  # torre dei tempi: le prime dieci posizioni
+        body = (f'<div class="zw"><div class="zh" style="color:#f4f2ee">{logo()}<span class="zk" style="font-size:26px;color:#8d9097">{e(name)}</span></div>'
+                f'<div class="zt zk">{e(label)} · {"griglia" if quali else "classifica"}</div><div class="zg">{e(gp)}</div>'
+                + "".join(f'<div class="zr{" w" if i == 0 else ""}"><span class="p">{e(x["pos"])}</span><span class="n">{e(nm(x))}<small>{e(sub(x))}</small></span>'
+                          f'<span class="v">{e(val(x)) if (i or quali) else ""}</span></div>' for i, x in enumerate(rows[:10]))
+                + f'</div>{foot}')
+    elif style == 1:  # manifesto: il nome del vincitore in grande sul colore del campionato
+        body = (f'<div class="zw"><div style="color:#fff">{logo()}</div><div class="zbig">{"P1" if quali else "1"}</div>'
+                f'<div class="zt zk">{e(name)} · {e(head)}</div><div class="zg">{e(gp)}</div>'
+                f'<div class="zn" style="font-size:{fit(last(nm(w)), 190)}px">{e(last(nm(w)))}</div><div class="zs">{full(w)}</div>'
+                + (f'<div class="zv">{e(val(w))}</div>' if quali and val(w) else "")
+                + '<div class="zo">' + "".join(f'<div><b>{e(x["pos"])}</b>{e(nm(x))}<span>{e(val(x))}</span></div>' for x in rows[1:3])
+                + f'</div>{foot}</div>')
+    elif style == 2:  # chiaro: podio su sfondo chiaro con il cordolo
+        medal = ["#c9970c", "#8d949c", "#b0692d"]
+        body = (f'<div class="zk2"></div><div class="zw"><div>{logo()}</div>'
+                f'<div class="zt zk">{e(name)} · {e(label)}</div><div class="zg">{"La griglia" if quali else "Il podio"}<br>{e(gp)}</div>'
+                + "".join(f'<div class="zc{" first" if i == 0 else ""}"><span class="p" style="color:{medal[i]}">{e(x["pos"])}</span>'
+                          f'<span class="n">{e(nm(x))}<small>{e(sub(x))}</small></span><span class="v">{e(val(x)) if (quali or i) else ""}</span></div>'
+                          for i, x in enumerate(rows[:3]))
+                + f'</div>{foot}')
+    else:  # diagonale: vincitore in alto, secondo e terzo sulla fascia colorata
+        body = (f'<div class="zd"></div><div class="zw"><div style="color:#fff">{logo()}</div>'
+                f'<div class="zt zk">{e(head)} · {e(label)}</div><div class="zg">{e(name)} · {e(gp)}</div>'
+                f'<div class="zn" style="font-size:{fit(last(nm(w)), 150, .78)}px">{e(last(nm(w)))}</div><div class="zs">{full(w)}</div>'
+                + (f'<div class="zv">{e(val(w))}</div>' if val(w) else "")
+                + '</div><div class="zo">' + "".join(
+                    f'<div><b>{e(x["pos"])}</b><span>{e(last(nm(x)))}<small>{e(sub(x))}{" · " + e(val(x)) if val(x) else ""}</small></span></div>'
+                    for x in rows[1:3]) + f'</div>{foot}')
+    return (f'<!doctype html><html lang="it"><head><meta charset="utf-8"><style>{css(fonts)}'
+            f'html,body{{margin:0;width:1080px;height:1920px;overflow:hidden}}body{{--c:{color};font-family:Archivo,sans-serif}}'
+            '.mtlogo{height:40px;width:auto;display:block}.zk{font-family:JBM;font-weight:700;letter-spacing:.08em;text-transform:uppercase}'
+            f'{_STORY_CSS[style]}</style></head><body>{body}</body></html>')
+
+
 def calendar_card(key, fonts):
     cal = load(key).get("calendar") or {}
     rounds = sorted([r for r in cal.get("rounds") or [] if r.get("date")], key=lambda r: r["date"])

@@ -3,6 +3,9 @@ name: Canale Telegram
 on:
   schedule:
     - cron: "7,37 * * * *"
+  push:  # anche appena il sito si aggiorna (i giri programmati di GitHub a volte saltano)
+    branches: [main]
+    paths: ["data/**"]
   workflow_dispatch:
 
 permissions:

@@ -360,6 +360,7 @@ def plan():
         items = [i for i in items if i["kind"] != "results"]
         save_state(state, now)
     pending = []
+    story_n = sum(1 for k in state if k.startswith("results:"))  # per cambiare stile alle storie dei risultati
     for it in items[:4]:  # al massimo 4 pubblicazioni per giro
         pages = {}
         k, n = it["key"], it["name"]
@@ -373,6 +374,9 @@ def plan():
             pages[n] = sc.results_card(k, fonts, it.get("tab"), it.get("res"))
             if it["ig"]:
                 pages[n + "-reel"] = sc.results_card(k, fonts, it.get("tab"), it.get("res"), reel=True)
+                if not it.get("reel_only"):  # storia dei risultati, ogni volta con uno stile diverso
+                    pages[n + "-story"] = sc.result_story(k, fonts, it.get("tab"), it.get("res"), style=story_n)
+                    story_n += 1
                 if it.get("carousel"):
                     pages[n + "-2"] = sc.table_card(k, fonts, it["tab"], it.get("res"))
                     pages[n + "-3"] = sc.standings_card(k, fonts, it["res"].get("gp"))

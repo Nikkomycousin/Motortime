@@ -80,10 +80,19 @@ def f1(data, now):
     gp = current_weekend(data, now)
     if not gp:
         return None
-    cal = data.get("calendar") or {}
-    rnd = next((r for r in cal.get("rounds") or [] if r.get("name") == gp), None)
-    if not rnd or not cal.get("season"):
+    # il GP si cerca da Jolpica in base alla data della gara (non dal calendario del sito,
+    # che a fine stagione passa già all'anno dopo)
+    ss = sorted(d for d in (parse(s.get("start")) for s in (data.get("weekend") or {}).get("sessions") or []) if d)
+    near = {(ss[-1] + timedelta(days=k)).date().isoformat() for k in (-1, 0)}  # data locale (gare in notturna)
+    try:
+        races = get(f"{JOLPICA}/{ss[-1].year}.json?limit=40")["MRData"]["RaceTable"]["Races"]
+    except Exception:
         return None
+    rnd = next((x for x in races if x.get("date") in near), None)
+    if not rnd:
+        return None
+    rnd = {"round": rnd["round"], "date": rnd["date"]}
+    cal = {"season": ss[-1].year}
     names = site_names(data)
     base = f"{JOLPICA}/{cal['season']}/{rnd['round']}"
     tabs = []

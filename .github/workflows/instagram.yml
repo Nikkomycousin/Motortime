@@ -3,6 +3,9 @@ name: Instagram
 on:
   schedule:
     - cron: "22,52 * * * *"
+  push:  # anche appena il sito si aggiorna (i giri programmati di GitHub a volte saltano)
+    branches: [main]
+    paths: ["data/**"]
   workflow_dispatch:
     inputs:
       fb_catchup:
