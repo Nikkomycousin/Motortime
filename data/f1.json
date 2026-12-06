@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-06-paddock-stanco-chiude-2026",
+      "title": "Paddock stanco ad Abu Dhabi: la F1 chiude il 2026 tra bilanci e riflessioni",
+      "summary": "Dopo una stagione lunghissima e il primo anno delle nuove regole, ad Abu Dhabi squadre e piloti hanno archiviato il 2026 con un clima più riflessivo che festoso. Ora la pausa invernale, con lo sguardo già al 2027.",
+      "tag": "Paddock",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/",
+      "published": "2026-12-06T22:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-06-vasseur-bilancio-2026-obiettivo-2027",
       "title": "Vasseur difende Hamilton e indica cosa manca alla Ferrari per vincere nel 2027",
       "summary": "Il team principal Ferrari respinge le voci su un Hamilton che guiderebbe le scelte della squadra e, tracciando il bilancio del 2026, spiega su cosa lavorare per lottare per il titolo il prossimo anno.",
@@ -1121,19 +1131,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/max-verstappen-urges-red-bull-problem-fix-as-wet-weather-plea-issued",
       "published": "2026-11-07T11:20:00Z"
-    },
-    {
-      "id": "2026-11-07-russell-indagine-mercedes",
-      "title": "Russell spera nella fine dei guai: Mercedes indaga dopo il Messico",
-      "summary": "Dopo un GP del Messico segnato da un problema in partenza e da una penalità, Russell arriva a Interlagos con aspettative basse. Secondo i suoi ingegneri solo sei gare della stagione sono state prive di inconvenienti.",
-      "tag": "Mercedes",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/george-russell-praying-mercedes-issues-end-as-post-mexico-investigation-launched",
-      "published": "2026-11-07T08:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-06T20:55:00Z",
+    "updated": "2026-12-06T22:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
