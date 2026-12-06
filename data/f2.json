@@ -262,43 +262,23 @@
     }
   ],
   "info": {
-    "updated": "2026-12-06T14:15:00Z"
+    "updated": "2026-12-06T19:15:00Z",
+    "nextGp": {
+      "name": "Round 1 · Bahrain 2027",
+      "circuit": "Bahrain International Circuit",
+      "date": "2027-03-13T23:00:00Z",
+      "dateOnly": true,
+      "label": "Feature Race"
+    }
   },
   "weekend": {
-    "gp": "Round 14 · Abu Dhabi",
-    "circuit": "Yas Marina Circuit",
-    "lat": 24.47,
-    "lon": 54.6,
-    "updated": "2026-11-29T22:55:00Z",
-    "tv8note": "Nessuna diretta in chiaro: la F2 si vede su Sky Sport F1 e in streaming su NOW.",
-    "sessions": [
-      {
-        "name": "Prove libere",
-        "start": "2026-12-04T07:05:00Z",
-        "end": "2026-12-04T07:50:00Z",
-        "live": "Diretta Sky Sport F1 · NOW"
-      },
-      {
-        "name": "Qualifiche",
-        "start": "2026-12-04T11:00:00Z",
-        "end": "2026-12-04T11:30:00Z",
-        "live": "Diretta Sky Sport F1 · NOW",
-        "key": true
-      },
-      {
-        "name": "Sprint Race",
-        "start": "2026-12-05T12:15:00Z",
-        "end": "2026-12-05T13:05:00Z",
-        "live": "Diretta Sky Sport F1 · NOW",
-        "key": true
-      },
-      {
-        "name": "Feature Race",
-        "start": "2026-12-06T09:15:00Z",
-        "live": "Diretta Sky Sport F1 · NOW",
-        "key": true
-      }
-    ]
+    "gp": "Round 1 · Sakhir (Bahrain)",
+    "circuit": "Bahrain International Circuit",
+    "lat": 26.03,
+    "lon": 50.51,
+    "updated": "2026-12-06T19:10:00Z",
+    "sessions": [],
+    "tv8note": "In Italia la F2 va in onda su Sky Sport F1 e in streaming su NOW: non è prevista una diretta in chiaro."
   },
   "results": {
     "gp": "Yas Marina (Abu Dhabi)",
@@ -882,138 +862,92 @@
     ]
   },
   "calendar": {
-    "season": 2026,
-    "updated": "2026-11-29T14:20:00Z",
+    "season": 2027,
+    "updated": "2026-12-06T19:10:00Z",
     "rounds": [
       {
         "round": 1,
-        "name": "Melbourne",
-        "circuit": "Albert Park",
-        "date": "2026-03-08",
-        "winner": "Nikola Tsolov",
-        "team": "Campos Racing",
-        "sprintWinner": "Joshua Dürksen"
+        "name": "Sakhir (Bahrain)",
+        "circuit": "Bahrain International Circuit",
+        "date": "2027-03-14"
       },
       {
         "round": 2,
-        "name": "Miami",
-        "circuit": "Miami",
-        "date": "2026-05-03",
-        "winner": "Gabriele Minì",
-        "team": "MP Motorsport",
-        "sprintWinner": "Nikola Tsolov"
+        "name": "Gedda (Arabia Saudita)",
+        "circuit": "Jeddah Corniche Circuit",
+        "date": "2027-03-21"
       },
       {
         "round": 3,
-        "name": "Montréal",
-        "circuit": "Gilles Villeneuve",
-        "date": "2026-05-24",
-        "winner": "Martinius Stenshorne",
-        "team": "Rodin Motorsport",
-        "sprintWinner": "Noel León"
+        "name": "Melbourne (Australia)",
+        "circuit": "Albert Park",
+        "date": "2027-04-04"
       },
       {
         "round": 4,
-        "name": "Monaco",
-        "circuit": "Monte-Carlo",
-        "date": "2026-06-07",
-        "winner": "Nikola Tsolov",
-        "team": "Campos Racing",
-        "sprintWinner": "Noel León"
+        "name": "Montréal (Canada)",
+        "circuit": "Gilles Villeneuve",
+        "date": "2027-05-23"
       },
       {
         "round": 5,
-        "name": "Barcellona",
-        "circuit": "Montmeló",
-        "date": "2026-06-14",
-        "winner": "Rafael Câmara",
-        "team": "Invicta Racing",
-        "sprintWinner": "Kush Maini"
+        "name": "Monaco",
+        "circuit": "Monte-Carlo",
+        "date": "2027-06-06"
       },
       {
         "round": 6,
-        "name": "Spielberg",
-        "circuit": "Red Bull Ring",
-        "date": "2026-06-28",
-        "winner": "Nikola Tsolov",
-        "team": "Campos Racing",
-        "sprintWinner": "John Bennett"
+        "name": "Silverstone (Gran Bretagna)",
+        "circuit": "Silverstone",
+        "date": "2027-07-04"
       },
       {
         "round": 7,
-        "name": "Silverstone",
-        "circuit": "Silverstone",
-        "date": "2026-07-05",
-        "winner": "Nikola Tsolov",
-        "team": "Campos Racing",
-        "sprintWinner": "Nikola Tsolov"
+        "name": "Spielberg (Austria)",
+        "circuit": "Red Bull Ring",
+        "date": "2027-07-11"
       },
       {
         "round": 8,
-        "name": "Spa-Francorchamps",
-        "circuit": "Spa",
-        "date": "2026-07-19",
-        "winner": "Rafael Câmara",
-        "team": "Invicta Racing",
-        "sprintWinner": "Joshua Dürksen"
+        "name": "Monza (Italia)",
+        "circuit": "Monza",
+        "date": "2027-09-05"
       },
       {
         "round": 9,
-        "name": "Budapest",
-        "circuit": "Hungaroring",
-        "date": "2026-07-26",
-        "winner": "Noel León",
-        "team": "Campos Racing",
-        "sprintWinner": "Gabriele Minì"
+        "name": "Madrid (Spagna)",
+        "circuit": "Madring",
+        "date": "2027-09-12"
       },
       {
         "round": 10,
-        "name": "Monza",
-        "circuit": "Monza",
-        "date": "2026-09-06",
-        "winner": "Joshua Dürksen",
-        "team": "Invicta Racing",
-        "sprintWinner": "Joshua Dürksen"
+        "name": "Baku (Azerbaigian)",
+        "circuit": "Baku City Circuit",
+        "date": "2027-09-26"
       },
       {
         "round": 11,
-        "name": "Madrid",
-        "circuit": "Madring",
-        "date": "2026-09-13",
-        "winner": "Dino Beganovic",
-        "team": "DAMS Lucas Oil",
-        "sprintWinner": "Ritomo Miyata"
+        "name": "Istanbul (Turchia)",
+        "circuit": "Istanbul Park",
+        "date": "2027-10-03"
       },
       {
         "round": 12,
-        "name": "Baku",
-        "circuit": "Baku",
-        "date": "2026-09-26",
-        "winner": "Dunne (Feature 1) · Câmara (Feature 2)",
-        "team": "",
-        "wins": [
-          "Alex Dunne",
-          "Rafael Câmara"
-        ],
-        "sprintWinner": "Dino Beganovic"
+        "name": "Città del Messico (Messico)",
+        "circuit": "Hermanos Rodríguez",
+        "date": "2027-10-31"
       },
       {
         "round": 13,
         "name": "Lusail (Qatar)",
         "circuit": "Lusail",
-        "date": "2026-11-29",
-        "sprintWinner": "Martinius Stenshorne",
-        "winner": "Alex Dunne",
-        "team": "Rodin Motorsport"
+        "date": "2027-12-05"
       },
       {
         "round": 14,
         "name": "Yas Marina (Abu Dhabi)",
         "circuit": "Yas Marina",
-        "date": "2026-12-06",
-        "sprintWinner": "Dino Beganovic",
-        "winner": "Ugo Ugochukwu",
-        "team": "Van Amersfoort Racing"
+        "date": "2027-12-12"
       }
     ]
   }

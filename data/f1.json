@@ -1,6 +1,36 @@
 {
   "news": [
     {
+      "id": "2026-12-06-abu-dhabi-verstappen-vince",
+      "title": "Abu Dhabi, Verstappen chiude il 2026 vincendo davanti a Piastri e Antonelli",
+      "summary": "Nell'ultima gara della stagione l'olandese ha preso il comando e resistito a Piastri nel finale. Antonelli, già campione, completa il podio; Ferrari sesta e settima.",
+      "tag": "Gare",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "published": "2026-12-06T14:40:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-06-norris-penalita-red-bull-terza",
+      "title": "Penalità a Norris dopo la gara: la Red Bull soffia il terzo posto alla McLaren",
+      "summary": "I commissari hanno inflitto 5 secondi a Norris per un vantaggio ottenuto fuori pista contro Russell. Scivola quinto e la McLaren chiude quarta tra i costruttori, a un punto dalla Red Bull.",
+      "tag": "Mondiale",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+      "published": "2026-12-06T17:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-06-classifica-finale-2026",
+      "title": "Mondiale 2026 in archivio: Antonelli campione con 442 punti, Mercedes tra i costruttori",
+      "summary": "Il pilota italiano chiude con 101 punti di margine su Verstappen, Russell completa il podio iridato. Nei costruttori Mercedes davanti a Ferrari, Red Bull e McLaren.",
+      "tag": "Mondiale",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
+      "published": "2026-12-06T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-05-abu-dhabi-ferrari-qualifiche",
       "title": "Ferrari, qualifica dai due volti: Hamilton sesto, Leclerc ottavo",
       "summary": "A Yas Marina i due piloti della Rossa hanno letto la sessione in modo opposto: Hamilton soddisfatto di aver estratto il massimo, Leclerc più deluso per il distacco dai primi.",
@@ -1098,100 +1128,194 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-fp2-report",
       "published": "2026-11-06T20:02:00Z"
-    },
-    {
-      "id": "2026-11-06-libere1-norris-interlagos",
-      "title": "Interlagos, Norris il più veloce nelle prime libere davanti ad Antonelli",
-      "summary": "Con la McLaren aggiornata Norris chiude la FP1 in 1:11.717, 82 millesimi meglio del neocampione Antonelli; terzo Verstappen e quarto Hamilton con la Ferrari. Breve bandiera rossa per il guasto all'Audi del debuttante Slater, Albon fermo per un problema al servosterzo.",
-      "tag": "Gare",
-      "source": "GPblog",
-      "url": "https://www.gpblog.com/en/news/f1-full-results-lando-norris-tops-brazilian-gp-fp1-from-kimi-antonelli",
-      "published": "2026-11-06T16:32:00Z"
-    },
-    {
-      "id": "2026-11-06-vasseur-confronto-hamilton-leclerc",
-      "title": "Ferrari, Vasseur riunisce Hamilton e Leclerc per chiarire dopo il Messico",
-      "summary": "Dopo il duello ravvicinato di Città del Messico e le dichiarazioni incrociate dei due piloti, il team principal ha convocato Hamilton e Leclerc a Interlagos per un faccia a faccia sulle regole interne.",
-      "tag": "Ferrari",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/f1-alta-tensione-in-casa-ferrari-vasseur-convoca-hamilton-e-leclerc-per-un-confronto-in-brasile/",
-      "published": "2026-11-06T13:45:00Z"
-    },
-    {
-      "id": "2026-11-06-domenicali-medio-oriente",
-      "title": "Domenicali prudente: Qatar e Abu Dhabi restano in programma «a questo punto»",
-      "summary": "Nella presentazione dei conti di Liberty Media l'amministratore delegato della F1 ha confermato l'intenzione di chiudere la stagione in Medio Oriente, senza però dare garanzie assolute. I ricavi, dopo il calo di primavera, sono tornati ai livelli del 2025.",
-      "tag": "Calendario",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/f1-boss-gives-cautious-at-this-stage-verdict-on-season-ending-middle-east-races",
-      "published": "2026-11-06T10:55:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-06T13:55:00Z",
+    "updated": "2026-12-06T19:15:00Z",
     "nextGp": {
-      "name": "GP di Abu Dhabi",
-      "circuit": "Yas Marina Circuit",
-      "date": "2026-12-06T13:00:00Z",
+      "name": "GP del Bahrain",
+      "circuit": "Bahrain International Circuit",
+      "date": "2027-03-13T23:00:00Z",
+      "dateOnly": true,
       "label": "Gara",
-      "note": "Ultima gara della stagione"
+      "note": "Prima gara del Mondiale 2027"
     }
   },
   "weekend": {
-    "gp": "GP di Abu Dhabi",
-    "circuit": "Yas Marina Circuit",
-    "lat": 24.47,
-    "lon": 54.6,
-    "updated": "2026-12-02T09:00:00Z",
-    "tv8note": "Qualifiche (sabato alle 17:30) e gara (domenica alle 17:00) in differita su TV8; in diretta solo su Sky Sport F1 e NOW.",
-    "sessions": [
-      {
-        "name": "Prove libere 1",
-        "start": "2026-12-04T09:30:00Z",
-        "end": "2026-12-04T10:30:00Z",
-        "live": "Diretta Sky Sport F1 · NOW"
-      },
-      {
-        "name": "Prove libere 2",
-        "start": "2026-12-04T13:00:00Z",
-        "end": "2026-12-04T14:00:00Z",
-        "live": "Diretta Sky Sport F1 · NOW"
-      },
-      {
-        "name": "Prove libere 3",
-        "start": "2026-12-05T10:30:00Z",
-        "end": "2026-12-05T11:30:00Z",
-        "live": "Diretta Sky Sport F1 · NOW"
-      },
-      {
-        "name": "Qualifiche",
-        "start": "2026-12-05T14:00:00Z",
-        "end": "2026-12-05T15:00:00Z",
-        "live": "Diretta Sky Sport F1 · NOW",
-        "key": true,
-        "tv8": {
-          "live": false,
-          "time": "2026-12-05T16:30:00Z"
-        }
-      },
-      {
-        "name": "Gara (58 giri)",
-        "start": "2026-12-06T13:00:00Z",
-        "live": "Diretta Sky Sport F1 · NOW",
-        "key": true,
-        "tv8": {
-          "live": false,
-          "time": "2026-12-06T16:00:00Z"
-        }
-      }
-    ]
+    "gp": "GP del Bahrain",
+    "circuit": "Bahrain International Circuit",
+    "lat": 26.03,
+    "lon": 50.51,
+    "updated": "2026-12-06T19:05:00Z",
+    "sessions": []
   },
   "results": {
     "gp": "GP di Abu Dhabi",
     "round": 23,
-    "updated": "2026-12-05T18:50:00Z",
-    "summary": "Isack Hadjar centra la prima pole position della carriera nell'ultima qualifica della stagione, girando in 1:23.956 e lasciando a oltre un decimo le due Mercedes di Kimi Antonelli e George Russell. Max Verstappen completa la seconda fila davanti a Oscar Piastri, mentre Lewis Hamilton è sesto e precede Norris e Leclerc. Le Racing Bulls di Lindblad e Lawson chiudono la top 10; in fondo alla griglia le Aston Martin e le Cadillac.",
+    "updated": "2026-12-06T19:05:00Z",
+    "summary": "Max Verstappen chiude il 2026 con una vittoria a Yas Marina, precedendo di 1,6 secondi Oscar Piastri e il campione del mondo Kimi Antonelli. Il poleman Isack Hadjar scivola in ottava posizione, mentre le Ferrari di Hamilton e Leclerc finiscono sesta e settima. Dopo la gara Lando Norris riceve 5 secondi di penalità per aver guadagnato un vantaggio fuori pista nel duello con Russell e scende dal quarto al quinto posto: un punto che consegna alla Red Bull il terzo posto tra i costruttori davanti alla McLaren.",
     "tabs": [
+      {
+        "label": "Gara",
+        "kind": "race",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Max Verstappen",
+            "team": "Red Bull",
+            "gap": "58 giri",
+            "points": 25
+          },
+          {
+            "pos": "2",
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "gap": "+1.6s",
+            "points": 18
+          },
+          {
+            "pos": "3",
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "gap": "+2.3s",
+            "points": 15
+          },
+          {
+            "pos": "4",
+            "name": "George Russell",
+            "team": "Mercedes",
+            "gap": "+9.5s",
+            "points": 12
+          },
+          {
+            "pos": "5",
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "gap": "+13.7s",
+            "points": 10,
+            "note": "5 s di penalità: tagliato il traguardo quarto"
+          },
+          {
+            "pos": "6",
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "gap": "+15.8s",
+            "points": 8
+          },
+          {
+            "pos": "7",
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "gap": "+17.0s",
+            "points": 6
+          },
+          {
+            "pos": "8",
+            "name": "Isack Hadjar",
+            "team": "Red Bull",
+            "gap": "+23.7s",
+            "points": 4
+          },
+          {
+            "pos": "9",
+            "name": "Pierre Gasly",
+            "team": "Alpine",
+            "gap": "+74.4s",
+            "points": 2
+          },
+          {
+            "pos": "10",
+            "name": "Oliver Bearman",
+            "team": "Haas",
+            "gap": "+83.1s",
+            "points": 1
+          },
+          {
+            "pos": "11",
+            "name": "Franco Colapinto",
+            "team": "Alpine",
+            "gap": "+85.3s",
+            "points": 0
+          },
+          {
+            "pos": "12",
+            "name": "Nico Hülkenberg",
+            "team": "Audi",
+            "gap": "+86.3s",
+            "points": 0
+          },
+          {
+            "pos": "13",
+            "name": "Liam Lawson",
+            "team": "Racing Bulls",
+            "gap": "+88.8s",
+            "points": 0
+          },
+          {
+            "pos": "14",
+            "name": "Carlos Sainz",
+            "team": "Williams",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "15",
+            "name": "Rafael Câmara",
+            "team": "Haas",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "16",
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Alexander Albon",
+            "team": "Williams",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "18",
+            "name": "Lance Stroll",
+            "team": "Aston Martin",
+            "gap": "+1 giro",
+            "points": 0
+          },
+          {
+            "pos": "19",
+            "name": "Sergio Pérez",
+            "team": "Cadillac",
+            "gap": "+2 giri",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Gabriel Bortoleto",
+            "team": "Audi",
+            "gap": "Problema tecnico",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Valtteri Bottas",
+            "team": "Cadillac",
+            "gap": "Problema tecnico",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Arvid Lindblad",
+            "team": "Racing Bulls",
+            "gap": "Collisione",
+            "points": 0
+          }
+        ]
+      },
       {
         "label": "Qualifiche",
         "kind": "quali",
@@ -1333,6 +1457,17 @@
           }
         ]
       }
+    ],
+    "podium": [
+      {
+        "name": "Max Verstappen"
+      },
+      {
+        "name": "Oscar Piastri"
+      },
+      {
+        "name": "Kimi Antonelli"
+      }
     ]
   },
   "videos": [
@@ -1365,57 +1500,57 @@
     }
   ],
   "standings": {
-    "updated": "2026-11-29T19:20:00Z",
-    "after": "dopo il GP del Qatar",
+    "updated": "2026-12-06T19:05:00Z",
+    "after": "classifica finale 2026, dopo il GP di Abu Dhabi",
     "drivers": [
       {
         "pos": 1,
         "name": "Kimi Antonelli",
         "team": "Mercedes",
-        "points": 427,
+        "points": 442,
         "champion": true
       },
       {
         "pos": 2,
         "name": "Max Verstappen",
         "team": "Red Bull",
-        "points": 316
+        "points": 341
       },
       {
         "pos": 3,
         "name": "George Russell",
         "team": "Mercedes",
-        "points": 282
+        "points": 294
       },
       {
         "pos": 4,
-        "name": "Lewis Hamilton",
-        "team": "Ferrari",
-        "points": 275
+        "name": "Lando Norris",
+        "team": "McLaren",
+        "points": 284
       },
       {
         "pos": 5,
-        "name": "Lando Norris",
-        "team": "McLaren",
-        "points": 274
+        "name": "Lewis Hamilton",
+        "team": "Ferrari",
+        "points": 283
       },
       {
         "pos": 6,
         "name": "Charles Leclerc",
         "team": "Ferrari",
-        "points": 256
+        "points": 262
       },
       {
         "pos": 7,
         "name": "Oscar Piastri",
         "team": "McLaren",
-        "points": 182
+        "points": 200
       },
       {
         "pos": 8,
         "name": "Isack Hadjar",
         "team": "Red Bull",
-        "points": 126
+        "points": 130
       },
       {
         "pos": 9,
@@ -1427,7 +1562,7 @@
         "pos": 10,
         "name": "Pierre Gasly",
         "team": "Alpine",
-        "points": 52
+        "points": 54
       },
       {
         "pos": 11,
@@ -1445,7 +1580,7 @@
         "pos": 13,
         "name": "Oliver Bearman",
         "team": "Haas",
-        "points": 23
+        "points": 24
       },
       {
         "pos": 14,
@@ -1524,26 +1659,26 @@
       {
         "pos": 1,
         "team": "Mercedes",
-        "points": 709,
+        "points": 736,
         "drivers": "Antonelli · Russell",
         "champion": true
       },
       {
         "pos": 2,
         "team": "Ferrari",
-        "points": 531,
+        "points": 545,
         "drivers": "Hamilton · Leclerc"
       },
       {
         "pos": 3,
         "team": "Red Bull",
-        "points": 456,
+        "points": 485,
         "drivers": "Verstappen · Hadjar"
       },
       {
         "pos": 4,
         "team": "McLaren",
-        "points": 456,
+        "points": 484,
         "drivers": "Norris · Piastri"
       },
       {
@@ -1555,13 +1690,13 @@
       {
         "pos": 6,
         "team": "Alpine",
-        "points": 87,
+        "points": 89,
         "drivers": "Gasly · Colapinto"
       },
       {
         "pos": 7,
         "team": "Haas",
-        "points": 31,
+        "points": 32,
         "drivers": "Bearman · Ocon"
       },
       {
@@ -1591,196 +1726,168 @@
     ]
   },
   "calendar": {
-    "season": 2026,
-    "updated": "2026-11-29T19:20:00Z",
+    "season": 2027,
+    "updated": "2026-12-06T19:05:00Z",
     "rounds": [
       {
         "round": 1,
-        "name": "GP d'Australia",
-        "circuit": "Melbourne",
-        "date": "2026-03-08",
-        "winner": "George Russell",
-        "team": "Mercedes"
+        "name": "GP del Bahrain",
+        "circuit": "Sakhir",
+        "date": "2027-03-14",
+        "sprint": true
       },
       {
         "round": 2,
-        "name": "GP di Cina",
-        "circuit": "Shanghai",
-        "date": "2026-03-15",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP dell'Arabia Saudita",
+        "circuit": "Jeddah",
+        "date": "2027-03-21"
       },
       {
         "round": 3,
-        "name": "GP del Giappone",
-        "circuit": "Suzuka",
-        "date": "2026-03-29",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP d'Australia",
+        "circuit": "Melbourne",
+        "date": "2027-04-04",
+        "sprint": true
       },
       {
         "round": 4,
-        "name": "GP di Miami",
-        "circuit": "Miami",
-        "date": "2026-05-03",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP del Giappone",
+        "circuit": "Suzuka",
+        "date": "2027-04-11",
+        "sprint": true
       },
       {
         "round": 5,
-        "name": "GP del Canada",
-        "circuit": "Montréal",
-        "date": "2026-05-24",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP di Cina",
+        "circuit": "Shanghai",
+        "date": "2027-04-18"
       },
       {
         "round": 6,
-        "name": "GP di Monaco",
-        "circuit": "Monte-Carlo",
-        "date": "2026-06-07",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP di Miami",
+        "circuit": "Miami",
+        "date": "2027-05-02"
       },
       {
         "round": 7,
-        "name": "GP di Barcellona",
-        "circuit": "Montmeló",
-        "date": "2026-06-14",
-        "winner": "Lewis Hamilton",
-        "team": "Ferrari"
+        "name": "GP del Canada",
+        "circuit": "Montréal",
+        "date": "2027-05-23",
+        "sprint": true
       },
       {
         "round": 8,
-        "name": "GP d'Austria",
-        "circuit": "Red Bull Ring",
-        "date": "2026-06-28",
-        "winner": "George Russell",
-        "team": "Mercedes"
+        "name": "GP di Monaco",
+        "circuit": "Monte-Carlo",
+        "date": "2027-06-06",
+        "sprint": true
       },
       {
         "round": 9,
-        "name": "GP di Gran Bretagna",
-        "circuit": "Silverstone",
-        "date": "2026-07-05",
-        "winner": "Charles Leclerc",
-        "team": "Ferrari"
+        "name": "GP del Portogallo",
+        "circuit": "Portimão",
+        "date": "2027-06-20"
       },
       {
         "round": 10,
-        "name": "GP del Belgio",
-        "circuit": "Spa-Francorchamps",
-        "date": "2026-07-19",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP di Gran Bretagna",
+        "circuit": "Silverstone",
+        "date": "2027-07-04",
+        "sprint": true
       },
       {
         "round": 11,
-        "name": "GP d'Ungheria",
-        "circuit": "Hungaroring",
-        "date": "2026-07-26",
-        "winner": "Lando Norris",
-        "team": "McLaren"
+        "name": "GP d'Austria",
+        "circuit": "Red Bull Ring",
+        "date": "2027-07-11"
       },
       {
         "round": 12,
-        "name": "GP d'Olanda",
-        "circuit": "Zandvoort",
-        "date": "2026-08-23",
-        "winner": "Lando Norris",
-        "team": "McLaren"
+        "name": "GP del Belgio",
+        "circuit": "Spa-Francorchamps",
+        "date": "2027-07-25"
       },
       {
         "round": 13,
-        "name": "GP d'Italia",
-        "circuit": "Monza",
-        "date": "2026-09-06",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP d'Ungheria",
+        "circuit": "Hungaroring",
+        "date": "2027-08-01"
       },
       {
         "round": 14,
-        "name": "GP di Spagna",
-        "circuit": "Madring, Madrid",
-        "date": "2026-09-13",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP d'Italia",
+        "circuit": "Monza",
+        "date": "2027-09-05",
+        "sprint": true
       },
       {
         "round": 15,
-        "name": "GP d'Azerbaigian",
-        "circuit": "Baku",
-        "date": "2026-09-26",
-        "winner": "George Russell",
-        "team": "Mercedes"
+        "name": "GP di Spagna",
+        "circuit": "Madring, Madrid",
+        "date": "2027-09-12"
       },
       {
         "round": 16,
-        "name": "GP del Bahrain (in Malesia)",
-        "circuit": "Sepang",
-        "date": "2026-10-04",
-        "winner": "Max Verstappen",
-        "team": "Red Bull"
+        "name": "GP d'Azerbaigian",
+        "circuit": "Baku",
+        "date": "2027-09-26"
       },
       {
         "round": 17,
-        "name": "GP di Singapore",
-        "circuit": "Marina Bay",
-        "date": "2026-10-11",
-        "winner": "Max Verstappen",
-        "team": "Red Bull"
+        "name": "GP di Turchia",
+        "circuit": "Istanbul Park",
+        "date": "2027-10-03"
       },
       {
         "round": 18,
-        "name": "GP degli Stati Uniti",
-        "circuit": "Austin",
-        "date": "2026-10-25",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP di Singapore",
+        "circuit": "Marina Bay",
+        "date": "2027-10-10"
       },
       {
         "round": 19,
-        "name": "GP del Messico",
-        "circuit": "Città del Messico",
-        "date": "2026-11-01",
-        "winner": "Max Verstappen",
-        "team": "Red Bull"
+        "name": "GP degli Stati Uniti",
+        "circuit": "Austin",
+        "date": "2027-10-24"
       },
       {
         "round": 20,
-        "name": "GP del Brasile",
-        "circuit": "Interlagos",
-        "date": "2026-11-08",
-        "winner": "Lando Norris",
-        "team": "McLaren"
+        "name": "GP del Messico",
+        "circuit": "Città del Messico",
+        "date": "2027-10-31"
       },
       {
         "round": 21,
-        "name": "GP di Las Vegas",
-        "circuit": "Las Vegas",
-        "date": "2026-11-22",
-        "winner": "Max Verstappen",
-        "team": "Red Bull"
+        "name": "GP del Brasile",
+        "circuit": "Interlagos",
+        "date": "2027-11-07",
+        "sprint": true
       },
       {
         "round": 22,
-        "name": "GP del Qatar",
-        "circuit": "Lusail",
-        "date": "2026-11-29",
-        "winner": "Kimi Antonelli",
-        "team": "Mercedes"
+        "name": "GP di Las Vegas",
+        "circuit": "Las Vegas",
+        "date": "2027-11-20"
       },
       {
         "round": 23,
+        "name": "GP del Qatar",
+        "circuit": "Lusail",
+        "date": "2027-12-05",
+        "sprint": true
+      },
+      {
+        "round": 24,
         "name": "GP di Abu Dhabi",
         "circuit": "Yas Marina",
-        "date": "2026-12-06"
+        "date": "2027-12-12",
+        "sprint": true
       }
     ]
   },
   "h2h": {
-    "after": "dopo le qualifiche del GP di Abu Dhabi",
-    "updated": "2026-12-05T18:50:00Z",
+    "after": "dopo il GP di Abu Dhabi (finale)",
+    "updated": "2026-12-06T19:05:00Z",
     "source": "Sky Sports",
     "pairs": [
       {
@@ -1793,7 +1900,7 @@
         ],
         "race": [
           6,
-          16
+          17
         ]
       },
       {
@@ -1806,7 +1913,7 @@
         ],
         "race": [
           10,
-          12
+          13
         ]
       },
       {
@@ -1819,7 +1926,7 @@
         ],
         "race": [
           13,
-          9
+          10
         ]
       },
       {
@@ -1831,7 +1938,7 @@
           7
         ],
         "race": [
-          16,
+          17,
           3
         ],
         "extra": "Con Lawson (Olanda, Italia, Spagna): Verstappen 3-0 in qualifica, 2-1 in gara"
@@ -1845,7 +1952,7 @@
           10
         ],
         "race": [
-          15,
+          16,
           4
         ],
         "extra": "Con Tsunoda (Olanda, Italia, Spagna): Lindblad 3-0 in qualifica, 2-1 in gara"
@@ -1859,7 +1966,7 @@
           4
         ],
         "race": [
-          11,
+          12,
           10
         ]
       },
@@ -1875,7 +1982,7 @@
           10,
           7
         ],
-        "extra": "Con Hirakawa (Messico): Bearman 1-0 in qualifica, 1-0 in gara, 0-1 in gara · Con Câmara (Brasile, Las Vegas, Qatar, Abu Dhabi): Bearman 3-1 in qualifica, 3-0 in gara"
+        "extra": "Con Hirakawa (Messico): Bearman 1-0 in qualifica, 1-0 in gara, 0-1 in gara · Con Câmara (Brasile, Las Vegas, Qatar, Abu Dhabi): Bearman 3-1 in qualifica, 4-0 in gara"
       },
       {
         "team": "Audi",
@@ -1886,7 +1993,7 @@
           10
         ],
         "race": [
-          12,
+          13,
           10
         ]
       },
@@ -1900,7 +2007,7 @@
         ],
         "race": [
           9,
-          13
+          14
         ]
       },
       {
@@ -1912,7 +2019,7 @@
           2
         ],
         "race": [
-          10,
+          11,
           4
         ]
       },
@@ -1925,7 +2032,7 @@
           11
         ],
         "race": [
-          14,
+          15,
           5
         ]
       }

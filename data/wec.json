@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-04-ferrari-499-p2",
+      "title": "Ferrari prepara la 499 P2: la nuova evoluzione della Hypercar arriva nel 2027",
+      "summary": "Maranello è pronta a introdurre una versione aggiornata della sua Hypercar per la stagione 2027 del Mondiale Endurance.",
+      "tag": "Ferrari",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/04/ferrari-set-to-launch-499-p2-hypercar-in-2027",
+      "published": "2026-12-04T20:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-04-bmw-equipaggi-2027",
       "title": "BMW ufficializza gli equipaggi Hypercar per il Mondiale Endurance 2027",
       "summary": "BMW M Motorsport ha reso noti i piloti che guideranno le M Hybrid V8 del Team WRT nella prossima stagione del WEC, completando così la griglia dei costruttori tedeschi per il 2027.",
@@ -325,7 +335,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-06T13:55:00Z",
+    "updated": "2026-12-06T19:15:00Z",
     "nextGp": {
       "name": "Qatar 1812 km",
       "circuit": "Lusail",
