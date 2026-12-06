@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-04-bmw-equipaggi-2027",
+      "title": "BMW ufficializza gli equipaggi Hypercar per il Mondiale Endurance 2027",
+      "summary": "BMW M Motorsport ha reso noti i piloti che guideranno le M Hybrid V8 del Team WRT nella prossima stagione del WEC, completando così la griglia dei costruttori tedeschi per il 2027.",
+      "tag": "Piloti",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/04/bmw-confirms-2027-fia-wec-rosters",
+      "published": "2026-12-04T18:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-04-signatech-terza-genesis",
+      "title": "Signatech lavora per schierare una terza Genesis Hypercar nel 2027",
+      "summary": "La squadra francese, che ha chiuso l'esperienza con Alpine, sta trattando per far correre una terza Genesis in classe Hypercar nella stagione 2027.",
+      "tag": "Team",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/04/signatech-chasing-deal-to-field-third-genesis-hypercar",
+      "published": "2026-12-04T16:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-30-edgar-pilota-ufficiale-corvette",
       "title": "Edgar diventa pilota ufficiale Corvette e resta nel WEC con TF Sport",
       "summary": "Edgar ottiene lo status di pilota ufficiale Corvette e correrà un'altra stagione nel Mondiale Endurance nella classe LMGT3 con la squadra TF Sport.",
@@ -305,7 +325,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-06T10:55:00Z",
+    "updated": "2026-12-06T13:55:00Z",
     "nextGp": {
       "name": "Qatar 1812 km",
       "circuit": "Lusail",
