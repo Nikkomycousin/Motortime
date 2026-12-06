@@ -1,14 +1,34 @@
 {
   "news": [
     {
-      "id": "2026-12-06-abu-dhabi-verstappen-vince",
-      "title": "Abu Dhabi, Verstappen chiude il 2026 vincendo davanti a Piastri e Antonelli",
-      "summary": "Nell'ultima gara della stagione l'olandese ha preso il comando e resistito a Piastri nel finale. Antonelli, già campione, completa il podio; Ferrari sesta e settima.",
-      "tag": "Gare",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
-      "published": "2026-12-06T14:40:00Z",
-      "top": true
+      "id": "2026-12-06-vasseur-bilancio-2026-obiettivo-2027",
+      "title": "Vasseur difende Hamilton e indica cosa manca alla Ferrari per vincere nel 2027",
+      "summary": "Il team principal Ferrari respinge le voci su un Hamilton che guiderebbe le scelte della squadra e, tracciando il bilancio del 2026, spiega su cosa lavorare per lottare per il titolo il prossimo anno.",
+      "tag": "Ferrari",
+      "source": "Automoto.it",
+      "url": "https://www.automoto.it/formula1/f1-vasseur-hamilton-ferrari-bilancio-2026-obiettivo-2027.html",
+      "published": "2026-12-06T20:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-06-hamilton-ordini-scuderia-empatia-leclerc",
+      "title": "Hamilton sugli ordini di scuderia ad Abu Dhabi: «Capisco Charles»",
+      "summary": "Dopo la gara di Yas Marina Hamilton è tornato sugli ordini di squadra in casa Ferrari, ammettendo che stare dietro al compagno non piace a nessuno e dicendosi vicino a Leclerc.",
+      "tag": "Ferrari",
+      "source": "Automoto.it",
+      "url": "https://www.automoto.it/formula1/f1-gp-abu-dhabi-2026-hamilton-ordini-scuderia-ferrari-leclerc.html",
+      "published": "2026-12-06T19:30:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-06-classifica-finale-2026",
+      "title": "Mondiale 2026 in archivio: Antonelli campione con 442 punti, Mercedes tra i costruttori",
+      "summary": "Il pilota italiano chiude con 101 punti di margine su Verstappen, Russell completa il podio iridato. Nei costruttori Mercedes davanti a Ferrari, Red Bull e McLaren.",
+      "tag": "Mondiale",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
+      "published": "2026-12-06T18:00:00Z",
+      "top": false
     },
     {
       "id": "2026-12-06-norris-penalita-red-bull-terza",
@@ -21,14 +41,14 @@
       "top": true
     },
     {
-      "id": "2026-12-06-classifica-finale-2026",
-      "title": "Mondiale 2026 in archivio: Antonelli campione con 442 punti, Mercedes tra i costruttori",
-      "summary": "Il pilota italiano chiude con 101 punti di margine su Verstappen, Russell completa il podio iridato. Nei costruttori Mercedes davanti a Ferrari, Red Bull e McLaren.",
-      "tag": "Mondiale",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
-      "published": "2026-12-06T18:00:00Z",
-      "top": false
+      "id": "2026-12-06-abu-dhabi-verstappen-vince",
+      "title": "Abu Dhabi, Verstappen chiude il 2026 vincendo davanti a Piastri e Antonelli",
+      "summary": "Nell'ultima gara della stagione l'olandese ha preso il comando e resistito a Piastri nel finale. Antonelli, già campione, completa il podio; Ferrari sesta e settima.",
+      "tag": "Gare",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "published": "2026-12-06T14:40:00Z",
+      "top": true
     },
     {
       "id": "2026-12-05-abu-dhabi-ferrari-qualifiche",
@@ -1110,28 +1130,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/george-russell-praying-mercedes-issues-end-as-post-mexico-investigation-launched",
       "published": "2026-11-07T08:00:00Z"
-    },
-    {
-      "id": "2026-11-06-camara-reprimenda-leclerc",
-      "title": "Interlagos, solo una reprimenda a Câmara per l'ostacolo a Leclerc nelle libere 2",
-      "summary": "I commissari hanno chiuso l'indagine sull'episodio delle seconde libere con una reprimenda per l'esordiente della Haas, che aveva rallentato il giro veloce del ferrarista. Nessuna penalità in griglia per il brasiliano.",
-      "tag": "Paddock",
-      "source": "F1Mania",
-      "url": "https://www.f1mania.net/f1/f1-camara-recebe-reprimenda-por-bloquear-leclerc-no-tl2-do-brasil/",
-      "published": "2026-11-06T22:10:00Z"
-    },
-    {
-      "id": "2026-11-06-libere2-antonelli-interlagos",
-      "title": "Interlagos, Antonelli davanti a tutti nelle seconde libere; Leclerc-Câmara sotto indagine",
-      "summary": "Nella seconda sessione di prove in Brasile il campione Antonelli ha preceduto Norris di circa due decimi e mezzo, con Verstappen terzo. I commissari esamineranno dopo la sessione un contatto tra Leclerc e l'esordiente della Haas Câmara.",
-      "tag": "Gare",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-fp2-report",
-      "published": "2026-11-06T20:02:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-06T19:15:00Z",
+    "updated": "2026-12-06T20:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
