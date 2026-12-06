@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-06-f2-penalita-sprint-yas-marina",
+      "title": "Yas Marina, León penalizzato dopo la Sprint: Tsolov sale sul podio",
+      "summary": "Cinque secondi di penalità per i limiti della pista fanno scivolare León al sesto posto: Tsolov eredita il terzo gradino e arriva alla Feature Race decisiva a tre punti da Dunne.",
+      "tag": "Mondiale",
+      "source": "FIA Formula 2",
+      "url": "https://www.fiaformula2.com/en/latest/article/several-drivers-penalised-following-yas-marina-sprint-race.km2KTLA1isLPwiz3NvEZl",
+      "published": "2026-12-05T20:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-05-yas-marina-sprint-beganovic",
       "title": "Yas Marina, Sprint: vince Beganovic, Tsolov si avvicina a Dunne",
       "summary": "Dino Beganovic conquista l'ultima Sprint Race della stagione ad Abu Dhabi con un sorpasso doppio decisivo. Nella lotta per il titolo Nikola Tsolov riduce il distacco dal leader Alex Dunne: tutto si decide nella Feature Race di domenica.",
@@ -222,7 +232,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-05T23:58:00Z",
+    "updated": "2026-12-06T07:55:00Z",
     "nextGp": {
       "name": "Round 14 · Abu Dhabi",
       "circuit": "Yas Marina",
@@ -270,8 +280,8 @@
   "results": {
     "gp": "Yas Marina (Abu Dhabi)",
     "round": 14,
-    "updated": "2026-12-05T18:50:00Z",
-    "summary": "Dino Beganovic vince l'ultima Sprint Race della stagione con un doppio sorpasso al penultimo giro su Minì e León, scattato dalla pole della griglia invertita. Nikola Tsolov chiude quarto e si porta a tre punti da Alex Dunne, sesto dopo la penalità di 5 secondi inflitta a Slater per i limiti della pista. Il titolo si decide nella Feature Race di domenica, con Slater in pole davanti a Ugochukwu e Dunne.",
+    "updated": "2026-12-06T07:55:00Z",
+    "summary": "Dino Beganovic vince l'ultima Sprint Race della stagione con un doppio sorpasso al penultimo giro su Minì e León, scattato dalla pole della griglia invertita. Dopo la gara i commissari hanno penalizzato León di 5 secondi per i limiti della pista: scende sesto e Nikola Tsolov sale sul podio, portandosi a tre punti da Alex Dunne, quinto. Penalità anche per Montoya, Inthraphuvasak, Bennett e Villagómez, mentre Aron è stato squalificato e partirà dalla pit lane nella Feature Race, che con Slater in pole davanti a Ugochukwu e Dunne decide il titolo.",
     "tabs": [
       {
         "label": "Sprint",
@@ -293,32 +303,33 @@
           },
           {
             "pos": "3",
-            "name": "Noel León",
-            "team": "Campos Racing",
-            "gap": "",
-            "points": 6
-          },
-          {
-            "pos": "4",
             "name": "Nikola Tsolov",
             "team": "Campos Racing",
             "gap": "",
-            "points": 6,
-            "note": "Punto del giro veloce incluso"
+            "points": 7,
+            "note": "Punto del giro veloce incluso; promosso al 3° posto dopo la penalità a León"
+          },
+          {
+            "pos": "4",
+            "name": "Joshua Dürksen",
+            "team": "Invicta Racing",
+            "gap": "",
+            "points": 5
           },
           {
             "pos": "5",
-            "name": "Joshua Dürksen",
-            "team": "Invicta Racing",
+            "name": "Alex Dunne",
+            "team": "Rodin Motorsport",
             "gap": "",
             "points": 4
           },
           {
             "pos": "6",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
+            "name": "Noel León",
+            "team": "Campos Racing",
             "gap": "",
-            "points": 3
+            "points": 3,
+            "note": "5 s di penalità per limiti della pista"
           },
           {
             "pos": "7",
@@ -519,20 +530,20 @@
     }
   ],
   "standings": {
-    "updated": "2026-12-05T18:50:00Z",
-    "after": "dopo la Sprint Race di Yas Marina",
+    "updated": "2026-12-06T07:55:00Z",
+    "after": "dopo la Sprint Race di Yas Marina (con penalità)",
     "drivers": [
       {
         "pos": 1,
         "name": "Alex Dunne",
         "team": "Rodin Motorsport",
-        "points": 222
+        "points": 223
       },
       {
         "pos": 2,
         "name": "Nikola Tsolov",
         "team": "Campos Racing",
-        "points": 219
+        "points": 220
       },
       {
         "pos": 3,
@@ -550,7 +561,7 @@
         "pos": 5,
         "name": "Noel León",
         "team": "Campos Racing",
-        "points": 163
+        "points": 160
       },
       {
         "pos": 6,
@@ -568,7 +579,7 @@
         "pos": 8,
         "name": "Joshua Dürksen",
         "team": "Invicta Racing",
-        "points": 106
+        "points": 107
       },
       {
         "pos": 9,
@@ -671,19 +682,19 @@
       {
         "pos": 1,
         "team": "Campos Racing",
-        "points": 382,
+        "points": 380,
         "drivers": "Tsolov · León"
       },
       {
         "pos": 2,
         "team": "Rodin Motorsport",
-        "points": 340,
+        "points": 341,
         "drivers": "Dunne · Stenshorne"
       },
       {
         "pos": 3,
         "team": "Invicta Racing",
-        "points": 313,
+        "points": 314,
         "drivers": "Câmara · Dürksen"
       },
       {
