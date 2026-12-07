@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-06-ducati-fernandez-risarcimento-trackhouse",
+      "title": "Ducati insiste per Raúl Fernández: si tratta un indennizzo con Trackhouse",
+      "summary": "Nonostante il no iniziale di Trackhouse, la Ducati non rinuncia a Raúl Fernández come erede di Márquez e valuta un consistente risarcimento alla squadra americana per liberarlo. Resta comunque aperta la pista alternativa.",
+      "tag": "Mercato",
+      "source": "Corsedimoto",
+      "url": "https://www.corsedimoto.com/motogp/raul-fernandez-verso-ducati-sul-tavolo-un-maxi-risarcimento-per-trackhouse",
+      "published": "2026-12-06T10:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-04-trackhouse-blocca-fernandez",
       "title": "Trackhouse chiude la porta alla Ducati: Raúl Fernández non sostituirà Márquez",
       "summary": "Il proprietario della squadra americana Justin Marks ha ribadito che il vincitore di Valencia è sotto contratto con Trackhouse. Secondo Marks il problema della sella lasciata libera da Márquez riguarda la pianificazione della Ducati, non il suo team.",
@@ -620,7 +630,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-07T10:50:00Z",
+    "updated": "2026-12-07T13:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
