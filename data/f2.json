@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-06-ugochukwu-squalificato-yas-marina",
+      "title": "Yas Marina, Ugochukwu squalificato: la Feature Race va al campione Dunne",
+      "summary": "Le verifiche dopo la gara hanno trovato le paratie dell'ala anteriore della Van Amersfoort di Ugochukwu sotto l'altezza minima: niente prima vittoria per l'americano. Dunne festeggia il titolo anche con il successo, davanti a Beganovic e Bennett.",
+      "tag": "Gare",
+      "source": "Formula Scout",
+      "url": "https://formulascout.com/dunne-inherits-abu-dhabi-win-after-ugochukwu-disqualification/141686",
+      "published": "2026-12-06T17:30:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-06-f2-dunne-campione",
       "title": "Dunne è campione di Formula 2: a Yas Marina la Feature va a Ugochukwu",
       "summary": "Nella Feature Race decisiva Tsolov esce di scena già al primo giro dopo un contatto con Boya e Alex Dunne si laurea campione 2026 con Rodin Motorsport. La vittoria della gara va a Ugo Ugochukwu con Van Amersfoort Racing.",
@@ -8,7 +18,7 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/12/06/breaking-alex-dunne-crowned-f2-champion-in-abu-dhabi/",
       "published": "2026-12-06T10:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-06-f2-penalita-sprint-yas-marina",
@@ -262,7 +272,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-07T18:55:00Z",
+    "updated": "2026-12-07T20:55:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -283,8 +293,8 @@
   "results": {
     "gp": "Yas Marina (Abu Dhabi)",
     "round": 14,
-    "updated": "2026-12-06T14:15:00Z",
-    "summary": "Alex Dunne è il campione di Formula 2 2026, primo irlandese a riuscirci: Nikola Tsolov è uscito di scena dopo un contatto con Mari Boya e il secondo posto è bastato all'alfiere Rodin. Dunne aveva tagliato il traguardo per primo, ma 5 secondi di penalità per i limiti della pista all'ultimo giro hanno consegnato la prima vittoria in F2 a Ugo Ugochukwu (Van Amersfoort). Terzo Beganovic, poi le due Trident di Bennett, risalito dal 15° posto, e van Hoepen. Gara interrotta con bandiera rossa al giro 7 per recuperare la vettura di Taponen; Campos Racing conquista il primo titolo a squadre.",
+    "updated": "2026-12-07T20:55:00Z",
+    "summary": "Alex Dunne è il campione di Formula 2 2026, primo irlandese a riuscirci, e chiude anche con la vittoria nella Feature Race: Ugo Ugochukwu (Van Amersfoort), primo sotto la bandiera a scacchi, è stato squalificato nelle verifiche tecniche perché le paratie dell'ala anteriore erano più basse del minimo consentito. Dunne, che aveva perso il successo in pista per 5 secondi di penalità, sale così al primo posto davanti a Beganovic e a Bennett, risalito dal 15° posto. Nikola Tsolov è uscito di scena dopo un contatto con Mari Boya; gara interrotta con bandiera rossa al giro 7 per recuperare la vettura di Taponen. Campos Racing conquista il primo titolo a squadre.",
     "tabs": [
       {
         "label": "Feature",
@@ -292,77 +302,77 @@
         "rows": [
           {
             "pos": "1",
-            "name": "Ugo Ugochukwu",
-            "team": "Van Amersfoort Racing",
-            "gap": "1:11:22.566",
+            "name": "Alex Dunne",
+            "team": "Rodin Motorsport",
+            "gap": "1:11:24.054",
             "points": 25,
-            "note": "Vittoria ereditata dopo la penalità a Dunne"
+            "note": "Vittoria ereditata dopo la squalifica di Ugochukwu"
           },
           {
             "pos": "2",
-            "name": "Alex Dunne",
-            "team": "Rodin Motorsport",
-            "gap": "+1.488",
-            "points": 18,
-            "note": "5 s di penalità per i limiti della pista all'ultimo giro"
+            "name": "Dino Beganovic",
+            "team": "DAMS Lucas Oil",
+            "gap": "+0.570",
+            "points": 18
           },
           {
             "pos": "3",
-            "name": "Dino Beganovic",
-            "team": "DAMS Lucas Oil",
-            "gap": "+2.058",
-            "points": 15
-          },
-          {
-            "pos": "4",
             "name": "John Bennett",
             "team": "Trident",
-            "gap": "+3.176",
-            "points": 12,
+            "gap": "+1.688",
+            "points": 15,
             "note": "Partito 15°"
           },
           {
-            "pos": "5",
+            "pos": "4",
             "name": "Laurens van Hoepen",
             "team": "Trident",
-            "gap": "+6.794",
+            "gap": "+5.306",
+            "points": 12
+          },
+          {
+            "pos": "5",
+            "name": "Noel León",
+            "team": "Campos Racing",
+            "gap": "+6.550",
             "points": 10
           },
           {
             "pos": "6",
-            "name": "Noel León",
-            "team": "Campos Racing",
+            "name": "Tasanapol Inthraphuvasak",
+            "team": "ART Grand Prix",
             "gap": "—",
             "points": 8
           },
           {
             "pos": "7",
-            "name": "Tasanapol Inthraphuvasak",
-            "team": "ART Grand Prix",
+            "name": "Ritomo Miyata",
+            "team": "Hitech",
             "gap": "—",
             "points": 6
           },
           {
             "pos": "8",
-            "name": "Ritomo Miyata",
-            "team": "Hitech",
+            "name": "Sebastián Montoya",
+            "team": "Prema Racing",
             "gap": "—",
             "points": 4
           },
           {
             "pos": "9",
-            "name": "Sebastián Montoya",
-            "team": "DAMS Lucas Oil",
-            "gap": "—",
-            "points": 2
-          },
-          {
-            "pos": "10",
             "name": "Freddie Slater",
             "team": "Invicta Racing",
             "gap": "—",
-            "points": 3,
+            "points": 4,
             "note": "Pole position (+2)"
+          },
+          {
+            "pos": "SQ",
+            "name": "Ugo Ugochukwu",
+            "team": "Van Amersfoort Racing",
+            "gap": "Squalificato",
+            "points": 0,
+            "note": "Primo al traguardo; squalificato per le paratie dell'ala anteriore sotto l'altezza minima"
           },
           {
             "pos": "RIT",
@@ -596,13 +606,13 @@
     ],
     "podium": [
       {
-        "name": "Ugo Ugochukwu"
-      },
-      {
         "name": "Alex Dunne"
       },
       {
         "name": "Dino Beganovic"
+      },
+      {
+        "name": "John Bennett"
       }
     ]
   },
@@ -636,14 +646,14 @@
     }
   ],
   "standings": {
-    "updated": "2026-12-06T14:15:00Z",
-    "after": "classifica finale 2026, dopo la Feature Race di Yas Marina",
+    "updated": "2026-12-07T20:55:00Z",
+    "after": "classifica finale 2026, dopo la Feature Race di Yas Marina (con la squalifica di Ugochukwu)",
     "drivers": [
       {
         "pos": 1,
         "name": "Alex Dunne",
         "team": "Rodin Motorsport",
-        "points": 241,
+        "points": 248,
         "champion": true
       },
       {
@@ -668,13 +678,13 @@
         "pos": 5,
         "name": "Noel León",
         "team": "Campos Racing",
-        "points": 168
+        "points": 170
       },
       {
         "pos": 6,
         "name": "Dino Beganovic",
         "team": "DAMS Lucas Oil",
-        "points": 162
+        "points": 165
       },
       {
         "pos": 7,
@@ -684,15 +694,15 @@
       },
       {
         "pos": 8,
-        "name": "Joshua Dürksen",
-        "team": "Invicta Racing",
-        "points": 107
+        "name": "Laurens van Hoepen",
+        "team": "Trident",
+        "points": 108
       },
       {
         "pos": 9,
-        "name": "Laurens van Hoepen",
-        "team": "Trident",
-        "points": 106
+        "name": "Joshua Dürksen",
+        "team": "Invicta Racing",
+        "points": 107
       },
       {
         "pos": 10,
@@ -704,13 +714,13 @@
         "pos": 11,
         "name": "Ritomo Miyata",
         "team": "Hitech",
-        "points": 86
+        "points": 88
       },
       {
         "pos": 12,
         "name": "Tasanapol Inthraphuvasak",
         "team": "ART Grand Prix",
-        "points": 77
+        "points": 79
       },
       {
         "pos": 13,
@@ -722,7 +732,7 @@
         "pos": 14,
         "name": "John Bennett",
         "team": "Trident",
-        "points": 50
+        "points": 53
       },
       {
         "pos": 15,
@@ -740,7 +750,7 @@
         "pos": 17,
         "name": "Sebastián Montoya",
         "team": "Prema Racing",
-        "points": 33
+        "points": 35
       },
       {
         "pos": 18,
@@ -756,36 +766,30 @@
       },
       {
         "pos": 20,
-        "name": "Ugo Ugochukwu",
-        "team": "Van Amersfoort Racing",
-        "points": 25
-      },
-      {
-        "pos": 21,
         "name": "Mari Boya",
         "team": "Prema Racing",
         "points": 21
       },
       {
-        "pos": 22,
+        "pos": 21,
         "name": "Nicolás Varrone",
         "team": "Van Amersfoort Racing",
         "points": 15
       },
       {
-        "pos": 23,
+        "pos": 22,
         "name": "Cian Shields",
         "team": "AIX Racing",
         "points": 10
       },
       {
-        "pos": 24,
+        "pos": 23,
         "name": "Freddie Slater",
         "team": "Invicta Racing",
-        "points": 5
+        "points": 6
       },
       {
-        "pos": 25,
+        "pos": 24,
         "name": "Hiyu Yamakoshi",
         "team": "Van Amersfoort Racing",
         "points": 2
@@ -795,20 +799,20 @@
       {
         "pos": 1,
         "team": "Campos Racing",
-        "points": 388,
+        "points": 390,
         "drivers": "Tsolov · León",
         "champion": true
       },
       {
         "pos": 2,
         "team": "Rodin Motorsport",
-        "points": 359,
+        "points": 366,
         "drivers": "Dunne · Stenshorne"
       },
       {
         "pos": 3,
         "team": "Invicta Racing",
-        "points": 318,
+        "points": 319,
         "drivers": "Câmara · Dürksen"
       },
       {
@@ -820,37 +824,37 @@
       {
         "pos": 5,
         "team": "DAMS Lucas Oil",
-        "points": 201,
+        "points": 204,
         "drivers": "Beganovic · Bilinski"
       },
       {
         "pos": 6,
         "team": "ART Grand Prix",
-        "points": 169,
+        "points": 171,
         "drivers": "Maini · Inthraphuvasak"
       },
       {
         "pos": 7,
         "team": "Trident",
-        "points": 156,
+        "points": 161,
         "drivers": "van Hoepen · Bennett"
       },
       {
         "pos": 8,
         "team": "Hitech",
-        "points": 112,
+        "points": 114,
         "drivers": "Miyata · Herta"
       },
       {
         "pos": 9,
         "team": "Van Amersfoort Racing",
-        "points": 85,
+        "points": 60,
         "drivers": "Villagómez · Yamakoshi"
       },
       {
         "pos": 10,
         "team": "Prema Racing",
-        "points": 52,
+        "points": 54,
         "drivers": "Montoya · Boya"
       },
       {
