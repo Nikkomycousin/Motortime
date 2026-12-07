@@ -16,6 +16,10 @@ on:
         description: "Reel a richiesta con gli ultimi risultati (es. f1:Gara)"
         type: string
         default: ""
+      anteprima:
+        description: "Solo anteprima, senza pubblicare (es. stats)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -40,14 +44,26 @@ jobs:
           N=$PWD/build/node/node_modules
           mkdir -p build/fonts
           cp $N/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2 $N/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2 $N/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2 build/fonts/
+          if [ -n "${{ inputs.anteprima }}" ]; then
+            python3 tools/instagram_post.py preview --preview "${{ inputs.anteprima }}" --fonts "file://$PWD/build/fonts" --flags "$N/flag-icons/flags/4x3" | tee build/plan.txt
+            grep -q "^work=2" build/plan.txt && echo "work=2" >> "$GITHUB_OUTPUT" || echo "work=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           python3 tools/instagram_post.py plan --fonts "file://$PWD/build/fonts" --flags "$N/flag-icons/flags/4x3" ${{ inputs.fb_catchup && '--fb-catchup' || '' }} ${{ inputs.reel && format('--extra-reel "{0}"', inputs.reel) || '' }} | tee build/plan.txt
           grep -q "^work=1" build/plan.txt && echo "work=1" >> "$GITHUB_OUTPUT" || echo "work=0" >> "$GITHUB_OUTPUT"
       - name: Crea immagini e video
-        if: steps.plan.outputs.work == '1'
+        if: steps.plan.outputs.work == '1' || steps.plan.outputs.work == '2'
         run: |
           command -v ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
           cd build/node && npm i --no-audit --no-fund playwright@1 > /dev/null && npx playwright install --with-deps chromium > /dev/null
-          cd ../.. && NODE_PATH=$PWD/build/node/node_modules node tools/render_cards.js build/social social
+          cd ../.. && NODE_PATH=$PWD/build/node/node_modules node tools/render_cards.js build/social ${{ steps.plan.outputs.work == '2' && 'build/anteprima' || 'social' }}
+          if [ "${{ steps.plan.outputs.work }}" = "2" ]; then cp build/social/*.txt build/anteprima/ 2>/dev/null || true; fi
+      - name: Allega l'anteprima
+        if: steps.plan.outputs.work == '2'
+        uses: actions/upload-artifact@v4
+        with:
+          name: anteprima
+          path: build/anteprima
       - name: Carica le immagini
         if: steps.plan.outputs.work == '1'
         id: up

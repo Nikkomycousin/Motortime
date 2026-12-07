@@ -498,6 +498,30 @@ def plan():
         print("da pubblicare:", it["name"], f"(+ {', '.join(extra)})" if extra else "")
 
 
+def preview():
+    """Anteprima senza pubblicare (avvio manuale del workflow): crea le grafiche richieste
+    in build/social, che il workflow allega all'esecuzione. Per ora: "stats" (statistiche F1)."""
+    fonts = sys.argv[sys.argv.index("--fonts") + 1]
+    sc.FLAGS = sys.argv[sys.argv.index("--flags") + 1] if "--flags" in sys.argv else None
+    what = sys.argv[sys.argv.index("--preview") + 1]
+    os.makedirs(BUILD, exist_ok=True)
+    now = now_utc()
+    n = 0
+    if what.startswith("stats"):
+        loc = now.astimezone(sc.ROME)
+        season = loc.year if loc.month >= 3 else loc.year - 1
+        st = f1_stats.season_stats(season, sc.load("f1"))
+        for t in sc.STATS_TOPICS if what == "stats" else [what.split(":", 1)[1]]:
+            h = sc.stats_card(t, st, fonts) if st else None
+            if h:
+                open(os.path.join(BUILD, f"anteprima-{t.replace('_', '-')}.html"), "w", encoding="utf-8").write(h)
+                open(os.path.join(BUILD, f"anteprima-{t.replace('_', '-')}.txt"), "w", encoding="utf-8").write(
+                    stats_caption({"topic": t, "sid": "anteprima"}, st))
+                n += 1
+    print(f"anteprime: {n}")
+    print("work=2" if n else "work=0")
+
+
 def api(path, params, token):
     data = urllib.parse.urlencode({**params, "access_token": token}).encode()
     req = urllib.request.Request(f"{GRAPH}/{path}", data=data)
@@ -657,4 +681,4 @@ def publish():
 
 
 if __name__ == "__main__":
-    {"plan": plan, "publish": publish}[sys.argv[1]]()
+    {"plan": plan, "publish": publish, "preview": preview}[sys.argv[1]]()
