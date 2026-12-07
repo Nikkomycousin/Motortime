@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-07-mclaren-valuta-ricorso-norris",
+      "title": "McLaren valuta il ricorso contro la penalità a Norris che ha dato il terzo posto alla Red Bull",
+      "summary": "A Woking si riflette se contestare la sanzione inflitta a Norris dopo la gara di Abu Dhabi, decisiva per il terzo posto tra i costruttori finito alla Red Bull. La decisione sul possibile appello è attesa nei prossimi giorni.",
+      "tag": "McLaren",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/f1/articles/grid-today-dec-7-mclaren-170000969.html",
+      "published": "2026-12-07T17:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-07-piloti-addio-monoposto-2026",
+      "title": "I piloti salutano senza rimpianti le monoposto 2026: «Non mi mancherà»",
+      "summary": "Chiusa la stagione, diversi piloti, Verstappen in testa, hanno espresso sollievo nel lasciarsi alle spalle le vetture del primo anno di regolamento. Le critiche riguardano soprattutto la gestione dell'energia e la guida poco istintiva.",
+      "tag": "Paddock",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html",
+      "published": "2026-12-07T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-06-paddock-stanco-chiude-2026",
       "title": "Paddock stanco ad Abu Dhabi: la F1 chiude il 2026 tra bilanci e riflessioni",
       "summary": "Dopo una stagione lunghissima e il primo anno delle nuove regole, ad Abu Dhabi squadre e piloti hanno archiviato il 2026 con un clima più riflessivo che festoso. Ora la pausa invernale, con lo sguardo già al 2027.",
@@ -1114,28 +1134,10 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/f1-results-brazilian-grand-prix-2026-fp3-interlagos",
       "published": "2026-11-07T15:35:00Z"
-    },
-    {
-      "id": "2026-11-07-penalita-motore-verstappen-leclerc-hamilton",
-      "title": "Interlagos, Verstappen, Pérez, Leclerc e Hamilton oltre il limite delle power unit",
-      "summary": "Il rapporto tecnico FIA segnala che i quattro hanno montato componenti oltre l'allocazione stagionale, con Verstappen e Pérez fuori quota su tre elementi. Le penalità in griglia saranno definite dopo le qualifiche.",
-      "tag": "Gare",
-      "source": "GPblog",
-      "url": "https://www.gpblog.com/en/breaking-news/verstappen-and-ferrari-pair-exceed-engine-limits-at-sao-paulo-gp",
-      "published": "2026-11-07T14:46:00Z"
-    },
-    {
-      "id": "2026-11-10-imola-scadenza-finale",
-      "title": "Scade oggi il termine per Imola: il finale in Medio Oriente resta in bilico",
-      "summary": "Il 10 novembre è l'ultima data utile per attivare Imola come gara sostitutiva il 6 dicembre, come confermato anche da Komatsu. Qatar e Abu Dhabi restano in calendario; se saltassero dopo oggi, la stagione potrebbe chiudersi a Las Vegas.",
-      "tag": "Calendario",
-      "source": "dpa / Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/reports-formula-one-tuesday-deadline-121834758.html",
-      "published": "2026-11-07T12:18:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-07T20:55:00Z",
+    "updated": "2026-12-07T22:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

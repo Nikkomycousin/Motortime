@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-07-gonzalez-trattativa-trackhouse",
+      "title": "Manu González conferma: trattativa avanzata con Trackhouse per la MotoGP",
+      "summary": "Il campione Moto2 ha ammesso i contatti con il team americano, che potrebbe cercare un pilota se Raúl Fernández passasse alla Ducati ufficiale. Per ora, precisa lo spagnolo, non c'è ancora nulla di firmato.",
+      "tag": "Mercato",
+      "source": "Moto.it",
+      "url": "https://www.moto.it/MotoGP/motogp-manu-gonzalez-trackhouse-trattativa-avanzata.html",
+      "published": "2026-12-07T10:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-06-ducati-fernandez-risarcimento-trackhouse",
       "title": "Ducati insiste per Raúl Fernández: si tratta un indennizzo con Trackhouse",
       "summary": "Nonostante il no iniziale di Trackhouse, la Ducati non rinuncia a Raúl Fernández come erede di Márquez e valuta un consistente risarcimento alla squadra americana per liberarlo. Resta comunque aperta la pista alternativa.",
@@ -630,7 +640,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-07T20:55:00Z",
+    "updated": "2026-12-07T22:50:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
