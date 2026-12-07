@@ -628,6 +628,84 @@ def result_story(key, fonts, tab, r=None, style=0):
             f'{_STORY_CSS[style]}</style></head><body>{body}</body></html>')
 
 
+STATS_TOPICS = ["h2h_quali", "numbers", "h2h_race", "gains", "quali_avg", "dnf"]
+STATS_TITLE = {
+    "h2h_quali": ("Testa a testa", "Chi batte il compagno in qualifica"),
+    "h2h_race": ("Testa a testa", "Chi arriva davanti al compagno in gara"),
+    "numbers": ("La stagione in numeri", "Vittorie, pole, podi e punti"),
+    "gains": ("Le rimonte", "Posizioni guadagnate dalla griglia all'arrivo"),
+    "quali_avg": ("Il sabato", "Posizione media in qualifica"),
+    "dnf": ("Le delusioni", "Gare senza arrivare al traguardo"),
+}
+
+STATS_CSS = """
+h1{font-size:64px!important;line-height:1!important}
+.sh{margin-top:22px;display:flex;flex-direction:column;gap:7px;position:relative}
+.hr{display:grid;grid-template-columns:1fr 150px 1fr;align-items:center;gap:4px 14px;background:#14161b;border-radius:12px;padding:7px 18px 10px;position:relative;overflow:hidden}
+.hr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--t)}
+.hr .na,.hr .nb{font-size:26px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hr .nb{text-align:right;color:#a3a6ad;font-weight:700}
+.hr .sc{font-family:JBM;font-weight:700;font-size:33px;text-align:center}
+.hr .sc i{font-style:normal;color:#6b6e75;font-weight:500;margin:0 6px}
+.hr .br{grid-column:1/4;height:7px;border-radius:4px;background:#2a2d33;overflow:hidden;display:flex}
+.hr .br b{display:block;height:100%;background:var(--t)}
+.st{margin-top:40px;position:relative;width:100%;border-collapse:collapse;font-size:32px}
+.st th{font-family:JBM;font-weight:700;font-size:22px;color:#8d9097;text-align:right;padding:0 0 14px;letter-spacing:.06em}
+.st th:first-child,.st td:first-child{text-align:left}
+.st td{padding:15px 0;border-top:2px solid #1c1e23;text-align:right;font-family:JBM;font-weight:700}
+.st td:first-child{font-family:Archivo,sans-serif;font-weight:800;display:flex;align-items:center;gap:16px}
+.st td:first-child i{width:8px;height:40px;border-radius:4px;background:var(--t);flex:none}
+.st td:first-child small{display:block;font-size:22px;color:#8d9097;font-weight:600}
+.st td.hl{color:var(--c)}
+.bars{margin-top:40px;display:flex;flex-direction:column;gap:16px;position:relative}
+.bw{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center}
+.bw .ps{font-family:JBM;font-weight:700;color:#8d9097;font-size:30px}
+.bw .bx{position:relative;height:74px;border-radius:12px;background:#14161b;overflow:hidden}
+.bw .bf{position:absolute;left:0;top:0;bottom:0;background:var(--t);opacity:.85}
+.bw .bt{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:30px;font-weight:800;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.bw .bt span{font-family:JBM}
+"""
+
+
+def stats_card(topic, st, fonts):
+    """Post di statistiche F1 della stagione."""
+    if not st or not st.get(topic):
+        return None
+    title, sub = STATS_TITLE[topic]
+    head = f'<div class="kicker"><b>{e(title)}</b> · F1 {e(st["season"])} · {e(st["rounds"])} gare</div><h1>{e(sub)}</h1>'
+    data = st[topic]
+    if topic in ("h2h_quali", "h2h_race"):
+        rows = "".join(
+            f'<div class="hr" style="--t:{p["color"]}"><span class="na">{e(p["a"])}</span>'
+            f'<span class="sc">{p["score"][0]}<i>–</i>{p["score"][1]}</span><span class="nb">{e(p["b"])}</span>'
+            f'<span class="br"><b style="width:{100 * p["score"][0] / max(1, sum(p["score"])):.0f}%"></b></span></div>'
+            for p in data[:11])
+        body = head + f'<div class="sh">{rows}</div>'
+    elif topic == "numbers":
+        rows = "".join(
+            f'<tr style="--t:{x["color"]}"><td><i></i><span>{e(x["name"])}<small>{e(x["team"])}</small></span></td>'
+            f'<td class="hl">{x["wins"]}</td><td>{x["poles"]}</td><td>{x["podiums"]}</td><td>{e(x["points"])}</td></tr>'
+            for x in data[:8])
+        body = head + f'<table class="st"><tr><th>PILOTA</th><th>VITTORIE</th><th>POLE</th><th>PODI</th><th>PUNTI</th></tr>{rows}</table>'
+    else:
+        if topic == "gains":
+            val, mx, fmt = (lambda x: x["gain"]), max(1, max(abs(x["gain"]) for x in data)), (lambda v: f"{v:+d}")
+        elif topic == "quali_avg":
+            worst = max(x["qavg"] for x in data)
+            val, mx, fmt = (lambda x: worst + 1 - x["qavg"]), worst, None
+        else:
+            val, mx, fmt = (lambda x: x["dnf"]), max(1, max(x["dnf"] for x in data)), (lambda v: str(v))
+        rows = "".join(
+            f'<div class="bw" style="--t:{x["color"]}"><span class="ps">{i}</span><div class="bx">'
+            f'<div class="bf" style="width:{max(12, 100 * max(0, val(x)) / mx):.0f}%"></div>'
+            f'<div class="bt">{e(x["name"])}<span>{e(fmt(val(x)) if fmt else str(x["qavg"]).replace(".", ","))}</span></div></div></div>'
+            for i, x in enumerate(data[:8], 1))
+        body = head + f'<div class="bars">{rows}</div>'
+    body = (f'<style>{STATS_CSS}</style>' + body + '<div style="flex:1"></div>'
+            f'<div class="foot"><span class="site">motortimeitalia.it</span><span class="tz">Dati: risultati ufficiali<br>stagione {e(st["season"])}</span></div>')
+    return page("f1", 1350, body, fonts, tag="Statistiche")
+
+
 def calendar_card(key, fonts):
     cal = load(key).get("calendar") or {}
     rounds = sorted([r for r in cal.get("rounds") or [] if r.get("date")], key=lambda r: r["date"])

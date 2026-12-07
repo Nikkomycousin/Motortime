@@ -25,6 +25,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import social_cards as sc  # noqa: E402
 import fast_results  # noqa: E402
+import f1_stats  # noqa: E402
 
 ROOT = sc.ROOT
 IG_USER = os.environ.get("IG_USER_ID", "17841480897571197")
@@ -57,6 +58,11 @@ ASK = {
     "race": ["Voto da 1 a 10 alla gara? 👇", "Chi è il vostro pilota del giorno? 👇", "Gara da ricordare o da dimenticare? 👇"],
     "news": ["Qual è la notizia più importante della settimana? 👇", "Quale notizia vi ha sorpreso di più? 👇"],
     "calendar": ["Quale gara aspettate di più? 👇", "Quale gara andrete a vedere dal vivo? 👇"],
+    "stats_h2h": ["Quale testa a testa vi ha sorpreso di più? 👇", "Chi doveva fare di più? Scrivetelo nei commenti 👇"],
+    "stats_numbers": ["Chi è stato il migliore della stagione? 👇", "Il vostro pilota dell'anno? 👇"],
+    "stats_gains": ["Chi merita il premio rimonta? 👇", "Il sorpasso più bello della stagione? 👇"],
+    "stats_quali_avg": ["Chi è il re del sabato? 👇", "Il giro secco più bello dell'anno? 👇"],
+    "stats_dnf": ["La stagione più sfortunata? 👇", "Colpa del pilota o della macchina? 👇"],
     "daynews": ["Cosa ne pensate? Scrivetelo nei commenti 👇", "Siete d'accordo? 👇", "Buona o cattiva notizia? 👇"],
 }
 
@@ -289,6 +295,67 @@ def day_news_items(now, state):
              "kind": "daynews", "key": x["key"], "news": x, "caption": cap}]
 
 
+def stats_items(now, state):
+    """Statistiche F1 della stagione (testa a testa, numeri, rimonte...).
+    Fuori stagione: martedì, giovedì e sabato sera, un argomento alla volta.
+    Durante la stagione: il martedì dopo ogni GP, un argomento a rotazione aggiornato."""
+    loc = now.astimezone(sc.ROME)
+    if not (18 <= loc.hour < 22):
+        return []
+    d = sc.load("f1")
+    ss = [sc.parse(s.get("start")) for s in (d.get("weekend") or {}).get("sessions") or []]
+    ss = [x for x in ss if x]
+    season = loc.year if loc.month >= 3 else loc.year - 1
+    near = any(now - timedelta(days=2) <= x <= now + timedelta(days=10) for x in ss)
+    done = [t for t in sc.STATS_TOPICS if f"stats:{season}:{t}" in state]
+    if not near and loc.weekday() in (1, 3, 5):  # fuori stagione
+        todo = [t for t in sc.STATS_TOPICS if t not in done]
+        if not todo:
+            return []
+        topic, sid = todo[0], f"stats:{season}:{todo[0]}"
+    elif loc.weekday() == 1:  # in stagione, martedì dopo il GP
+        last = max((x for x in ss if x <= now), default=None)
+        if not last or now - last > timedelta(days=3):
+            return []
+        topic = sc.STATS_TOPICS[(loc.isocalendar()[1]) % len(sc.STATS_TOPICS)]
+        sid = f"stats:{season}:{topic}:{loc:%Y%m%d}"
+    else:
+        return []
+    if sid in state:
+        return []
+    return [{"sid": sid, "ig": True, "name": f"stats-{topic.replace('_', '-')}-{loc:%Y%m%d}", "kind": "stats",
+             "key": "f1", "topic": topic, "season": season, "caption": ""}]
+
+
+def stats_caption(it, st):
+    t, season = it["topic"], st["season"]
+    if t in ("h2h_quali", "h2h_race"):
+        what = "in qualifica" if t == "h2h_quali" else "in gara"
+        lines = "\n".join(f"• {p['team']}: {p['a']} {p['score'][0]}-{p['score'][1]} {p['b']}" for p in st[t][:4])
+        top = (f"⚔️ Testa a testa {what}: chi ha battuto più volte il compagno di squadra nella F1 {season}?\n\n"
+               f"I duelli più netti:\n{lines}\n\n👉 Tutte le {len(st[t])} squadre nell'immagine")
+        q = "stats_h2h"
+    elif t == "numbers":
+        lines = "\n".join(f"• {x['name']}: {x['wins']} vittorie, {x['poles']} pole, {x['podiums']} podi" for x in st[t][:3])
+        top = f"📊 La F1 {season} in numeri: vittorie, pole, podi e punti dei protagonisti\n\n{lines}"
+        q = "stats_numbers"
+    elif t == "gains":
+        lines = "\n".join(f"• {x['name']}: {x['gain']:+d} posizioni" for x in st[t][:3])
+        top = f"🚀 Le rimonte della F1 {season}: chi ha guadagnato più posizioni dalla griglia al traguardo\n\n{lines}"
+        q = "stats_gains"
+    elif t == "quali_avg":
+        lines = "\n".join(f"• {x['name']}: {str(x['qavg']).replace('.', ',')}" for x in st[t][:3])
+        top = f"⏱️ Il sabato della F1 {season}: la posizione media in qualifica\n\n{lines}"
+        q = "stats_quali_avg"
+    else:
+        lines = "\n".join(f"• {x['name']}: {x['dnf']}" for x in st[t][:3])
+        top = f"💥 Le delusioni della F1 {season}: chi ha visto più spesso la bandiera a scacchi da fermo\n\nGare senza arrivare al traguardo:\n{lines}"
+        q = "stats_dnf"
+    return (top + f"\n\nDati ufficiali dopo {st['rounds']} gare.\n\n"
+            "📲 Classifiche, risultati e orari della F1: link in bio (motortimeitalia.it)"
+            "\n🔔 Orari e risultati anche su Telegram @motortimeitalia\n\n" + ask(q, it["sid"]) + "\n\n" + TAGS["f1"])
+
+
 def calendar_items(now, state):
     """Quando esce il calendario della nuova stagione: un post con tutte le gare (una volta sola)."""
     items = []
@@ -353,7 +420,7 @@ def plan():
     extra = sys.argv[sys.argv.index("--extra-reel") + 1] if "--extra-reel" in sys.argv else ""
     items = ((extra_reel_items(extra, state) if extra else [])
              + results_items(now, state) + day_items(now, state) + weekend_items(now, state)
-             + calendar_items(now, state) + news_items(now, state) + day_news_items(now, state))
+             + calendar_items(now, state) + news_items(now, state) + stats_items(now, state) + day_news_items(now, state))
     if first_run:  # al primo avvio non pubblica risultati vecchi
         for it in [i for i in items if i["kind"] == "results"]:
             state[it["sid"]] = now.isoformat()
@@ -388,6 +455,16 @@ def plan():
             pages[n] = sc.day_news_card(fonts, it["news"])
             pages[n + "-story"] = sc.day_news_card(fonts, it["news"], story=True)
             pages[n + "-reel"] = sc.day_news_card(fonts, it["news"], reel=True)
+        elif it["kind"] == "stats":
+            try:
+                st = f1_stats.season_stats(it["season"], sc.load("f1"))
+                if not st:
+                    continue  # dati non disponibili: si riprova al giro dopo
+                it["caption"] = stats_caption(it, st)
+                pages[n] = sc.stats_card(it["topic"], st, fonts)
+            except Exception as ex:  # un problema con le statistiche non deve fermare gli altri post
+                print(f"Statistiche non pubblicate: {ex}", file=sys.stderr)
+                continue
         elif it["kind"] == "calendar":
             pages[n] = sc.calendar_card(k, fonts)
         if not pages.get(n):
