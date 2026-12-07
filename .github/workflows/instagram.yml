@@ -64,6 +64,13 @@ jobs:
         with:
           name: anteprima
           path: build/anteprima
+      - name: Anteprima nel ramo "anteprima" (non tocca il sito)
+        if: steps.plan.outputs.work == '2'
+        run: |
+          cd build/anteprima
+          git init -q && git checkout -q -b anteprima && git add -A
+          git -c user.name="Motortime" -c user.email="motortime@users.noreply.github.com" commit -q -m "Anteprima grafiche"
+          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" anteprima
       - name: Carica le immagini
         if: steps.plan.outputs.work == '1'
         id: up
