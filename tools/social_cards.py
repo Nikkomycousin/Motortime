@@ -639,7 +639,7 @@ STATS_TITLE = {
 }
 
 STATS_CSS = """
-h1{font-size:64px!important;line-height:1!important}
+h1{font-size:54px!important;line-height:1.02!important;font-stretch:100%!important;margin-top:10px!important}
 .sh{margin-top:22px;display:flex;flex-direction:column;gap:7px;position:relative}
 .hr{display:grid;grid-template-columns:1fr 150px 1fr;align-items:center;gap:4px 14px;background:#14161b;border-radius:12px;padding:7px 18px 10px;position:relative;overflow:hidden}
 .hr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--t)}
