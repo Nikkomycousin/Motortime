@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-08-mclaren-diritto-revisione-norris",
+      "title": "McLaren chiede alla FIA la revisione della penalità a Norris di Abu Dhabi",
+      "summary": "Il team di Woking ha presentato un'istanza di diritto di revisione contro la sanzione a Norris, che gli è costata il terzo posto nel Mondiale costruttori a favore della Red Bull. Ora gli steward dovranno valutare se ci sono elementi nuovi e rilevanti.",
+      "tag": "McLaren",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/08/mclaren-submits-petition-to-review-norris-penalty-in-abu-dhabi",
+      "published": "2026-12-08T18:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-08-f1-the-show-milano-2027",
       "title": "La F1 presenterà la stagione 2027 a Milano con tutti i 22 piloti sul palco",
       "summary": "Dopo Londra, l'evento di lancio della nuova stagione si sposta a Milano il 18 febbraio 2027. I biglietti saranno in vendita dal 10 dicembre.",
@@ -18,7 +28,7 @@
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/f1/articles/grid-today-dec-7-mclaren-170000969.html",
       "published": "2026-12-07T17:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-07-piloti-addio-monoposto-2026",
@@ -1126,19 +1136,10 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/f1/news/1109818/1/lando-norris-takes-pole-heavily-delayed-wet-brazil-gp-qualifying",
       "published": "2026-11-07T20:30:00Z"
-    },
-    {
-      "id": "2026-11-07-qualifiche-pioggia-bandiera-rossa",
-      "title": "Interlagos, diluvio sulle qualifiche: bandiera rossa e ripartenza dopo 83 minuti",
-      "summary": "Un violento temporale ha costretto la direzione gara a esporre la bandiera rossa a pochi minuti dall'inizio della Q1, con acqua stagnante in pista e un'allerta meteo per il pubblico. Dopo l'ispezione della safety car la sessione è ripresa alle 16:26 locali (20:26 italiane).",
-      "tag": "Gare",
-      "source": "GPblog",
-      "url": "https://www.gpblog.com/en/breaking-news/positive-update-raises-hopes-of-qualifying-restart-as-new-start-time-emerges",
-      "published": "2026-11-07T19:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-08T18:55:00Z",
+    "updated": "2026-12-08T20:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
