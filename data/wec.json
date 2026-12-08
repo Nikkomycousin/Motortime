@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-08-wec-entry-list-2027",
+      "title": "WEC 2027, ecco i 35 iscritti: Ford e McLaren entrano in Hypercar",
+      "summary": "La lista ufficiale conferma 17 Hypercar anche senza Peugeot e Alpine, sostituite dai debutti di Ford e McLaren. Il resto della griglia è composto dalle LMGT3.",
+      "tag": "Mondiale",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/08/ford-mclaren-headline-final-2027-wec-entry-list",
+      "published": "2026-12-08T14:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-04-ferrari-499-p2",
       "title": "Ferrari prepara la 499 P2: la nuova evoluzione della Hypercar arriva nel 2027",
       "summary": "Maranello è pronta a introdurre una versione aggiornata della sua Hypercar per la stagione 2027 del Mondiale Endurance.",
@@ -335,7 +345,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-08T13:50:00Z",
+    "updated": "2026-12-08T18:55:00Z",
     "nextGp": {
       "name": "Qatar 1812 km",
       "circuit": "Lusail",

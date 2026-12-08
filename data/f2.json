@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-08-tsuboi-prema-f2-2027",
+      "title": "Sho Tsuboi passa in Formula 2 con Prema per il 2027",
+      "summary": "Il campione giapponese della Super GT e della Super Formula approda in F2 a oltre trent'anni, più anziano di gran parte dei piloti di F1.",
+      "tag": "Mercato",
+      "source": "RaceFans",
+      "url": "https://www.racefans.net/2026/12/08/formula-2s-newest-driver-is-older-than-most-formula-1-racers/",
+      "published": "2026-12-08T10:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-08-leon-rodin-f2-2027",
+      "title": "León cambia squadra: la seconda stagione in F2 sarà con Rodin",
+      "summary": "Il messicano lascia il team con cui ha debuttato e correrà il campionato 2027 con Rodin Motorsport.",
+      "tag": "Mercato",
+      "source": "Formula Scout",
+      "url": "https://formulascout.com/leon-moves-to-rodin-motorsport-for-second-formula-2-season-in-2027/141555",
+      "published": "2026-12-08T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-06-ugochukwu-squalificato-yas-marina",
       "title": "Yas Marina, Ugochukwu squalificato: la Feature Race va al campione Dunne",
       "summary": "Le verifiche dopo la gara hanno trovato le paratie dell'ala anteriore della Van Amersfoort di Ugochukwu sotto l'altezza minima: niente prima vittoria per l'americano. Dunne festeggia il titolo anche con il successo, davanti a Beganovic e Bennett.",
@@ -272,7 +292,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-08T13:50:00Z",
+    "updated": "2026-12-08T18:55:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",

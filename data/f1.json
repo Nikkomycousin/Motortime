@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-08-f1-the-show-milano-2027",
+      "title": "La F1 presenterà la stagione 2027 a Milano con tutti i 22 piloti sul palco",
+      "summary": "Dopo Londra, l'evento di lancio della nuova stagione si sposta a Milano il 18 febbraio 2027. I biglietti saranno in vendita dal 10 dicembre.",
+      "tag": "Calendario",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/f1-live-milan-2027-how-to-buy-tickets-prices",
+      "published": "2026-12-08T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-07-mclaren-valuta-ricorso-norris",
       "title": "McLaren valuta il ricorso contro la penalità a Norris che ha dato il terzo posto alla Red Bull",
       "summary": "A Woking si riflette se contestare la sanzione inflitta a Norris dopo la gara di Abu Dhabi, decisiva per il terzo posto tra i costruttori finito alla Red Bull. La decisione sul possibile appello è attesa nei prossimi giorni.",
@@ -1125,19 +1135,10 @@
       "source": "GPblog",
       "url": "https://www.gpblog.com/en/breaking-news/positive-update-raises-hopes-of-qualifying-restart-as-new-start-time-emerges",
       "published": "2026-11-07T19:30:00Z"
-    },
-    {
-      "id": "2026-11-07-libere3-verstappen-interlagos",
-      "title": "Interlagos, Verstappen il più rapido nelle libere 3 davanti ad Antonelli",
-      "summary": "Nell'ultima sessione di prove l'olandese della Red Bull ha girato in 1:11.622, appena 25 millesimi meglio di Antonelli, con Norris e Russell a seguire. Pomeriggio complicato per Hamilton, fermato da vibrazioni al motore e fumo in abitacolo.",
-      "tag": "Gare",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/f1-results-brazilian-grand-prix-2026-fp3-interlagos",
-      "published": "2026-11-07T15:35:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-08T13:50:00Z",
+    "updated": "2026-12-08T18:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
