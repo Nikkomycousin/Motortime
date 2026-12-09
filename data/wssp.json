@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-07-entry-list-2027",
+      "title": "Pubblicati gli iscritti 2027 di Supersport e Sportbike",
+      "summary": "Insieme a quelle della Superbike sono uscite le liste ufficiali dei piloti permanenti di WorldSSP e WorldSPB per il 2027. Il paddock si prepara a una stagione di forti cambiamenti regolamentari.",
+      "tag": "Mondiale",
+      "source": "FIM",
+      "url": "https://www.fim-moto.com/en/news/news-detail/article/2027-entry-lists-revealed-as-worldsbk-prepares-for-a-new-era",
+      "published": "2026-12-07T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-09-arenas-superbike-go-eleven",
       "title": "Il campione Arenas lascia la Supersport: nel 2027 correrà in Superbike con Go Eleven",
       "summary": "Il pilota spagnolo, iridato 2026 con la Yamaha del team AS Blu Cru, salirà di categoria in sella a una Ducati Panigale V4 del team Pata Go Eleven, al fianco di Lorenzo Baldassarri. Il debutto è atteso nei test di Valencia di dicembre.",
@@ -42,7 +52,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-08T23:50:00Z",
+    "updated": "2026-12-09T08:00:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",

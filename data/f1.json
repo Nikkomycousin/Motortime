@@ -11,6 +11,16 @@
       "top": true
     },
     {
+      "id": "2026-12-08-test-abu-dhabi-hadjar",
+      "title": "Test di Abu Dhabi: Hadjar il più veloce, Ferrari frenata da un guasto al motore",
+      "summary": "Nell'ultima giornata di prove della stagione a Yas Marina la Red Bull di Hadjar ha segnato il miglior tempo. La Ferrari ha chiuso in salita a causa di un problema alla power unit, mentre si sono messi in luce i giovani piloti italiani.",
+      "tag": "Paddock",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/formula-1/2026/12/08/f1-oggi-test-abu-dhabi-2026",
+      "published": "2026-12-08T17:30:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-f1-the-show-milano-2027",
       "title": "La F1 presenterà la stagione 2027 a Milano con tutti i 22 piloti sul palco",
       "summary": "Dopo Londra, l'evento di lancio della nuova stagione si sposta a Milano il 18 febbraio 2027. I biglietti saranno in vendita dal 10 dicembre.",
@@ -1127,19 +1137,10 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-qualifying-report",
       "published": "2026-11-07T20:35:00Z"
-    },
-    {
-      "id": "2026-11-07-norris-pole-interlagos",
-      "title": "Interlagos, Norris in pole nel caos della pioggia davanti a Russell",
-      "summary": "Il pilota McLaren ha domato la pista bagnata in Q3 rifilando 0,204 secondi a Russell. Per Norris è la terza pole del 2026; Antonelli completa il podio virtuale delle qualifiche.",
-      "tag": "Gare",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/news/1109818/1/lando-norris-takes-pole-heavily-delayed-wet-brazil-gp-qualifying",
-      "published": "2026-11-07T20:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-08T23:50:00Z",
+    "updated": "2026-12-09T08:00:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-07-entry-list-2027",
+      "title": "Svelata la entry list WorldSBK 2027, con i nuovi numeri degli ex MotoGP",
+      "summary": "Il campionato ha pubblicato gli elenchi ufficiali degli iscritti per la stagione 2027, la prima del nuovo regolamento tecnico. Tra le novità i numeri di gara scelti dai piloti in arrivo dalla MotoGP.",
+      "tag": "Mondiale",
+      "source": "WorldSBK",
+      "url": "https://www.worldsbk.com/en/news/2026/12/07/revealed-the-2027-worldsbk-entry-list/1269554",
+      "published": "2026-12-07T12:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-11-bautista-futuro-2027",
       "title": "Bautista senza sella nel 2027: il futuro dello spagnolo resta aperto",
       "summary": "Con la griglia Superbike 2027 ormai completa, il due volte campione è rimasto fuori. Lo spagnolo non ha ancora deciso cosa farà la prossima stagione.",
@@ -72,7 +82,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-08T23:50:00Z",
+    "updated": "2026-12-09T08:00:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
