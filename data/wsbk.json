@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-08-test-valencia-debutto-miller-morbidelli-binder",
+      "title": "Test di Valencia: Miller, Morbidelli, Binder e Arenas al debutto in Superbike",
+      "summary": "La Superbike torna in pista a Valencia per due giorni di test con le moto 2027. Occhi puntati sugli ex MotoGP Miller, Morbidelli e Binder e sull'esordiente Arenas, alla prima uscita nel campionato.",
+      "tag": "Mondiale",
+      "source": "worldsbk.com",
+      "url": "https://www.worldsbk.com/en/news/2026/12/08/preview-miller-morbidelli-binder-and-arenas-set-for-first-glimpse-of-worldsbk-at-valencia-test/1269621",
+      "published": "2026-12-08T16:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-08-incendio-camion-advocates-bridewell",
+      "title": "Incendio nel camion di Advocates Racing: distrutta la Ducati di Bridewell",
+      "summary": "Alla vigilia dei test di Valencia un incendio ha devastato il mezzo del team Superbike Advocates Racing. Nel rogo è andata perduta la Ducati di Tommy Bridewell, con danni economici pesanti per la squadra.",
+      "tag": "Team",
+      "source": "corsedimoto.com",
+      "url": "https://www.corsedimoto.com/superbike/superbike-advocates-incendio-devasta-camion-team-distrutta-ducati-bridewell",
+      "published": "2026-12-08T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-07-entry-list-2027",
       "title": "Svelata la entry list WorldSBK 2027, con i nuovi numeri degli ex MotoGP",
       "summary": "Il campionato ha pubblicato gli elenchi ufficiali degli iscritti per la stagione 2027, la prima del nuovo regolamento tecnico. Tra le novità i numeri di gara scelti dai piloti in arrivo dalla MotoGP.",
@@ -82,7 +102,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-09T08:00:00Z",
+    "updated": "2026-12-09T10:50:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
