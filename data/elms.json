@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-04-elms-2027-record-iscritti",
+      "title": "ELMS 2027 da record: 48 vetture iscritte, Signatech torna in LMP2",
+      "summary": "La European Le Mans Series ha annunciato un elenco iscritti 2027 da 48 auto, il più numeroso della sua storia. Tra le novità il ritorno di Signatech in LMP2, in vista di un futuro progetto Hypercar.",
+      "tag": "Campionato",
+      "source": "Sportscar365",
+      "url": "https://sportscar365.com/lemans/elms/signatech-among-record-48-strong-entry-for-2027",
+      "published": "2026-12-04T12:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-10-12-trulli-campione-pro-am",
       "title": "Enzo Trulli campione LMP2 Pro-Am con Algarve Pro Racing",
       "summary": "L'italiano, insieme a Michael Jensen e Malthe Jakobsen, ha vinto la gara di Portimão e il titolo Pro-Am con la Oreca #20, approfittando del problema tecnico che ha frenato la AF Corse #83, leader alla vigilia. I campioni sono stati premiati alla serata di fine stagione.",
@@ -32,7 +42,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-09T13:55:00Z",
+    "updated": "2026-12-09T18:55:00Z",
     "nextGp": {
       "name": "4 Ore di Barcellona",
       "circuit": "Circuit de Barcelona-Catalunya",

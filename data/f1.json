@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-09-fia-udienza-mclaren-norris",
+      "title": "Caso Norris, la FIA esaminerà venerdì la richiesta di revisione McLaren",
+      "summary": "La FIA ha fissato per venerdì 11 dicembre l'udienza sulla richiesta della McLaren di rivedere la penalità di cinque secondi inflitta a Norris ad Abu Dhabi. In palio c'è il terzo posto nel Mondiale costruttori, passato alla Red Bull, e un consistente premio economico.",
+      "tag": "McLaren",
+      "source": "RaceFans",
+      "url": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/",
+      "published": "2026-12-09T15:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-08-mclaren-diritto-revisione-norris",
       "title": "McLaren chiede alla FIA la revisione della penalità a Norris di Abu Dhabi",
       "summary": "Il team di Woking ha presentato un'istanza di diritto di revisione contro la sanzione a Norris, che gli è costata il terzo posto nel Mondiale costruttori a favore della Red Bull. Ora gli steward dovranno valutare se ci sono elementi nuovi e rilevanti.",
@@ -1128,19 +1138,10 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/brazilian-grand-prix-2026-penalty-fia",
       "published": "2026-11-07T20:40:00Z"
-    },
-    {
-      "id": "2026-11-07-alonso-q3-aston",
-      "title": "Alonso porta l'Aston Martin in Q3 per la prima volta nel 2026",
-      "summary": "Sul bagnato lo spagnolo ha centrato la prima Q3 stagionale della squadra, chiudendo nono. In Q2 sono usciti invece Hamilton e Piastri, con Câmara finito contro il muro al debutto.",
-      "tag": "Team",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-qualifying-report",
-      "published": "2026-11-07T20:35:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-09T13:55:00Z",
+    "updated": "2026-12-09T18:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
