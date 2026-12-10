@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-10-orari-gare-f1-2027",
+      "title": "Ufficiali gli orari delle gare 2027: in Bahrain si parte alle 16, Monza alle 15",
+      "summary": "La Formula 1 ha comunicato gli orari di partenza di tutti i 24 Gran Premi del 2027. L'apertura in Bahrain scatterà alle 16 italiane, mentre Las Vegas resterà l'unica gara del sabato sera, che in Italia si vedrà all'alba della domenica.",
+      "tag": "Calendario",
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+      "published": "2026-12-10T08:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-09-fia-udienza-mclaren-norris",
       "title": "Caso Norris, la FIA esaminerà venerdì la richiesta di revisione McLaren",
       "summary": "La FIA ha fissato per venerdì 11 dicembre l'udienza sulla richiesta della McLaren di rivedere la penalità di cinque secondi inflitta a Norris ad Abu Dhabi. In palio c'è il terzo posto nel Mondiale costruttori, passato alla Red Bull, e un consistente premio economico.",
@@ -1129,24 +1139,14 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-race-report",
       "published": "2026-11-08T18:45:00Z"
-    },
-    {
-      "id": "2026-11-07-griglia-brasile-penalita",
-      "title": "Griglia del Brasile rivoluzionata: Antonelli in prima fila, Leclerc e Hamilton indietro",
-      "summary": "Russell scala di cinque posizioni per il motore e cede la prima fila al compagno. Leclerc perde dieci posti, mentre Hamilton (cambio completo di power unit), Verstappen e Pérez partiranno dal fondo.",
-      "tag": "Ferrari",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/brazilian-grand-prix-2026-penalty-fia",
-      "published": "2026-11-07T20:40:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-10T07:50:00Z",
+    "updated": "2026-12-10T10:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
-      "date": "2027-03-13T23:00:00Z",
-      "dateOnly": true,
+      "date": "2027-03-14T15:00:00Z",
       "label": "Gara",
       "note": "Prima gara del Mondiale 2027"
     }
