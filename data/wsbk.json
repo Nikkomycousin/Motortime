@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-10-bmw-direttore-tecnico",
+      "title": "BMW perde il direttore tecnico, ma la moto 2027 convince nei test di Valencia",
+      "summary": "In casa BMW cambia la guida tecnica del progetto Superbike, ma le prime indicazioni della moto 2027 raccolte nei test di Valencia sono incoraggianti.",
+      "tag": "Team",
+      "source": "Corsedimoto",
+      "url": "https://www.corsedimoto.com/superbike/superbike-bmw-perde-direttore-tecnico-moto-2027-test-valencia",
+      "published": "2026-12-10T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-test-valencia-debutto-miller-morbidelli-binder",
       "title": "Test di Valencia: Miller, Morbidelli, Binder e Arenas al debutto in Superbike",
       "summary": "La Superbike torna in pista a Valencia per due giorni di test con le moto 2027. Occhi puntati sugli ex MotoGP Miller, Morbidelli e Binder e sull'esordiente Arenas, alla prima uscita nel campionato.",
@@ -102,7 +112,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-10T22:55:00Z",
+    "updated": "2026-12-10T23:55:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
