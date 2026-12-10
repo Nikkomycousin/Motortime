@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-10-ducati-5-milioni-raul-fernandez",
+      "title": "Ducati pronta a versare 5 milioni a Trackhouse per liberare Raúl Fernández",
+      "summary": "Per sostituire Márquez la Ducati sarebbe disposta a pagare circa cinque milioni di euro all'Aprilia-Trackhouse per rilevare il contratto di Raúl Fernández. La trattativa sembra ora più vicina a una conclusione.",
+      "tag": "Mercato",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/09/motogp/ducati-eur5-million-to-trackhouse-aprilia-to-buy-out-raul-fernandezs-contract.html",
+      "published": "2026-12-09T12:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-07-gonzalez-trattativa-trackhouse",
       "title": "Manu González conferma: trattativa avanzata con Trackhouse per la MotoGP",
       "summary": "Il campione Moto2 ha ammesso i contatti con il team americano, che potrebbe cercare un pilota se Raúl Fernández passasse alla Ducati ufficiale. Per ora, precisa lo spagnolo, non c'è ancora nulla di firmato.",
@@ -640,7 +650,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-10T20:55:00Z",
+    "updated": "2026-12-10T22:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
