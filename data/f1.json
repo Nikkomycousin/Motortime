@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-11-perez-ritiro-2029",
+      "title": "Pérez fissa la data del ritiro: il contratto Cadillac sarà l'ultimo",
+      "summary": "Il messicano ha spiegato che l'accordo con Cadillac, in scadenza a fine 2029, chiuderà la sua carriera in Formula 1. Ha aggiunto che ogni stagione oggi pesa molto più di un tempo.",
+      "tag": "Paddock",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract",
+      "published": "2026-12-11T08:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-10-v8-approvati-2030",
+      "title": "Via libera della FIA: dal 2030 la F1 torna ai motori V8",
+      "summary": "Il Consiglio Mondiale del Motorsport ha approvato il quadro dei nuovi motori V8 per il 2030, con una componente ibrida ridotta. I regolamenti tecnici di power unit e telaio saranno definiti nel corso del 2027.",
+      "tag": "Mondiale",
+      "source": "beIN Sports",
+      "url": "https://www.beinsports.com/en-us/motorsports/motorsports-formula-1/articles/fia-confirms-return-of-v8-engines-to-formula-1-in-2030-and-creates-superlicence-for-wrc-2026-12-10",
+      "published": "2026-12-10T17:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-10-orari-gare-f1-2027",
       "title": "Ufficiali gli orari delle gare 2027: in Bahrain si parte alle 16, Monza alle 15",
       "summary": "La Formula 1 ha comunicato gli orari di partenza di tutti i 24 Gran Premi del 2027. L'apertura in Bahrain scatterà alle 16 italiane, mentre Las Vegas resterà l'unica gara del sabato sera, che in Italia si vedrà all'alba della domenica.",
@@ -1121,28 +1141,10 @@
       "source": "RaceFans",
       "url": "https://www.racefans.net/2026/11/08/2026-brazilian-grand-prix-race-result-and-championship-points/",
       "published": "2026-11-08T18:50:00Z"
-    },
-    {
-      "id": "2026-11-08-verstappen-rimonta-brasile",
-      "title": "Verstappen dal fondo al secondo posto, Hadjar completa il podio Red Bull",
-      "summary": "Partito in coda per la penalità sulla power unit, l'olandese risale fino alla seconda piazza; nel corso della gara Red Bull ha scambiato le posizioni dei suoi piloti.",
-      "tag": "Red Bull",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/f1-results-sao-paulo-grand-prix-2026-race-brazil",
-      "published": "2026-11-08T18:48:00Z"
-    },
-    {
-      "id": "2026-11-08-norris-vince-interlagos",
-      "title": "Norris domina sotto la pioggia di Interlagos e vince il GP del Brasile",
-      "summary": "Il pilota McLaren, partito dalla pole, approfitta del testacoda di Antonelli al giro 16 e controlla la gara fino al traguardo con quasi 15 secondi di margine.",
-      "tag": "Gare",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-race-report",
-      "published": "2026-11-08T18:45:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-11T07:55:00Z",
+    "updated": "2026-12-11T10:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

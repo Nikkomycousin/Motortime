@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-07-manthey-endurance-cup-2027",
+      "title": "Manthey torna in IMSA per la Michelin Endurance Cup 2027",
+      "summary": "La squadra tedesca della Porsche disputerà di nuovo le gare lunghe del campionato americano nel 2027, a partire dalla 24 Ore di Daytona.",
+      "tag": "Porsche",
+      "source": "IMSA",
+      "url": "https://www.imsa.com/news/2026/december/07/manthey-back-for-2027-imsa-michelin-endurance-cup",
+      "published": "2026-12-07T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-verstappen-rolex-24-2027",
       "title": "Verstappen debutterà alla 24 Ore di Daytona 2027",
       "summary": "Il pilota della Red Bull ha confermato la sua prima partecipazione alla Rolex 24, gara d'apertura della stagione IMSA a fine gennaio.",
@@ -82,7 +92,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-11T07:55:00Z",
+    "updated": "2026-12-11T10:55:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
