@@ -292,7 +292,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-11T10:55:00Z",
+    "updated": "2026-12-11T13:55:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -313,7 +313,7 @@
   "results": {
     "gp": "Yas Marina (Abu Dhabi)",
     "round": 14,
-    "updated": "2026-12-07T20:55:00Z",
+    "updated": "2026-12-11T13:55:00Z",
     "summary": "Alex Dunne è il campione di Formula 2 2026, primo irlandese a riuscirci, e chiude anche con la vittoria nella Feature Race: Ugo Ugochukwu (Van Amersfoort), primo sotto la bandiera a scacchi, è stato squalificato nelle verifiche tecniche perché le paratie dell'ala anteriore erano più basse del minimo consentito. Dunne, che aveva perso il successo in pista per 5 secondi di penalità, sale così al primo posto davanti a Beganovic e a Bennett, risalito dal 15° posto. Nikola Tsolov è uscito di scena dopo un contatto con Mari Boya; gara interrotta con bandiera rossa al giro 7 per recuperare la vettura di Taponen. Campos Racing conquista il primo titolo a squadre.",
     "tabs": [
       {
@@ -374,7 +374,7 @@
           {
             "pos": "8",
             "name": "Sebastián Montoya",
-            "team": "Prema Racing",
+            "team": "DAMS Lucas Oil",
             "gap": "—",
             "points": 4
           },
@@ -387,12 +387,60 @@
             "note": "Pole position (+2)"
           },
           {
-            "pos": "SQ",
-            "name": "Ugo Ugochukwu",
+            "pos": "10",
+            "name": "Rafael Villagómez",
             "team": "Van Amersfoort Racing",
-            "gap": "Squalificato",
-            "points": 0,
-            "note": "Primo al traguardo; squalificato per le paratie dell'ala anteriore sotto l'altezza minima"
+            "gap": "—",
+            "points": 1
+          },
+          {
+            "pos": "11",
+            "name": "Martinius Stenshorne",
+            "team": "Rodin Motorsport",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "12",
+            "name": "Joshua Dürksen",
+            "team": "Invicta Racing",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "13",
+            "name": "Gabriele Minì",
+            "team": "MP Motorsport",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "14",
+            "name": "Nicola Lacorte",
+            "team": "Prema Racing",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "15",
+            "name": "Emerson Fittipaldi Jr.",
+            "team": "AIX Racing",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "16",
+            "name": "Nico Pino",
+            "team": "AIX Racing",
+            "gap": "—",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Roman Bilinski",
+            "team": "Hitech",
+            "gap": "—",
+            "points": 0
           },
           {
             "pos": "RIT",
@@ -416,6 +464,22 @@
             "gap": "Ritirato",
             "points": 0,
             "note": "Bandiera rossa al giro 7 per il recupero della vettura"
+          },
+          {
+            "pos": "RIT",
+            "name": "Mari Boya",
+            "team": "Prema Racing",
+            "gap": "Ritirato",
+            "points": 0,
+            "note": "Contatto con Tsolov al primo giro"
+          },
+          {
+            "pos": "SQ",
+            "name": "Ugo Ugochukwu",
+            "team": "Van Amersfoort Racing",
+            "gap": "Squalificato",
+            "points": 0,
+            "note": "Primo al traguardo; squalificato per le paratie dell'ala anteriore sotto l'altezza minima"
           }
         ]
       },
@@ -481,6 +545,104 @@
             "team": "MP Motorsport",
             "gap": "",
             "points": 1
+          },
+          {
+            "pos": "9",
+            "name": "Laurens van Hoepen",
+            "team": "Trident",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "10",
+            "name": "Mari Boya",
+            "team": "Prema Racing",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "11",
+            "name": "Ritomo Miyata",
+            "team": "Hitech",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "12",
+            "name": "Roman Bilinski",
+            "team": "Hitech",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "13",
+            "name": "Sebastián Montoya",
+            "team": "DAMS Lucas Oil",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "14",
+            "name": "Martinius Stenshorne",
+            "team": "Rodin Motorsport",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "15",
+            "name": "Tuukka Taponen",
+            "team": "ART Grand Prix",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "16",
+            "name": "Emerson Fittipaldi Jr.",
+            "team": "AIX Racing",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "17",
+            "name": "Nicola Lacorte",
+            "team": "Prema Racing",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "18",
+            "name": "Tasanapol Inthraphuvasak",
+            "team": "ART Grand Prix",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "19",
+            "name": "John Bennett",
+            "team": "Trident",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "20",
+            "name": "Rafael Villagómez",
+            "team": "Van Amersfoort Racing",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "21",
+            "name": "Nico Pino",
+            "team": "AIX Racing",
+            "gap": "",
+            "points": 0
+          },
+          {
+            "pos": "RIT",
+            "name": "Ugo Ugochukwu",
+            "team": "Van Amersfoort Racing",
+            "gap": "Ritirato",
+            "points": 0
           }
         ]
       },
