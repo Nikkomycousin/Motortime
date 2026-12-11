@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-11-norris-revisione-verdetto-sabato",
+      "title": "Revisione Norris: udienza conclusa, il verdetto della FIA arriverà sabato",
+      "summary": "Gli steward hanno ascoltato la McLaren sulla penalità inflitta a Norris ad Abu Dhabi e si sono presi tempo per valutare i nuovi elementi. La decisione, che può riassegnare il terzo posto costruttori conteso con la Red Bull, è attesa per il 12 dicembre.",
+      "tag": "McLaren",
+      "source": "F1 in Generale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/norris-appeal-verdict-fia-mclaren-lando-abu-dhabi",
+      "published": "2026-12-11T17:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-11-perez-ritiro-2029",
       "title": "Pérez fissa la data del ritiro: il contratto Cadillac sarà l'ultimo",
       "summary": "Il messicano ha spiegato che l'accordo con Cadillac, in scadenza a fine 2029, chiuderà la sua carriera in Formula 1. Ha aggiunto che ogni stagione oggi pesa molto più di un tempo.",
@@ -1132,19 +1142,10 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-race-report",
       "published": "2026-11-08T18:52:00Z"
-    },
-    {
-      "id": "2026-11-08-mercedes-campione-costruttori",
-      "title": "Mercedes campione del mondo costruttori con tre gare d'anticipo",
-      "summary": "Nonostante i testacoda di Antonelli e Russell, la squadra di Brackley chiude quarta e quinta e mette al sicuro il titolo: il vantaggio su Ferrari non è più colmabile.",
-      "tag": "Mercedes",
-      "source": "RaceFans",
-      "url": "https://www.racefans.net/2026/11/08/2026-brazilian-grand-prix-race-result-and-championship-points/",
-      "published": "2026-11-08T18:50:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-11T13:55:00Z",
+    "updated": "2026-12-11T18:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
