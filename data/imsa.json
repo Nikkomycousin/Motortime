@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-11-test-daytona-bmw-porsche",
+      "title": "Test di Daytona: BMW e Porsche Penske davanti nelle ultime sessioni",
+      "summary": "Due giorni di prove a Daytona in vista della 24 Ore, con condizioni variabili il primo giorno. Cadillac ha monopolizzato la seconda sessione, mentre BMW e Porsche Penske hanno firmato i migliori tempi delle sessioni conclusive.",
+      "tag": "Gare",
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/11/bmw-porsche-penske-top-final-imsa-test-sessions-at-daytona",
+      "published": "2026-12-11T23:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-nbc-copertura-imsa-2027",
       "title": "NBC Sports svela la copertura TV dell'IMSA 2027 su tre canali",
       "summary": "Le gare della prossima stagione saranno distribuite tra NBC, Peacock e NBCSN, con la 24 Ore di Daytona trasmessa in modo integrale negli Stati Uniti.",
@@ -92,7 +102,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-12T20:55:00Z",
+    "updated": "2026-12-12T22:55:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
