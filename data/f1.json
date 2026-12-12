@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-12-fia-respinge-revisione-norris",
+      "title": "La FIA respinge la revisione McLaren: resta la penalità a Norris di Abu Dhabi",
+      "summary": "Gli steward hanno giudicato insufficienti i nuovi elementi portati dalla McLaren, a partire dal video, e la sanzione inflitta a Norris resta valida. Nessun cambiamento nella classifica Costruttori: la Red Bull conserva il terzo posto.",
+      "tag": "McLaren",
+      "source": "F1i",
+      "url": "https://f1i.com/news/522682-fia-rejects-mclarens-right-of-review-request-for-norris-penalty.html",
+      "published": "2026-12-12T09:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-11-norris-revisione-verdetto-sabato",
       "title": "Revisione Norris: udienza conclusa, il verdetto della FIA arriverà sabato",
       "summary": "Gli steward hanno ascoltato la McLaren sulla penalità inflitta a Norris ad Abu Dhabi e si sono presi tempo per valutare i nuovi elementi. La decisione, che può riassegnare il terzo posto costruttori conteso con la Red Bull, è attesa per il 12 dicembre.",
@@ -8,7 +18,7 @@
       "source": "F1 in Generale",
       "url": "https://f1ingenerale.com/en/formula-1-news/norris-appeal-verdict-fia-mclaren-lando-abu-dhabi",
       "published": "2026-12-11T17:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-11-perez-ritiro-2029",
@@ -1133,19 +1143,10 @@
       "source": "PaddockNews24",
       "url": "https://paddocknews24.com/news-f1-notizie/f1-vasseur-fa-chiarezza-individuate-le-cause-delle-difficolta-ferrari-in-brasile",
       "published": "2026-11-08T20:30:00Z"
-    },
-    {
-      "id": "2026-11-08-ferrari-brasile-delusione",
-      "title": "Ferrari senza acuti in Brasile: Leclerc settimo, Hamilton nono doppiato",
-      "summary": "Hamilton, scattato dal fondo, ha dovuto restituire una posizione a Bearman e nel finale è finito in testacoda tentando le slick sul bagnato; Leclerc non è andato oltre la settima piazza.",
-      "tag": "Ferrari",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/2026-brazilian-grand-prix-race-report",
-      "published": "2026-11-08T18:52:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-12T07:55:00Z",
+    "updated": "2026-12-12T10:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
