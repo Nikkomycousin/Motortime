@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "2026-12-11-raul-fernandez-instagram-trackhouse",
+      "title": "Raúl Fernández toglie Trackhouse dal profilo social: indizio verso la Ducati",
+      "summary": "Lo spagnolo ha rimosso ogni riferimento a Trackhouse dalla sua biografia su Instagram, un segnale che alimenta le voci sul passaggio al team ufficiale Ducati al posto di Márquez.",
+      "tag": "Mercato",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/11/motogp/raul-fernandez-removes-trackhouse-from-his-instagram-bio-only-the-ducati-announcement-remains.html",
+      "published": "2026-12-11T15:00:00Z"
+    },
+    {
       "id": "2026-12-10-ducati-5-milioni-raul-fernandez",
       "title": "Ducati pronta a versare 5 milioni a Trackhouse per liberare Raúl Fernández",
       "summary": "Per sostituire Márquez la Ducati sarebbe disposta a pagare circa cinque milioni di euro all'Aprilia-Trackhouse per rilevare il contratto di Raúl Fernández. La trattativa sembra ora più vicina a una conclusione.",
@@ -650,7 +659,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-12T10:50:00Z",
+    "updated": "2026-12-12T13:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
