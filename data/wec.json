@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-12-gala-fia-campioni-wec",
+      "title": "Gala FIA a Shanghai: premiati Toyota e i campioni del Mondiale Endurance 2026",
+      "summary": "Alla cerimonia di fine anno della FIA in Cina hanno ricevuto i trofei Buemi, Hartley e Hirakawa, iridati in Hypercar con la Toyota #8, insieme ai vincitori della LMGT3. Toyota ha ritirato anche il titolo costruttori.",
+      "tag": "Mondiale",
+      "source": "Sportscar365",
+      "url": "https://sportscar365.com/lemans/wec/wec-champions-crowned-at-fia-awards-in-shanghai/",
+      "published": "2026-12-12T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-wec-entry-list-2027",
       "title": "WEC 2027, ecco i 35 iscritti: Ford e McLaren entrano in Hypercar",
       "summary": "La lista ufficiale conferma 17 Hypercar anche senza Peugeot e Alpine, sostituite dai debutti di Ford e McLaren. Il resto della griglia è composto dalle LMGT3.",
@@ -345,7 +355,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-13T18:55:00Z",
+    "updated": "2026-12-13T20:55:00Z",
     "nextGp": {
       "name": "Qatar 1812 km",
       "circuit": "Lusail",

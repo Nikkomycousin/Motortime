@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-10-baldassarri-davanti-test-valencia",
+      "title": "Test di Valencia, Baldassarri il più veloce davanti a Lecuona e Oliveira",
+      "summary": "Nell'ultima giornata dei test invernali in Spagna il pilota del team Go Eleven ha firmato il miglior tempo con la Ducati, precedendo le BMW di Lecuona e Oliveira. Quarto il debuttante Morbidelli.",
+      "tag": "Gare",
+      "source": "Moto.it",
+      "url": "https://www.moto.it/superbike/sbk-baldassarri-il-piu-veloce-nei-test-di-valencia.html",
+      "published": "2026-12-10T17:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-10-bmw-direttore-tecnico",
       "title": "BMW perde il direttore tecnico, ma la moto 2027 convince nei test di Valencia",
       "summary": "In casa BMW cambia la guida tecnica del progetto Superbike, ma le prime indicazioni della moto 2027 raccolte nei test di Valencia sono incoraggianti.",
@@ -112,7 +122,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-13T18:55:00Z",
+    "updated": "2026-12-13T20:55:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
