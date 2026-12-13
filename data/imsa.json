@@ -11,6 +11,15 @@
       "top": false
     },
     {
+      "id": "2026-12-09-daytona-61-iscritti",
+      "title": "Rolex 24 di Daytona 2027: griglia al completo con 61 vetture",
+      "summary": "L'IMSA ha pubblicato la lista iscritti della 65ª edizione della 24 Ore di Daytona: 61 auto tra GTP, LMP2, GTD Pro e GTD, il massimo consentito dal circuito, con molti nomi di spicco tra i piloti aggiunti.",
+      "tag": "Gare",
+      "source": "IMSA",
+      "url": "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona",
+      "published": "2026-12-09T20:00:00Z"
+    },
+    {
       "id": "2026-12-08-nbc-copertura-imsa-2027",
       "title": "NBC Sports svela la copertura TV dell'IMSA 2027 su tre canali",
       "summary": "Le gare della prossima stagione saranno distribuite tra NBC, Peacock e NBCSN, con la 24 Ore di Daytona trasmessa in modo integrale negli Stati Uniti.",
@@ -102,7 +111,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-13T10:55:00Z",
+    "updated": "2026-12-13T13:55:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
