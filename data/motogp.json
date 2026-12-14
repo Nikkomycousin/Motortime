@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-14-ducati-sceglie-raul-fernandez",
+      "title": "Ducati sceglie Raúl Fernández: sarà lui l'erede di Márquez nel team ufficiale",
+      "summary": "Secondo Autosport la Ducati ha individuato in Raúl Fernández il sostituto di Marc Márquez accanto a Pedro Acosta per il 2027. Resta da chiudere l'accordo con Trackhouse per liberare lo spagnolo dal contratto.",
+      "tag": "Mercato",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/ducati-selects-fernandez-to-replace-retired-marquez/10882757/",
+      "published": "2026-12-14T15:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-11-raul-fernandez-instagram-trackhouse",
       "title": "Raúl Fernández toglie Trackhouse dal profilo social: indizio verso la Ducati",
       "summary": "Lo spagnolo ha rimosso ogni riferimento a Trackhouse dalla sua biografia su Instagram, un segnale che alimenta le voci sul passaggio al team ufficiale Ducati al posto di Márquez.",
@@ -659,7 +669,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-14T13:55:00Z",
+    "updated": "2026-12-14T18:50:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
