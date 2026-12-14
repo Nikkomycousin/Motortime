@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-14-ferrari-dopo-vasseur-candidati",
+      "title": "Ferrari, la scelta del nuovo team principal entro l'inizio del 2027",
+      "summary": "Dopo le dimissioni di Vasseur, Maranello punta a indicare il successore prima del via della prossima stagione. Tra i nomi che circolano ci sono Massimo Rivola, Antonello Coletta e Christian Horner, mentre Vigna guida la squadra ad interim.",
+      "tag": "Ferrari",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/formula-1/ferrari-f1-vasseur-dimissioni-cosa-succede-ora",
+      "published": "2026-12-14T17:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-14-vasseur-lascia-ferrari",
       "title": "Terremoto a Maranello: Vasseur si dimette da team principal della Ferrari",
       "summary": "La Ferrari ha comunicato le dimissioni di Frédéric Vasseur dal ruolo di team principal. In attesa del successore la guida della squadra passa ad interim all'amministratore delegato Benedetto Vigna.",
@@ -1136,19 +1146,10 @@
       "source": "Formula1.it",
       "url": "https://www.formula1.it/news/33874/1/audi-mette-nel-mirino-la-haas-tre-punti-di-distacco-e-un-finale-tutto-da-vivere",
       "published": "2026-11-09T07:55:00Z"
-    },
-    {
-      "id": "2026-11-08-penalita-dopo-brasile",
-      "title": "Penalità post gara in Brasile: Leclerc scivola ottavo, Lawson guadagna una posizione",
-      "summary": "I commissari danno 5 secondi a Leclerc per il contatto con Lawson alla curva 12 e altrettanti ad Antonelli e Bearman per rilasci pericolosi ai box; Antonelli conserva comunque il quinto posto.",
-      "tag": "Gare",
-      "source": "GPblog",
-      "url": "https://www.gpblog.com/en/breaking-news/fia-delivers-double-penalty-following-brazilian-gp-investigations",
-      "published": "2026-11-08T21:31:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-14T18:50:00Z",
+    "updated": "2026-12-14T20:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
