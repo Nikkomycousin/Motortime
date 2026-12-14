@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-14-vasseur-lascia-ferrari",
+      "title": "Terremoto a Maranello: Vasseur si dimette da team principal della Ferrari",
+      "summary": "La Ferrari ha comunicato le dimissioni di Frédéric Vasseur dal ruolo di team principal. In attesa del successore la guida della squadra passa ad interim all'amministratore delegato Benedetto Vigna.",
+      "tag": "Ferrari",
+      "source": "Ferrari",
+      "url": "https://www.ferrari.com/it-IT/formula1/articles/2026-vasseur-press-release",
+      "published": "2026-12-14T10:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-12-antonelli-trofeo-gala-fia-shanghai",
       "title": "Gala FIA a Shanghai: Antonelli riceve il trofeo iridato, Mercedes premiata",
       "summary": "Alla cerimonia di premiazione FIA in Cina Kimi Antonelli ha ritirato il trofeo di campione del mondo 2026 e Mercedes quello costruttori. Assente Verstappen, secondo nel Mondiale.",
@@ -48,7 +58,7 @@
       "source": "beIN Sports",
       "url": "https://www.beinsports.com/en-us/motorsports/motorsports-formula-1/articles/fia-confirms-return-of-v8-engines-to-formula-1-in-2030-and-creates-superlicence-for-wrc-2026-12-10",
       "published": "2026-12-10T17:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-10-orari-gare-f1-2027",
@@ -68,7 +78,7 @@
       "source": "RaceFans",
       "url": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/",
       "published": "2026-12-09T15:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-08-mclaren-diritto-revisione-norris",
@@ -78,7 +88,7 @@
       "source": "RACER",
       "url": "https://racer.com/2026/12/08/mclaren-submits-petition-to-review-norris-penalty-in-abu-dhabi",
       "published": "2026-12-08T18:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-08-test-abu-dhabi-hadjar",
@@ -178,7 +188,7 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
       "published": "2026-12-06T17:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-06-abu-dhabi-verstappen-vince",
@@ -188,7 +198,7 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
       "published": "2026-12-06T14:40:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-05-abu-dhabi-ferrari-qualifiche",
@@ -218,7 +228,7 @@
       "source": "Formula1.com",
       "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q",
       "published": "2026-12-05T15:05:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-05-abu-dhabi-pl3-norris",
@@ -258,7 +268,7 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
       "published": "2026-12-04T14:15:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-04-abu-dhabi-pl1-verstappen",
@@ -268,7 +278,7 @@
       "source": "OA Sport",
       "url": "https://www.oasport.it/2026/12/f1-risultati-e-classifica-fp1-gp-abu-dhabi-2026-verstappen-davanti-alle-ferrari-antonelli-osserva/",
       "published": "2026-12-04T10:40:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-03-hamilton-leclerc-ordini-abu-dhabi",
@@ -278,7 +288,7 @@
       "source": "formula1.com",
       "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
       "published": "2026-12-03T15:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-03-verstappen-daytona-per-vincere",
@@ -288,7 +298,7 @@
       "source": "OA Sport",
       "url": "https://www.oasport.it/2026/12/f1-max-verstappen-andro-alla-24-ore-di-daytona-per-vincere-su-antonelli-al-nordschleife/amp/",
       "published": "2026-12-03T13:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-03-antonelli-endurance-verstappen-2028",
@@ -338,7 +348,7 @@
       "source": "Scuderia Fans",
       "url": "https://scuderiafans.com/ferrari-could-allow-lewis-hamilton-and-charles-leclerc-to-race-freely-at-abu-dhabi-gp/",
       "published": "2026-12-03T07:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-02-abu-dhabi-temi-finale",
@@ -388,7 +398,7 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
       "published": "2026-12-01T09:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-30-terzo-posto-otto-punti",
@@ -438,7 +448,7 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
       "published": "2026-11-29T17:40:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-28-qatar-ferrari-quali",
@@ -458,7 +468,7 @@
       "source": "Formula1.com",
       "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
       "published": "2026-11-28T19:18:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-27-qatar-antonelli-domina-venerdi",
@@ -468,7 +478,7 @@
       "source": "OA Sport",
       "url": "https://www.oasport.it/2026/11/f1-gp-qatar-2026-risultati-e-classifica-fp2-antonelli-davanti-a-tutti-ferrari-in-settima-ed-ottava-posizione/amp/",
       "published": "2026-11-27T18:10:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-27-perez-convocato-ritardo-conferenza",
@@ -508,7 +518,7 @@
       "source": "Sky Sport",
       "url": "https://sport.sky.it/formula-1/2026/11/26/formula-1-conferenza-gp-qatar-losail-live-streaming",
       "published": "2026-11-26T14:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-25-qatar-limite-27-giri-gomme",
@@ -518,7 +528,7 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/f1/news/1110887/1/f1s-27-lap-tyre-limit-rule-qatar-grand-prix-explained",
       "published": "2026-11-25T16:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-25-leclerc-conferenza-fia-qatar",
@@ -588,7 +598,7 @@
       "source": "Formula1.com",
       "url": "https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX",
       "published": "2026-11-22T05:45:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-21-las-vegas-ferrari-fuori-q2",
@@ -598,7 +608,7 @@
       "source": "OA Sport",
       "url": "https://www.oasport.it/2026/11/charles-leclerc-si-sfoga-dopo-le-qualifiche-a-las-vegas-non-ne-abbiamo-fatta-una-giusta/",
       "published": "2026-11-21T06:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-21-las-vegas-qualifiche-verstappen-pole",
@@ -608,7 +618,7 @@
       "source": "Formula1.com",
       "url": "https://www.formula1.com/en/latest/article/antonelli-quickest-in-las-vegas-gp-qualifying-as-verstappen-inherits-pole-position.6R7udh8iYMHunSOGI6zStK",
       "published": "2026-11-21T05:15:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-21-las-vegas-fp3-russell",
@@ -656,7 +666,7 @@
       "source": "Formula1.com",
       "url": "https://www.formula1.com/en/latest/article/fp2-russell-beats-gasly-and-leclerc-to-top-spot-in-wet-las-vegas-gp-practice.62NwXdkf1krQs0esgViJtc",
       "published": "2026-11-20T05:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-20-las-vegas-fp1-pioggia",
@@ -1135,19 +1145,10 @@
       "source": "GPblog",
       "url": "https://www.gpblog.com/en/breaking-news/fia-delivers-double-penalty-following-brazilian-gp-investigations",
       "published": "2026-11-08T21:31:00Z"
-    },
-    {
-      "id": "2026-11-08-camara-bottas-brasile",
-      "title": "Brasile amaro per Câmara e Bottas: esordio in fondo e mancato via",
-      "summary": "Al debutto in F1 con la Haas, Câmara ha chiuso ultimo tra i classificati a due giri, frenato anche dalle penalità per i limiti della pista. Bottas invece non è partito per un dado ruota avvitato storto che ha bloccato la ruota in griglia.",
-      "tag": "Gare",
-      "source": "The Race",
-      "url": "https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-brazilian-grand-prix/",
-      "published": "2026-11-08T20:50:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-14T07:55:00Z",
+    "updated": "2026-12-14T11:05:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
