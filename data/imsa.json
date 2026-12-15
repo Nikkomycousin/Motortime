@@ -40,6 +40,16 @@
       "top": false
     },
     {
+      "id": "2026-12-04-harper-bmw-gtp",
+      "title": "BMW promuove Dan Harper in GTP: guiderà la #24 con Vanthoor nel 2027",
+      "summary": "Il britannico prende il posto di Philipp Eng sulla BMW M Hybrid V8 dopo una lunga selezione interna in cui ha battuto Max Hesse. Verhagen e De Phillippi difenderanno il titolo GTD Pro con la nuova squadra HMI.",
+      "tag": "Piloti",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/04/bmw-moves-harper-up-to-imsa-gtp-for-2027",
+      "published": "2026-12-04T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-verstappen-rolex-24-2027",
       "title": "Verstappen debutterà alla 24 Ore di Daytona 2027",
       "summary": "Il pilota della Red Bull ha confermato la sua prima partecipazione alla Rolex 24, gara d'apertura della stagione IMSA a fine gennaio.",
@@ -111,7 +121,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-15T15:50:00Z",
+    "updated": "2026-12-15T18:50:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
