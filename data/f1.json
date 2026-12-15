@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-15-rivola-favorito-ferrari",
+      "title": "Dopo Vasseur, Massimo Rivola emerge come favorito per guidare la Ferrari",
+      "summary": "Secondo le indiscrezioni il capo della squadra Aprilia in MotoGP sarebbe in pole per il ruolo di team principal a Maranello. Nel frattempo l'amministratore delegato Benedetto Vigna regge la squadra ad interim.",
+      "tag": "Ferrari",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement",
+      "published": "2026-12-15T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-14-ferrari-dopo-vasseur-candidati",
       "title": "Ferrari, la scelta del nuovo team principal entro l'inizio del 2027",
       "summary": "Dopo le dimissioni di Vasseur, Maranello punta a indicare il successore prima del via della prossima stagione. Tra i nomi che circolano ci sono Massimo Rivola, Antonello Coletta e Christian Horner, mentre Vigna guida la squadra ad interim.",
@@ -1137,19 +1147,10 @@
       "source": "The National",
       "url": "https://www.thenationalnews.com/sport/f1/2026/11/09/exclusive-mohammed-ben-sulayem-abu-dhabi-qatar-gp/",
       "published": "2026-11-09T09:40:00Z"
-    },
-    {
-      "id": "2026-11-09-audi-haas-settimo-posto",
-      "title": "Audi a tre punti dalla Haas: lotta aperta per il settimo posto costruttori",
-      "summary": "Dopo Interlagos la Haas resta davanti all'Audi 31 a 28 nella classifica costruttori. Hülkenberg ha salvato un punto nonostante una penalità di 10 secondi, mentre Bortoleto ha chiuso sedicesimo nella gara di casa.",
-      "tag": "Team",
-      "source": "Formula1.it",
-      "url": "https://www.formula1.it/news/33874/1/audi-mette-nel-mirino-la-haas-tre-punti-di-distacco-e-un-finale-tutto-da-vivere",
-      "published": "2026-11-09T07:55:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-15T22:50:00Z",
+    "updated": "2026-12-15T23:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
