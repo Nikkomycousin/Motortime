@@ -20,6 +20,16 @@
       "published": "2026-12-11T15:00:00Z"
     },
     {
+      "id": "2026-12-11-orari-gare-2027",
+      "title": "MotoGP 2027, cambiano gli orari: gara alle 15 e Sprint alle 16 per evitare la F1",
+      "summary": "Dal 2027 il Gran Premio della domenica partirà di norma alle 15 ora locale e la Sprint del sabato alle 16, un'ora più tardi rispetto al 2026. Moto3 alle 12 e Moto2 alle 13:20; previste eccezioni nei weekend in concomitanza con la Formula 1.",
+      "tag": "Calendario",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/news/1112336/1/motogp-announces-major-schedule-change-2027",
+      "published": "2026-12-11T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-10-ducati-5-milioni-raul-fernandez",
       "title": "Ducati pronta a versare 5 milioni a Trackhouse per liberare Raúl Fernández",
       "summary": "Per sostituire Márquez la Ducati sarebbe disposta a pagare circa cinque milioni di euro all'Aprilia-Trackhouse per rilevare il contratto di Raúl Fernández. La trattativa sembra ora più vicina a una conclusione.",
@@ -669,7 +679,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-15T23:50:00Z",
+    "updated": "2026-12-16T07:50:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
