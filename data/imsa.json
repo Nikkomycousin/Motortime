@@ -20,6 +20,16 @@
       "published": "2026-12-09T20:00:00Z"
     },
     {
+      "id": "2026-12-08-corvette-gt3r-evo",
+      "title": "Chevrolet svela la Corvette Z06 GT3.R EVO: debutto alla 24 Ore di Daytona",
+      "summary": "L'evoluzione della GT3 americana cambia poco fuori ma porta nuova elettronica e interventi su affidabilità e manutenzione. Esordirà a Daytona sia in GTD Pro sia in GTD, poi arriverà anche nel WEC e nell'ELMS.",
+      "tag": "Team",
+      "source": "Sportscar365",
+      "url": "https://sportscar365.com/lemans/wec/corvette-z06-gt3-r-evo-confirmed-for-2027/",
+      "published": "2026-12-08T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-nbc-copertura-imsa-2027",
       "title": "NBC Sports svela la copertura TV dell'IMSA 2027 su tre canali",
       "summary": "Le gare della prossima stagione saranno distribuite tra NBC, Peacock e NBCSN, con la 24 Ore di Daytona trasmessa in modo integrale negli Stati Uniti.",
@@ -67,6 +77,16 @@
       "source": "racer.com",
       "url": "https://racer.com/2026/12/01/habsburg-headlines-unconventional-racing-s-line-up-for-debut-imsa-season",
       "published": "2026-12-01T17:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-11-25-af-corse-usa-full-season",
+      "title": "AF Corse USA farà la stagione IMSA completa 2027 con la Ferrari #50",
+      "summary": "La squadra schiererà per tutto il campionato la Ferrari 296 GT3 Evo #50 di Pérez Companc e Nielsen. Alla 24 Ore di Daytona ci sarà anche una seconda vettura, la #21, in GTD Pro.",
+      "tag": "Ferrari",
+      "source": "Racer",
+      "url": "https://racer.com/2026/11/25/af-corse-confirms-full-time-imsa-gtd-pro-program",
+      "published": "2026-11-25T18:00:00Z",
       "top": false
     },
     {
@@ -121,7 +141,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-16T18:50:00Z",
+    "updated": "2026-12-16T20:50:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
