@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-16-ferrari-sf-27-presentazione",
+      "title": "La Ferrari 2027 si chiamerà SF-27: presentazione a Maranello il 17 febbraio",
+      "summary": "Al pranzo di Natale con la stampa l'amministratore delegato Benedetto Vigna ha svelato nome e data di lancio della nuova monoposto. Lo stesso giorno è previsto un primo shakedown a Fiorano, alla vigilia dell'evento collettivo di Milano.",
+      "tag": "Ferrari",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/ferrari-confirm-2027-f1-launch-date-and-car-name",
+      "published": "2026-12-16T17:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-15-williams-fw50-livrea-londra",
+      "title": "Williams svelerà la livrea della FW50 a Londra l'8 febbraio, nel giorno dei 50 anni",
+      "summary": "La squadra di Grove anticipa tutti e presenterà i colori 2027 nella data esatta del cinquantesimo anniversario della fondazione. La vettura si chiamerà FW50, saltando la sigla FW49; la monoposto completa arriverà più avanti.",
+      "tag": "Team",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/williams-fw50-livery-launch-f1-2027-season-launch-milan",
+      "published": "2026-12-15T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-15-rivola-favorito-ferrari",
       "title": "Dopo Vasseur, Massimo Rivola emerge come favorito per guidare la Ferrari",
       "summary": "Secondo le indiscrezioni il capo della squadra Aprilia in MotoGP sarebbe in pole per il ruolo di team principal a Maranello. Nel frattempo l'amministratore delegato Benedetto Vigna regge la squadra ad interim.",
@@ -1129,28 +1149,10 @@
       "source": "formula1.com",
       "url": "https://www.formula1.com/en/latest/article/mekies-explains-how-verstappen-outperformed-red-bulls-own-simulations-in-brazil.1ps87tyvjdEf23vDCaDXOZ",
       "published": "2026-11-09T12:30:00Z"
-    },
-    {
-      "id": "2026-11-09-leclerc-allarme-las-vegas",
-      "title": "Leclerc avverte: con il freddo di Las Vegas la Ferrari rischia di soffrire ancora",
-      "summary": "Dopo un Brasile in cui la vettura era quasi inguidabile per la difficoltà a scaldare le gomme, il monegasco teme che le basse temperature notturne del Nevada possano riproporre lo stesso problema.",
-      "tag": "Ferrari",
-      "source": "grandepremio.com",
-      "url": "https://grandepremio.com/en/f1/leclerc-warns-ferrari-faces-more-trouble-in-las-vegas-after-undriveable-sao-paulo-gp/",
-      "published": "2026-11-09T11:30:00Z"
-    },
-    {
-      "id": "2026-11-09-ben-sulayem-qatar-abu-dhabi",
-      "title": "Ben Sulayem: Qatar e Abu Dhabi restano in calendario nonostante le tensioni",
-      "summary": "Il presidente della FIA assicura che le ultime due gare del 2026 si disputeranno come previsto, anche se la Dakar 2027 lascia l'Arabia Saudita per motivi di sicurezza. Nella stessa intervista apre al ritorno dei V8 e a un possibile dodicesimo team cinese.",
-      "tag": "Calendario",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/sport/f1/2026/11/09/exclusive-mohammed-ben-sulayem-abu-dhabi-qatar-gp/",
-      "published": "2026-11-09T09:40:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-16T13:50:00Z",
+    "updated": "2026-12-16T18:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
