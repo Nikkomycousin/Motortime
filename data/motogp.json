@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-17-ufficiale-fernandez-ducati-gonzalez-trackhouse",
+      "title": "Ufficiale: Raúl Fernández in Ducati con Acosta, Trackhouse ingaggia Manu González",
+      "summary": "La Ducati ha annunciato Raúl Fernández nel team ufficiale per il 2027 e il 2028, al fianco di Pedro Acosta. Trackhouse lo libera nonostante il rinnovo firmato in estate e promuove in MotoGP il campione del mondo Moto2 Manu González.",
+      "tag": "Mercato",
+      "source": "Il Fatto Quotidiano",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/17/raul-fernandez-ducati-acosta-2027-notizie/8606118/",
+      "published": "2026-12-17T16:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-14-ducati-sceglie-raul-fernandez",
       "title": "Ducati sceglie Raúl Fernández: sarà lui l'erede di Márquez nel team ufficiale",
       "summary": "Secondo Autosport la Ducati ha individuato in Raúl Fernández il sostituto di Marc Márquez accanto a Pedro Acosta per il 2027. Resta da chiudere l'accordo con Trackhouse per liberare lo spagnolo dal contratto.",
@@ -17,7 +27,8 @@
       "tag": "Mercato",
       "source": "GPOne",
       "url": "https://www.gpone.com/en/2026/12/11/motogp/raul-fernandez-removes-trackhouse-from-his-instagram-bio-only-the-ducati-announcement-remains.html",
-      "published": "2026-12-11T15:00:00Z"
+      "published": "2026-12-11T15:00:00Z",
+      "top": false
     },
     {
       "id": "2026-12-11-orari-gare-2027",
@@ -37,7 +48,7 @@
       "source": "GPOne",
       "url": "https://www.gpone.com/en/2026/12/09/motogp/ducati-eur5-million-to-trackhouse-aprilia-to-buy-out-raul-fernandezs-contract.html",
       "published": "2026-12-09T12:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-07-gonzalez-trattativa-trackhouse",
@@ -47,7 +58,7 @@
       "source": "Moto.it",
       "url": "https://www.moto.it/MotoGP/motogp-manu-gonzalez-trackhouse-trattativa-avanzata.html",
       "published": "2026-12-07T10:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-06-ducati-fernandez-risarcimento-trackhouse",
@@ -57,7 +68,7 @@
       "source": "Corsedimoto",
       "url": "https://www.corsedimoto.com/motogp/raul-fernandez-verso-ducati-sul-tavolo-un-maxi-risarcimento-per-trackhouse",
       "published": "2026-12-06T10:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-04-trackhouse-blocca-fernandez",
@@ -67,7 +78,7 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/12/04/trackhouse-slams-door-on-fernandez-move-to-replace-marquez-at-ducati/",
       "published": "2026-12-04T10:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-03-dalligna-saluta-marquez-bagnaia",
@@ -97,7 +108,7 @@
       "source": "Autosport",
       "url": "https://www.autosport.com/motogp/news/motogp-valencia-test-quartararo-fastest-on-honda-debut/10879728/",
       "published": "2026-12-01T16:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-01-test-valencia-mattina-aldeguer",
@@ -107,7 +118,7 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/12/01/fermin-aldeguer-fastest-in-valencia-post-season-test-morning-session/",
       "published": "2026-12-01T12:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-01-test-valencia-850-al-via",
@@ -117,7 +128,7 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/motogp/live/1044238/motogp-valencia-test-live-updates-new-850cc-era-begins",
       "published": "2026-12-01T10:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-30-marquez-confermato-test-valencia",
@@ -126,7 +137,8 @@
       "tag": "Ducati",
       "source": "motorsport.com",
       "url": "https://www.motorsport.com/motogp/news/marquez-set-for-tuesdays-valencia-test-in-final-motogp-outing/10879447/",
-      "published": "2026-11-30T14:00:00Z"
+      "published": "2026-11-30T14:00:00Z",
+      "top": false
     },
     {
       "id": "2026-11-30-marquez-test-valencia",
@@ -135,7 +147,8 @@
       "tag": "Ducati",
       "source": "Autosport",
       "url": "https://www.autosport.com/motogp/news/retiring-marc-marquez-could-return-for-valencia-motogp-test-on-tuesday/10879141/",
-      "published": "2026-11-29T20:00:00Z"
+      "published": "2026-11-29T20:00:00Z",
+      "top": false
     },
     {
       "id": "2026-11-30-test-valencia-850",
@@ -145,7 +158,7 @@
       "source": "Sky Sport",
       "url": "https://sport.sky.it/motogp/2026/11/29/motogp-test-valencia-2026-orari-dove-vedere",
       "published": "2026-11-29T18:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-29-aprilia-titolo-costruttori",
@@ -165,7 +178,7 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/motogp/results/1111301/1/2026-valencia-motogp-race-results",
       "published": "2026-11-29T13:50:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-28-valencia-sprint-bezzecchi-marquez-fuoco",
@@ -175,7 +188,7 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/motogp/results/1111082/1/2026-valencia-motogp-sprint-race-results",
       "published": "2026-11-28T14:30:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-28-valencia-bezzecchi-pole-record",
@@ -185,7 +198,7 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/motogp/news/1111187/1/marco-bezzecchi-beats-marc-marquez-valencia-motogp-pole-new-lap-record",
       "published": "2026-11-28T10:35:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-27-valencia-marquez-practice-record",
@@ -195,7 +208,7 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/motogp/news/1111070/1/retiring-marc-marquez-leads-valencia-motogp-practice-new-lap-record",
       "published": "2026-11-27T15:05:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-27-valencia-fp1-bezzecchi",
@@ -215,7 +228,7 @@
       "source": "GPOne",
       "url": "https://www.gpone.com/it/2026/11/27/motogp/ultimora-marc-marquez-annuncia-il-ritiro-in-diretta.html",
       "published": "2026-11-27T09:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-11-26-bezzecchi-titolo-costruttori-valencia",
@@ -679,7 +692,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-17T13:55:00Z",
+    "updated": "2026-12-17T18:50:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

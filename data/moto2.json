@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-17-gonzalez-trackhouse-motogp",
+      "title": "Il campione Moto2 Manu González sale in MotoGP con Trackhouse Aprilia",
+      "summary": "Dopo il passaggio di Raúl Fernández alla Ducati ufficiale, Trackhouse ha scelto il neo campione del mondo Moto2 per la stagione 2027. González debutterà nella classe regina con l'Aprilia.",
+      "tag": "Mercato",
+      "source": "Il Fatto Quotidiano",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/17/raul-fernandez-ducati-acosta-2027-notizie/8606118/",
+      "published": "2026-12-17T16:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-29-moto2-penalita-escrig-veijer",
       "title": "Valencia, 16 secondi a Escrig e Veijer: González campione per soli 0,5 punti",
       "summary": "I commissari hanno sanzionato Escrig e Veijer per irregolarità sulla pressione delle gomme: inizialmente squalificati, la pena è stata trasformata in 16 secondi. Guevara sale secondo e González terzo, con il margine iridato che scende da 2,5 a 0,5 punti.",
@@ -182,7 +192,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-17T13:55:00Z",
+    "updated": "2026-12-17T18:50:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
