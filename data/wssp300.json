@@ -52,7 +52,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-19T07:55:00Z",
+    "updated": "2026-12-19T10:55:00Z",
     "nextGp": {
       "name": "Round del Portogallo",
       "circuit": "Portimão",
@@ -959,104 +959,56 @@
     ]
   },
   "calendar": {
-    "season": 2026,
-    "updated": "2026-11-11T15:50:00Z",
+    "season": "2027",
+    "updated": "2026-12-19T10:55:00Z",
     "rounds": [
       {
         "round": 1,
         "name": "Round del Portogallo",
         "circuit": "Portimão",
-        "date": "2026-03-29",
-        "winner": "Torres · Veneman",
-        "team": "Kawasaki",
-        "wins": [
-          "Antonio Torres",
-          "Loris Veneman"
-        ]
+        "date": "2027-03-21"
       },
       {
         "round": 2,
-        "name": "Round d'Olanda",
-        "circuit": "Assen",
-        "date": "2026-04-19",
-        "winner": "Buis · Fleerackers",
-        "team": "Suzuki",
-        "wins": [
-          "Jeffrey Buis",
-          "Ferre Fleerackers"
-        ]
+        "name": "Round di Spagna",
+        "circuit": "Valencia (Ricardo Tormo)",
+        "date": "2027-04-04"
       },
       {
         "round": 3,
-        "name": "Round della Repubblica Ceca",
-        "circuit": "Most",
-        "date": "2026-05-17",
-        "winner": "Vannucci · Torres",
-        "team": "Aprilia",
-        "wins": [
-          "Matteo Vannucci",
-          "Antonio Torres"
-        ]
+        "name": "Round d'Olanda",
+        "circuit": "Assen",
+        "date": "2027-04-18"
       },
       {
         "round": 4,
         "name": "Round di Aragón",
         "circuit": "MotorLand Aragón",
-        "date": "2026-05-31",
-        "winner": "Salvador · Artigas",
-        "team": "Kawasaki",
-        "wins": [
-          "David Salvador",
-          "Xavier Artigas"
-        ]
+        "date": "2027-05-23"
       },
       {
         "round": 5,
         "name": "Round dell'Emilia-Romagna",
         "circuit": "Misano",
-        "date": "2026-06-14",
-        "winner": "Ieraci · Salvador",
-        "team": "Triumph",
-        "wins": [
-          "Bruno Ieraci",
-          "David Salvador"
-        ]
+        "date": "2027-06-20"
       },
       {
         "round": 6,
-        "name": "Round di Francia",
-        "circuit": "Magny-Cours",
-        "date": "2026-09-06",
-        "winner": "Seabright · Artigas",
-        "team": "Triumph",
-        "wins": [
-          "Fenton Seabright",
-          "Xavier Artigas"
-        ]
+        "name": "Round del Regno Unito",
+        "circuit": "Donington Park",
+        "date": "2027-07-11"
       },
       {
         "round": 7,
-        "name": "Round d'Italia",
-        "circuit": "Cremona",
-        "date": "2026-09-27",
-        "winner": "Artigas · Thompson",
-        "team": "Kawasaki",
-        "wins": [
-          "Xavier Artigas",
-          "Carter Thompson"
-        ]
+        "name": "Round di Francia",
+        "circuit": "Magny-Cours",
+        "date": "2027-09-05"
       },
       {
         "round": 8,
-        "name": "Round di Spagna",
-        "circuit": "Jerez",
-        "date": "2026-10-18",
-        "winner": "Artigas · Thompson",
-        "team": "Kawasaki",
-        "wins": [
-          "Xavier Artigas",
-          "Carter Thompson"
-        ]
+        "name": "Round di Estoril",
+        "circuit": "Estoril",
+        "date": "2027-10-17"
       }
     ]
   }
