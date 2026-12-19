@@ -20,6 +20,16 @@
       "published": "2026-12-09T20:00:00Z"
     },
     {
+      "id": "2026-12-09-verstappen-livrea-daytona",
+      "title": "Verstappen svela la livrea della Mercedes #03 per la 24 Ore di Daytona",
+      "summary": "La Mercedes-AMG GT3 numero 03 di Verstappen Racing correrà in GTD Pro con una grafica blu e argento ispirata alla lattina Red Bull. Al volante con Max ci saranno Juncadella e Gounon.",
+      "tag": "Piloti",
+      "source": "racer.com",
+      "url": "https://racer.com/2026/12/09/verstappen-shows-off-rolex-24-mercedes-livery",
+      "published": "2026-12-09T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-corvette-gt3r-evo",
       "title": "Chevrolet svela la Corvette Z06 GT3.R EVO: debutto alla 24 Ore di Daytona",
       "summary": "L'evoluzione della GT3 americana cambia poco fuori ma porta nuova elettronica e interventi su affidabilità e manutenzione. Esordirà a Daytona sia in GTD Pro sia in GTD, poi arriverà anche nel WEC e nell'ELMS.",
@@ -141,7 +151,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-18T23:55:00Z",
+    "updated": "2026-12-19T07:55:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
