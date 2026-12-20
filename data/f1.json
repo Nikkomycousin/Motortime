@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-18-cadillac-fabbrica-motori-v8",
+      "title": "GM inaugura a Charlotte la fabbrica dei motori Cadillac per la F1 V8 del 2030",
+      "summary": "La nuova sede in North Carolina costruirà la power unit ufficiale Cadillac, che debutterà nel 2030 con le regole V8. Fino al 2029 il team resterà cliente della Ferrari.",
+      "tag": "Team",
+      "source": "The Race",
+      "url": "https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/",
+      "published": "2026-12-18T18:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-18-ferrari-addio-togninalli",
+      "title": "Ferrari, dopo Vasseur lascia anche Togninalli, capo degli ingegneri di pista",
+      "summary": "La Scuderia ha annunciato la fine della collaborazione con Matteo Togninalli, responsabile dell'ingegneria di pista, senza indicare motivi né il successore. È il secondo addio pesante a Maranello in pochi giorni.",
+      "tag": "Ferrari",
+      "source": "Formula1.com",
+      "url": "https://formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+      "published": "2026-12-18T15:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-17-cadillac-proprietari-fuori-indagine-usa",
       "title": "Cadillac, i proprietari del team non sono più sotto indagine penale negli USA",
       "summary": "Il Dipartimento di Giustizia americano ha comunicato alle compagnie assicurative di Mark Walter, azionista di maggioranza della Cadillac F1, che non saranno incriminate. Resta però aperta l'indagine parallela della SEC.",
@@ -1134,28 +1154,10 @@
       "source": "RACER",
       "url": "https://racer.com/2026/11/09/las-vegas-gp-to-be-free-to-watch-on-apple-tv",
       "published": "2026-11-09T19:58:00Z"
-    },
-    {
-      "id": "2026-11-09-lawson-racing-bulls-attesa",
-      "title": "Lawson convince Red Bull, ma il sedile Racing Bulls 2027 resta in sospeso",
-      "summary": "Mekies ha elogiato la gara di Lawson in Brasile, precisando però che la scelta spetta alla Racing Bulls e che non c'è fretta. In corsa per il posto c'è anche Tsolov dalla F2.",
-      "tag": "Mercato",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/red-bull-liam-lawson-racing-bulls-stall-contract-decision",
-      "published": "2026-11-09T18:55:00Z"
-    },
-    {
-      "id": "2026-11-09-wolff-russell-secondo",
-      "title": "Wolff vuole Russell vicecampione, ma George pensa alla prestazione",
-      "summary": "Il team principal Mercedes punta al secondo posto di Russell, ora a 17 punti da Verstappen, e lascia intendere che potrebbe essere favorito su Antonelli nelle ultime gare. Il britannico però dice di badare più al rendimento che ai risultati.",
-      "tag": "Mercedes",
-      "source": "GPblog",
-      "url": "https://www.gpblog.com/en/news/russell-plays-down-verstappen-chase-as-wolff-wants-him-to-finish-second",
-      "published": "2026-11-09T16:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-20T10:55:00Z",
+    "updated": "2026-12-20T13:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
