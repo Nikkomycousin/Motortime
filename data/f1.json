@@ -1,16 +1,6 @@
 {
   "news": [
     {
-      "id": "2026-12-17-vigna-ferrari-leadership",
-      "title": "Vigna: alla Ferrari serve un leader, non un grande nome come team principal",
-      "summary": "Al tradizionale incontro natalizio con la stampa l'amministratore delegato, ora anche team principal ad interim, ha spiegato i criteri per la scelta del successore di Vasseur. Conteranno le doti di guida del gruppo più della notorietà.",
-      "tag": "Ferrari",
-      "source": "Racer",
-      "url": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era",
-      "published": "2026-12-16T15:00:00Z",
-      "top": false
-    },
-    {
       "id": "2026-12-18-cadillac-fabbrica-motori-v8",
       "title": "GM inaugura a Charlotte la fabbrica dei motori Cadillac per la F1 V8 del 2030",
       "summary": "La nuova sede in North Carolina costruirà la power unit ufficiale Cadillac, che debutterà nel 2030 con le regole V8. Fino al 2029 il team resterà cliente della Ferrari.",
@@ -51,6 +41,16 @@
       "top": true
     },
     {
+      "id": "2026-12-17-vigna-ferrari-leadership",
+      "title": "Vigna: alla Ferrari serve un leader, non un grande nome come team principal",
+      "summary": "Al tradizionale incontro natalizio con la stampa l'amministratore delegato, ora anche team principal ad interim, ha spiegato i criteri per la scelta del successore di Vasseur. Conteranno le doti di guida del gruppo più della notorietà.",
+      "tag": "Ferrari",
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era",
+      "published": "2026-12-16T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-15-williams-fw50-livrea-londra",
       "title": "Williams svelerà la livrea della FW50 a Londra l'8 febbraio, nel giorno dei 50 anni",
       "summary": "La squadra di Grove anticipa tutti e presenterà i colori 2027 nella data esatta del cinquantesimo anniversario della fondazione. La vettura si chiamerà FW50, saltando la sigla FW49; la monoposto completa arriverà più avanti.",
@@ -58,6 +58,16 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/williams-fw50-livery-launch-f1-2027-season-launch-milan",
       "published": "2026-12-15T18:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-15-cadillac-hynes-symonds",
+      "title": "Cadillac, lasciano il team anche Marc Hynes e Pat Symonds",
+      "summary": "Prosegue la riorganizzazione voluta da Budkowski dopo una stagione d'esordio senza punti: escono il responsabile delle attività in pista Hynes e il consulente tecnico Symonds.",
+      "tag": "Team",
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/15/hynes-and-symonds-depart-cadillac",
+      "published": "2026-12-15T16:00:00Z",
       "top": false
     },
     {
@@ -1146,19 +1156,10 @@
       "source": "Grande Prêmio",
       "url": "https://grandepremio.com/en/f1/f1-today-red-bull-reveals-verstappen-hadjar-team-order-plan-as-norris-warns-of-las-vegas-trouble/",
       "published": "2026-11-09T22:30:00Z"
-    },
-    {
-      "id": "2026-11-09-mercedes-indaga-antonelli",
-      "title": "Mercedes indaga sull'instabilità al posteriore che ha fatto girare Antonelli",
-      "summary": "Il campione del mondo ha segnalato un comportamento anomalo del retrotreno nelle curve veloci dopo il passaggio alle slick, prima del testacoda alla Senna S. La squadra sta analizzando il cambio di bilanciamento della vettura.",
-      "tag": "Mercedes",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/f1-today-red-bull-reveals-verstappen-hadjar-team-order-plan-as-norris-warns-of-las-vegas-trouble/",
-      "published": "2026-11-09T22:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-20T20:55:00Z",
+    "updated": "2026-12-20T22:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
