@@ -71,6 +71,16 @@
       "top": true
     },
     {
+      "id": "2026-12-13-aston-martin-chiude-con-ondas",
+      "title": "Aston Martin rompe con lo sponsor Ondas dopo le proteste interne",
+      "summary": "Il team di Silverstone ha interrotto con effetto immediato l'accordo con l'azienda di droni, finita al centro delle polemiche per una fornitura militare. Alcuni dipendenti avevano lasciato il lavoro in segno di protesta.",
+      "tag": "Team",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
+      "published": "2026-12-13T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-12-antonelli-trofeo-gala-fia-shanghai",
       "title": "Gala FIA a Shanghai: Antonelli riceve il trofeo iridato, Mercedes premiata",
       "summary": "Alla cerimonia di premiazione FIA in Cina Kimi Antonelli ha ritirato il trofeo di campione del mondo 2026 e Mercedes quello costruttori. Assente Verstappen, secondo nel Mondiale.",
@@ -1142,19 +1152,10 @@
       "source": "GPblog",
       "url": "https://www.gpblog.com/en/news/russell-plays-down-verstappen-chase-as-wolff-wants-him-to-finish-second",
       "published": "2026-11-09T16:30:00Z"
-    },
-    {
-      "id": "2026-11-09-hamilton-ferrari-indagine-sf26",
-      "title": "Hamilton «devastato» dopo Interlagos: Ferrari indaga sulla SF-26 prima di Las Vegas",
-      "summary": "Il britannico, nono al traguardo in Brasile, ha puntato il dito su gomme e sovrasterzo nelle condizioni difficili di Interlagos. A Maranello è partita un'analisi approfondita della vettura in vista del prossimo appuntamento.",
-      "tag": "Ferrari",
-      "source": "planetf1.com",
-      "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-26-investigation-f1-2026-brazilian-grand-prix",
-      "published": "2026-11-09T16:23:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-20T07:55:00Z",
+    "updated": "2026-12-20T10:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
