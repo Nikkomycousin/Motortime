@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-17-cadillac-proprietari-fuori-indagine-usa",
+      "title": "Cadillac, i proprietari del team non sono più sotto indagine penale negli USA",
+      "summary": "Il Dipartimento di Giustizia americano ha comunicato alle compagnie assicurative di Mark Walter, azionista di maggioranza della Cadillac F1, che non saranno incriminate. Resta però aperta l'indagine parallela della SEC.",
+      "tag": "Team",
+      "source": "crash.net",
+      "url": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
+      "published": "2026-12-17T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-16-ferrari-sf-27-presentazione",
       "title": "La Ferrari 2027 si chiamerà SF-27: presentazione a Maranello il 17 febbraio",
       "summary": "Al pranzo di Natale con la stampa l'amministratore delegato Benedetto Vigna ha svelato nome e data di lancio della nuova monoposto. Lo stesso giorno è previsto un primo shakedown a Fiorano, alla vigilia dell'evento collettivo di Milano.",
@@ -1141,19 +1151,10 @@
       "source": "planetf1.com",
       "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-26-investigation-f1-2026-brazilian-grand-prix",
       "published": "2026-11-09T16:23:00Z"
-    },
-    {
-      "id": "2026-11-09-piastri-lascia-webber",
-      "title": "Piastri chiude il rapporto con il manager Mark Webber dopo sette anni",
-      "summary": "Il pilota McLaren e lo staff guidato da Mark e Ann Webber si separano di comune accordo; la scelta segue la presenza ridotta di Webber ai circuiti in questa stagione. Piastri ha ringraziato entrambi per il sostegno ricevuto dal 2019.",
-      "tag": "McLaren",
-      "source": "RACER",
-      "url": "https://racer.com/2026/11/09/piastri-parts-ways-with-manager-webber",
-      "published": "2026-11-09T12:33:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-19T23:55:00Z",
+    "updated": "2026-12-20T07:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

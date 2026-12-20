@@ -11,6 +11,16 @@
       "top": true
     },
     {
+      "id": "2026-12-16-pirelli-gamma-gomme-motogp-2027",
+      "title": "Pirelli presenta la gamma di gomme per la MotoGP 2027: cinque opzioni e nuovi colori",
+      "summary": "Per l'era delle 850 Pirelli punta su una gamma semplice: tre mescole slick davanti e dietro, più intermedie e rain. L'obiettivo è usare le stesse cinque opzioni per l'85-90% dei weekend.",
+      "tag": "Paddock",
+      "source": "crash.net",
+      "url": "https://www.crash.net/motogp/news/1111572/1/pirelli-unveils-2027-motogp-tyre-compounds-and-colour-markings-850cc-era",
+      "published": "2026-12-16T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-14-ducati-sceglie-raul-fernandez",
       "title": "Ducati sceglie Raúl Fernández: sarà lui l'erede di Márquez nel team ufficiale",
       "summary": "Secondo Autosport la Ducati ha individuato in Raúl Fernández il sostituto di Marc Márquez accanto a Pedro Acosta per il 2027. Resta da chiudere l'accordo con Trackhouse per liberare lo spagnolo dal contratto.",
@@ -692,7 +702,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-19T23:55:00Z",
+    "updated": "2026-12-20T07:55:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
