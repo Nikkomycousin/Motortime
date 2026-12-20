@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-17-vigna-ferrari-leadership",
+      "title": "Vigna: alla Ferrari serve un leader, non un grande nome come team principal",
+      "summary": "Al tradizionale incontro natalizio con la stampa l'amministratore delegato, ora anche team principal ad interim, ha spiegato i criteri per la scelta del successore di Vasseur. Conteranno le doti di guida del gruppo più della notorietà.",
+      "tag": "Ferrari",
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/16/how-ferrari-s-ceo-aims-to-craft-a-winning-culture-in-his-f1-team-s-post-vasseur-era",
+      "published": "2026-12-16T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-18-cadillac-fabbrica-motori-v8",
       "title": "GM inaugura a Charlotte la fabbrica dei motori Cadillac per la F1 V8 del 2030",
       "summary": "La nuova sede in North Carolina costruirà la power unit ufficiale Cadillac, che debutterà nel 2030 con le regole V8. Fino al 2029 il team resterà cliente della Ferrari.",
@@ -1145,19 +1155,10 @@
       "source": "Grande Prêmio",
       "url": "https://grandepremio.com/en/f1/f1-today-red-bull-reveals-verstappen-hadjar-team-order-plan-as-norris-warns-of-las-vegas-trouble/",
       "published": "2026-11-09T22:30:00Z"
-    },
-    {
-      "id": "2026-11-09-vicecampione-cinque-in-33-punti",
-      "title": "Vicecampionato aperto: cinque piloti racchiusi in 33 punti prima di Las Vegas",
-      "summary": "Con il titolo già di Antonelli, la sfida per il secondo posto coinvolge Verstappen, Russell, Hamilton, Leclerc e Norris, separati da appena 33 punti. Las Vegas apre il trittico finale con Qatar e Abu Dhabi, ancora legati alla situazione nel Golfo.",
-      "tag": "Mondiale",
-      "source": "RACER",
-      "url": "https://racer.com/2026/11/09/las-vegas-gp-to-be-free-to-watch-on-apple-tv",
-      "published": "2026-11-09T19:58:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-20T13:55:00Z",
+    "updated": "2026-12-20T18:55:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
