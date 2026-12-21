@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-21-elkann-rivola-offerta",
+      "title": "Ferrari, Elkann incontra Rivola: offerta sul tavolo, il nodo è l'autonomia",
+      "summary": "Secondo la stampa italiana il presidente ha proposto formalmente al numero uno di Aprilia Racing il ruolo di team principal. Rivola chiede garanzie sui poteri decisionali; nessuna conferma ufficiale dalle parti.",
+      "tag": "Ferrari",
+      "source": "Sport e Finanza",
+      "url": "https://www.sportefinanza.it/2026/12/21/ferrari-rivola-elkann-incontro-team-principal/",
+      "published": "2026-12-21T10:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-21-f1-record-pubblico-2026",
+      "title": "La F1 chiude un 2026 da record: 7,2 milioni di spettatori in circuito",
+      "summary": "Il pubblico cresce di circa il 6% sul 2025 nonostante una gara in meno, con tutti gli eventi esauriti. Silverstone è la tappa più seguita con 564.000 presenze nel weekend.",
+      "tag": "Paddock",
+      "source": "GrandPrix.com",
+      "url": "https://www.grandprix.com/news/formula-1-reports-record-7-2-million-season-attendance.html",
+      "published": "2026-12-21T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-18-cadillac-fabbrica-motori-v8",
       "title": "GM inaugura a Charlotte la fabbrica dei motori Cadillac per la F1 V8 del 2030",
       "summary": "La nuova sede in North Carolina costruirà la power unit ufficiale Cadillac, che debutterà nel 2030 con le regole V8. Fino al 2029 il team resterà cliente della Ferrari.",
@@ -28,6 +48,16 @@
       "source": "crash.net",
       "url": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
       "published": "2026-12-17T18:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-17-browning-riserva-williams-2027",
+      "title": "Williams conferma Luke Browning come pilota di riserva per il 2027",
+      "summary": "Il britannico resta alle spalle di Albon e Sainz per il secondo anno. A gennaio debutterà anche alla 24 Ore di Daytona con Action Express Racing.",
+      "tag": "Team",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/17/williams-f1-reserve-driver-luke-browning/",
+      "published": "2026-12-17T14:00:00Z",
       "top": false
     },
     {
@@ -1129,37 +1159,10 @@
       "source": "Sky Sport",
       "url": "https://sport.sky.it/formula-1/2026/11/10/f1-risultati-aduo-2026-power-unit-fia",
       "published": "2026-11-10T12:38:00Z"
-    },
-    {
-      "id": "2026-11-10-imola-verso-stop",
-      "title": "Imola verso lo stop: la F1 pronta a confermare Qatar e Abu Dhabi",
-      "summary": "Il termine per attivare Imola come riserva è arrivato e la FOM si prepara ad annunciare che il finale si correrà regolarmente a Lusail e Yas Marina. L'ufficialità potrebbe arrivare già in giornata.",
-      "tag": "Calendario",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/qatar-abu-dhabi-grand-prix-f1-2026-calendar-decision",
-      "published": "2026-11-10T11:23:00Z"
-    },
-    {
-      "id": "2026-11-10-ferrari-nero-giallo-las-vegas",
-      "title": "Ferrari in nero e giallo a Las Vegas: nuova divisa per Hamilton e Leclerc",
-      "summary": "Per il weekend sulla Strip la Scuderia abbandona il classico rosso nell'abbigliamento del team: insieme a PUMA ha preparato una collezione nera con dettagli gialli, con maglia e cappellino dedicati ai due piloti.",
-      "tag": "Ferrari",
-      "source": "Formula1.it",
-      "url": "https://www.formula1.it/news/33893/1/ferrari-una-veste-inedita-per-las-vegas-ecco-la-nuova-collezione",
-      "published": "2026-11-10T09:28:00Z"
-    },
-    {
-      "id": "2026-11-09-norris-gomme-las-vegas",
-      "title": "Norris teme Las Vegas: con il freddo le gomme 2026 saranno difficilissime",
-      "summary": "Il vincitore di Interlagos prevede un weekend complicato sul circuito della Strip, dove le basse temperature metteranno in crisi pneumatici dalla finestra di utilizzo molto stretta. Preoccupazioni simili sono arrivate anche da Verstappen e Hadjar.",
-      "tag": "Gare",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/f1-today-red-bull-reveals-verstappen-hadjar-team-order-plan-as-norris-warns-of-las-vegas-trouble/",
-      "published": "2026-11-09T22:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-21T18:50:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

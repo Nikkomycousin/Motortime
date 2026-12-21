@@ -21,6 +21,16 @@
       "top": false
     },
     {
+      "id": "2026-12-17-gradient-vanier-daytona",
+      "title": "Gradient Racing al completo per Daytona: arriva Zachary Vanier",
+      "summary": "Vanier si unisce a Hand, Altzman e Bechtolsheimer sulla Ford Mustang GT3 #66 iscritta in GTD alla Rolex 24.",
+      "tag": "Piloti",
+      "source": "IMSA",
+      "url": "https://www.imsa.com/news/2026/december/17/gradient-racing-completes-rolex-24-at-daytona-driver-lineup-with-zachary-vanier",
+      "published": "2026-12-17T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-11-test-daytona-bmw-porsche",
       "title": "Test di Daytona: BMW e Porsche Penske davanti nelle ultime sessioni",
       "summary": "Due giorni di prove a Daytona in vista della 24 Ore, con condizioni variabili il primo giorno. Cadillac ha monopolizzato la seconda sessione, mentre BMW e Porsche Penske hanno firmato i migliori tempi delle sessioni conclusive.",
@@ -171,7 +181,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T18:50:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",

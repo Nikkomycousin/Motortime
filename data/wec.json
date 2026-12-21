@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-18-wrt-lmgt3-gilbert-rueda",
+      "title": "WRT completa la LMGT3 2027: Gilbert e Rueda con Klingmann sulla BMW #84",
+      "summary": "Equipaggio tutto nuovo per la seconda M4 della squadra belga. Sulla vettura gemella #69 correranno McIntosh, Thompson e Max Hesse.",
+      "tag": "Team",
+      "source": "dailysportscar",
+      "url": "https://www.dailysportscar.com/2026/12/18/team-wrt-finalises-lmgt3-roster.html",
+      "published": "2026-12-18T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-12-gala-fia-campioni-wec",
       "title": "Gala FIA a Shanghai: premiati Toyota e i campioni del Mondiale Endurance 2026",
       "summary": "Alla cerimonia di fine anno della FIA in Cina hanno ricevuto i trofei Buemi, Hartley e Hirakawa, iridati in Hypercar con la Toyota #8, insieme ai vincitori della LMGT3. Toyota ha ritirato anche il titolo costruttori.",
@@ -365,7 +375,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T18:50:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "nextGp": {
       "name": "Qatar 1812 km",
       "circuit": "Lusail",
@@ -384,7 +394,7 @@
   "results": {
     "gp": "6 Ore di Monza",
     "round": 8,
-    "updated": "2026-11-08T17:00:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "summary": "La Cadillac #38 di Aitken, Bamber e Bourdais ha vinto la 6 Ore di Monza, finale di stagione, dopo aver preso il comando già nelle prime fasi e averlo difeso fino alla bandiera a scacchi dall'Alpine #36 di Martins e Gounon, seconda a 5,6 secondi nell'ultima gara del marchio francese. Il podio è stato completato dalla Ferrari #51, promossa dopo la penalità di 20 secondi inflitta all'Aston Martin #007 per le pressioni delle gomme. La Toyota #8 di Buemi, Hartley e Hirakawa, solo 11ª, si è laureata campione del mondo Hypercar davanti alla gemella #7. Classifica ancora provvisoria: restano aperte alcune indagini dei commissari. In LMGT3 la Porsche #92 di Manthey (Shahin, Pera, Lietz) ha vinto per appena 0,27 secondi sull'Aston Martin #23, mentre il terzo posto della Corvette #33 ha dato a TF Sport e a Jonny Edgar i titoli di classe.",
     "tabs": [
       {
@@ -595,6 +605,54 @@
             "team": "Lexus #78 (Akkodis ASP)",
             "gap": "+1:06.344",
             "points": 2
+          },
+          {
+            "pos": "11",
+            "name": "Yoluç · Dempsey · Eastwood",
+            "team": "Corvette #34 (Racing Team Turkey by TF)",
+            "gap": "173 giri"
+          },
+          {
+            "pos": "12",
+            "name": "Powell · Priaulx · Tuck",
+            "team": "Ford #77 (Proton Competition)",
+            "gap": "+1 giro"
+          },
+          {
+            "pos": "13",
+            "name": "Au · Fleming · Kirchhöfer",
+            "team": "McLaren #10 (Garage 59)",
+            "gap": "+2 giri"
+          },
+          {
+            "pos": "RIT",
+            "name": "Gattuso · Levorato · Sargeant",
+            "team": "Ford #88 (Proton Competition)",
+            "gap": "guasto all'anteriore, 166 giri"
+          },
+          {
+            "pos": "RIT",
+            "name": "López · Schmid · Umbrărescu",
+            "team": "Lexus #87 (Akkodis ASP)",
+            "gap": "radiatore, 76 giri"
+          },
+          {
+            "pos": "RIT",
+            "name": "Castellacci · Flohr · Rigon",
+            "team": "Ferrari #54 (Vista AF Corse)",
+            "gap": "problema meccanico, 69 giri"
+          },
+          {
+            "pos": "RIT",
+            "name": "Gehrsitz · Goethe · West",
+            "team": "McLaren #58 (Garage 59)",
+            "gap": "danni da contatto, 42 giri"
+          },
+          {
+            "pos": "RIT",
+            "name": "Farfus · Gelael · Leung",
+            "team": "BMW #32 (Team WRT)",
+            "gap": "incidente, 41 giri"
           }
         ]
       },
@@ -619,19 +677,19 @@
             "pos": "3",
             "name": "Bamber · Bourdais · Aitken",
             "team": "Cadillac #38",
-            "time": "—"
+            "time": "1:33.541"
           },
           {
             "pos": "4",
             "name": "Pier Guidi · Calado · Giovinazzi",
             "team": "Ferrari #51",
-            "time": "—"
+            "time": "1:33.573"
           },
           {
             "pos": "5",
             "name": "Duval · Jakobsen · Pourchaire",
             "team": "Peugeot #94",
-            "time": "—"
+            "time": "1:33.617"
           },
           {
             "pos": "6",
@@ -643,77 +701,201 @@
             "pos": "7",
             "name": "Stevens · Nato · Lynn",
             "team": "Cadillac #12",
-            "time": "—"
+            "time": "1:33.900"
           },
           {
             "pos": "8",
             "name": "Ye · Kubica · Hanson",
             "team": "Ferrari #83 (AF Corse)",
-            "time": "—"
+            "time": "1:33.922"
           },
           {
             "pos": "9",
             "name": "di Resta · Cassidy · Quinn",
             "team": "Peugeot #93",
-            "time": "—"
+            "time": "1:34.084"
           },
           {
             "pos": "10",
             "name": "Frijns · Rast · van der Linde",
             "team": "BMW #20",
-            "time": "—"
+            "time": "1:34.415"
           },
           {
             "pos": "11",
             "name": "Milesi · Habsburg",
             "team": "Alpine #35",
-            "time": "—",
-            "note": "Eliminata in Q1"
+            "time": "1:34.438",
+            "note": "tempo in qualifica"
           },
           {
             "pos": "12",
             "name": "Riberas · Sørensen",
             "team": "Aston Martin #009",
-            "time": "—",
-            "note": "Eliminata in Q1"
+            "time": "1:34.492",
+            "note": "tempo in qualifica"
           },
           {
             "pos": "13",
             "name": "Lotterer · Derani · Jaubert",
             "team": "Genesis #17",
-            "time": "—",
-            "note": "Eliminata in Q1"
+            "time": "1:34.567",
+            "note": "tempo in qualifica"
           },
           {
             "pos": "14",
             "name": "Tincknell · Gamble",
             "team": "Aston Martin #007",
-            "time": "—",
-            "note": "Eliminata in Q1"
+            "time": "1:34.627",
+            "note": "tempo in qualifica"
           },
           {
             "pos": "15",
             "name": "Buemi · Hartley · Hirakawa",
             "team": "Toyota #8",
-            "time": "—",
-            "note": "Eliminata in Q1"
+            "time": "1:34.734",
+            "note": "tempo in qualifica"
           },
           {
             "pos": "16",
             "name": "Conway · Kobayashi · de Vries",
             "team": "Toyota #7",
-            "time": "—",
-            "note": "Eliminata in Q1"
+            "time": "1:35.065",
+            "note": "tempo in qualifica"
           },
           {
             "pos": "17",
             "name": "Magnussen · Marciello · Vanthoor",
             "team": "BMW #15",
-            "time": "—",
-            "note": "Eliminata in Q1"
+            "time": "1:35.339",
+            "note": "tempo in qualifica"
           }
         ],
         "cls": "Hypercar"
+      },
+      {
+        "label": "Hyperpole",
+        "cls": "LMGT3",
+        "kind": "quali",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "David · Van Rompuy",
+            "team": "Lexus #78 (Akkodis ASP)",
+            "time": "1:47.523",
+            "note": "Pole di classe"
+          },
+          {
+            "pos": "2",
+            "name": "Edgar · Keating · Catsburg",
+            "team": "Corvette #33 (TF Sport)",
+            "time": "1:47.537"
+          },
+          {
+            "pos": "3",
+            "name": "Powell · Priaulx · Tuck",
+            "team": "Ford #77 (Proton Competition)",
+            "time": "1:47.595"
+          },
+          {
+            "pos": "4",
+            "name": "Adam · Newell · Barrichello",
+            "team": "Aston Martin #23 (Heart of Racing)",
+            "time": "1:47.701"
+          },
+          {
+            "pos": "5",
+            "name": "López · Schmid · Umbrărescu",
+            "team": "Lexus #87 (Akkodis ASP)",
+            "time": "1:47.733"
+          },
+          {
+            "pos": "6",
+            "name": "James · Drudi · Robichon",
+            "team": "Aston Martin #27 (Heart of Racing)",
+            "time": "1:47.760"
+          },
+          {
+            "pos": "7",
+            "name": "Gattuso · Levorato · Sargeant",
+            "team": "Ford #88 (Proton Competition)",
+            "time": "1:47.768"
+          },
+          {
+            "pos": "8",
+            "name": "Andrade · Berry · Martin",
+            "team": "Mercedes-AMG #61 (Iron Lynx)",
+            "time": "1:48.037"
+          },
+          {
+            "pos": "9",
+            "name": "Boguslavskiy · Cottingham · Güven",
+            "team": "Porsche #91 (Manthey DK Engineering)",
+            "time": "1:48.084"
+          },
+          {
+            "pos": "10",
+            "name": "Yoluç · Dempsey · Eastwood",
+            "team": "Corvette #34 (Racing Team Turkey by TF)",
+            "time": "1:49.363"
+          },
+          {
+            "pos": "11",
+            "name": "Shahin · Pera · Lietz",
+            "team": "Porsche #92 (Manthey)",
+            "time": "1:50.820",
+            "note": "tempo in qualifica"
+          },
+          {
+            "pos": "12",
+            "name": "Farfus · Gelael · Leung",
+            "team": "BMW #32 (Team WRT)",
+            "time": "1:51.047",
+            "note": "tempo in qualifica"
+          },
+          {
+            "pos": "13",
+            "name": "Cressoni · Hodenius · Zelger",
+            "team": "Mercedes-AMG #79 (Iron Lynx)",
+            "time": "1:51.190",
+            "note": "tempo in qualifica"
+          },
+          {
+            "pos": "14",
+            "name": "Gehrsitz · Goethe · West",
+            "team": "McLaren #58 (Garage 59)",
+            "time": "1:51.285",
+            "note": "tempo in qualifica"
+          },
+          {
+            "pos": "15",
+            "name": "Castellacci · Flohr · Rigon",
+            "team": "Ferrari #54 (Vista AF Corse)",
+            "time": "1:51.315",
+            "note": "tempo in qualifica"
+          },
+          {
+            "pos": "16",
+            "name": "McIntosh · Harper · Thompson",
+            "team": "BMW #69 (Team WRT)",
+            "time": "1:51.332",
+            "note": "tempo in qualifica"
+          },
+          {
+            "pos": "17",
+            "name": "Au · Fleming · Kirchhöfer",
+            "team": "McLaren #10 (Garage 59)",
+            "time": "—",
+            "note": "nessun tempo"
+          },
+          {
+            "pos": "18",
+            "name": "Hériau · Mann · Rovera",
+            "team": "Ferrari #21 (Vista AF Corse)",
+            "time": "—",
+            "note": "nessun tempo"
+          }
+        ]
       }
     ]
   },

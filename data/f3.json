@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-17-nakamura-prema-f3-2027",
+      "title": "Nakamura passa a Prema e completa la squadra per la F3 2027",
+      "summary": "Il giapponese, vincitore della Sprint di Spa e 14° in campionato con Hitech, affronterà la seconda stagione accanto a Martin Molnár e Alex Powell.",
+      "tag": "Mercato",
+      "source": "Formula Scout",
+      "url": "https://formulascout.com/nakamura-moves-to-prema-for-2027-ahead-of-second-campaign-in-formula-3/141939",
+      "published": "2026-12-17T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-16-bhirombhakdi-dams-f3-2027",
+      "title": "Bhirombhakdi resta con DAMS per la seconda stagione in F3",
+      "summary": "Il pilota thailandese prosegue con la squadra francese anche nel 2027, dopo un anno di debutto chiuso senza punti.",
+      "tag": "Mercato",
+      "source": "Formula Scout",
+      "url": "https://formulascout.com/bhirombhakdi-returns-for-second-season-with-dams-for-2027-formula-3-season/141923",
+      "published": "2026-12-16T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-07-molnar-prema-f3-2027",
       "title": "Molnár sarà al via del Mondiale F3 2027 con Prema",
       "summary": "Il giovane pilota è stato confermato da Prema per la prossima stagione di Formula 3.",
@@ -62,7 +82,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T18:50:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -82,7 +102,7 @@
   "results": {
     "gp": "Madrid (Spagna)",
     "round": 9,
-    "updated": "2026-09-13T13:00:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "summary": "Finale di stagione al Madring con tre gare. Naël domina la Sprint davanti alle due Prema di Wharton e Powell, poi Clerot coglie il primo successo in F3 nella Feature 1, in cui il ritiro di Slater consegna il titolo a squadre alla Campos e porta Ugochukwu alla pari in classifica. Nella Feature 2 Taponen vince partendo dalla pole, mentre il secondo posto basta a Ugochukwu per laurearsi campione con 14 punti su Slater, solo ottavo.",
     "podium": [
       {
@@ -545,11 +565,113 @@
             "points": 1
           },
           {
+            "pos": "11",
+            "name": "Pedro Clerot",
+            "team": "Rodin Motorsport",
+            "gap": "—"
+          },
+          {
+            "pos": "12",
+            "name": "Matteo De Palo",
+            "team": "Trident",
+            "gap": "—"
+          },
+          {
+            "pos": "13",
+            "name": "Fionn McLaughlin",
+            "team": "Hitech",
+            "gap": "—"
+          },
+          {
+            "pos": "14",
+            "name": "Mattia Colnaghi",
+            "team": "MP Motorsport",
+            "gap": "—"
+          },
+          {
             "pos": "15",
             "name": "Enzo Deligny",
             "team": "Van Amersfoort Racing",
             "gap": "—",
             "note": "10s di penalità"
+          },
+          {
+            "pos": "16",
+            "name": "Yevan David",
+            "team": "AIX Racing",
+            "gap": "—"
+          },
+          {
+            "pos": "17",
+            "name": "Hiyu Yamakoshi",
+            "team": "Van Amersfoort Racing",
+            "gap": "—"
+          },
+          {
+            "pos": "18",
+            "name": "Freddie Slater",
+            "team": "Trident",
+            "gap": "—"
+          },
+          {
+            "pos": "19",
+            "name": "Maciej Gładysz",
+            "team": "ART Grand Prix",
+            "gap": "—"
+          },
+          {
+            "pos": "20",
+            "name": "Noah Strømsted",
+            "team": "Trident",
+            "gap": "—"
+          },
+          {
+            "pos": "21",
+            "name": "Brando Badoer",
+            "team": "Rodin Motorsport",
+            "gap": "—"
+          },
+          {
+            "pos": "22",
+            "name": "José Garfias",
+            "team": "Prema Racing",
+            "gap": "—"
+          },
+          {
+            "pos": "23",
+            "name": "Nicola Lacorte",
+            "team": "DAMS Lucas Oil",
+            "gap": "—"
+          },
+          {
+            "pos": "24",
+            "name": "Kanato Le",
+            "team": "ART Grand Prix",
+            "gap": "—"
+          },
+          {
+            "pos": "25",
+            "name": "Fernando Barrichello",
+            "team": "AIX Racing",
+            "gap": "—"
+          },
+          {
+            "pos": "26",
+            "name": "Michael Shin",
+            "team": "Hitech",
+            "gap": "—"
+          },
+          {
+            "pos": "27",
+            "name": "Nandhavud Bhirombhakdi",
+            "team": "DAMS Lucas Oil",
+            "gap": "—"
+          },
+          {
+            "pos": "28",
+            "name": "Niccolò Maccagnani",
+            "team": "Rodin Motorsport",
+            "gap": "—"
           }
         ]
       },

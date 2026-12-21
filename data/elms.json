@@ -42,7 +42,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T18:50:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "nextGp": {
       "name": "4 Ore di Barcellona",
       "circuit": "Circuit de Barcelona-Catalunya",
@@ -65,7 +65,7 @@
   "results": {
     "gp": "4 Ore di Portimão",
     "round": 6,
-    "updated": "2026-11-18T13:58:00Z",
+    "updated": "2026-12-21T20:51:00Z",
     "summary": "Gran finale della stagione 2026 all'Algarve International Circuit, sabato 10 ottobre. In LMP2 la Oreca #22 di United Autosports (Hanley, Peebles, Saucy) ha vinto partendo dalla pole e ha conquistato il titolo, mentre in Pro-Am la #20 di Algarve Pro Racing ha vinto gara e campionato. CLX Motorsport ha dominato la LMP3 con un giro di vantaggio, confermando Lanchère campione per il secondo anno di fila. In LMGT3 ha vinto la Porsche #75 di Proton, ma il secondo posto è bastato alla Corvette #33 di TF Sport per il titolo.",
     "tabs": [
       {
@@ -432,9 +432,150 @@
         "rows": [
           {
             "pos": "1",
-            "name": "Peebles",
+            "name": "Hanley · Peebles · Saucy",
             "team": "Oreca #22 (United Autosports)",
-            "time": ""
+            "time": "1:31.140",
+            "note": "Pole di classe"
+          },
+          {
+            "pos": "2",
+            "name": "Kaiser · Hughes · Lynn",
+            "team": "Oreca #25 (Algarve Pro Racing)",
+            "time": "1:31.563"
+          },
+          {
+            "pos": "3",
+            "name": "Gray · Masson · Rousset",
+            "team": "Oreca #29 (Forestier Racing by Panis)",
+            "time": "1:31.606"
+          },
+          {
+            "pos": "4",
+            "name": "Lafargue · van Uitert · Chatin",
+            "team": "Oreca #28 (IDEC Sport)",
+            "time": "1:31.770"
+          },
+          {
+            "pos": "5",
+            "name": "Chadwick · Rinicella · Hörr",
+            "team": "Oreca #18 (IDEC Sport)",
+            "time": "1:31.979"
+          },
+          {
+            "pos": "6",
+            "name": "Cullen · Lomko · Fittipaldi",
+            "team": "Oreca #10 (Vector Sport)",
+            "time": "1:32.090"
+          },
+          {
+            "pos": "7",
+            "name": "Ried · Priaulx · Rockenfeller",
+            "team": "Oreca #9 (Proton Competition)",
+            "time": "1:32.187"
+          },
+          {
+            "pos": "8",
+            "name": "Pearson · Nissany · Derani",
+            "team": "Oreca #24 (Nielsen Racing)",
+            "time": "1:32.392"
+          },
+          {
+            "pos": "9",
+            "name": "Śmiechowski · Dillmann · Yelloly",
+            "team": "Oreca #43 (Inter Europol Competition)",
+            "time": "1:32.435"
+          },
+          {
+            "pos": "10",
+            "name": "Closmenil · Jensen · Aguilera",
+            "team": "Oreca #37 (CLX Motorsport)",
+            "time": "1:32.441"
+          },
+          {
+            "pos": "11",
+            "name": "Garg · de Gerus",
+            "team": "Oreca #34 (Inter Europol Competition)",
+            "time": "1:32.581"
+          }
+        ]
+      },
+      {
+        "label": "Qualifiche",
+        "cls": "LMP2 Pro-Am",
+        "kind": "quali",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Glorieux · Hernandez · Vautier",
+            "team": "Oreca #3 (DKR Engineering)",
+            "time": "1:33.057",
+            "note": "Pole di classe"
+          },
+          {
+            "pos": "2",
+            "name": "Roda · Verschoor · Pin",
+            "team": "Oreca #30 (Duqueine Team)",
+            "time": "1:33.323"
+          },
+          {
+            "pos": "3",
+            "name": "Jensen · Trulli · Jakobsen",
+            "team": "Oreca #20 (Algarve Pro Racing)",
+            "time": "1:33.482"
+          },
+          {
+            "pos": "4",
+            "name": "Thomas · Meguetounif · Huffaker",
+            "team": "Oreca #14 (TDS Racing)",
+            "time": "1:33.738"
+          },
+          {
+            "pos": "5",
+            "name": "Møller · Bölükbaşı · Fluxá",
+            "team": "Oreca #7 (Vector Sport)",
+            "time": "1:33.757"
+          },
+          {
+            "pos": "6",
+            "name": "Falb · Espírito Santo · Koen",
+            "team": "Oreca #19 (Rossa Racing by Virage)",
+            "time": "1:33.774"
+          },
+          {
+            "pos": "7",
+            "name": "Kolovos · Habsburg · Milesi",
+            "team": "Oreca #47 (CLX Motorsport)",
+            "time": "1:33.780"
+          },
+          {
+            "pos": "8",
+            "name": "Schneider · Sato · Jarvis",
+            "team": "Oreca #21 (United Autosports)",
+            "time": "1:34.352"
+          },
+          {
+            "pos": "9",
+            "name": "Perrodo · Vaxivière · Fuoco",
+            "team": "Oreca #83 (AF Corse)",
+            "time": "1:34.446"
+          },
+          {
+            "pos": "10",
+            "name": "H. Felbermayr · H. F. Felbermayr · Binder",
+            "team": "Oreca #88 (Proton Competition)",
+            "time": "1:34.785"
+          },
+          {
+            "pos": "11",
+            "name": "Lendoudis · Quinn · Allen",
+            "team": "Oreca #27 (Nielsen Racing)",
+            "time": "1:35.898"
+          },
+          {
+            "pos": "12",
+            "name": "Hyett · Delétraz · Cameron",
+            "team": "Oreca #99 (AO by TF)",
+            "time": "1:36.805"
           }
         ]
       },
@@ -447,7 +588,62 @@
             "pos": "1",
             "name": "Lanchère · Jacoby · Iglesias",
             "team": "Ligier #17 (CLX Motorsport)",
-            "time": ""
+            "time": "1:38.835",
+            "note": "Pole di classe"
+          },
+          {
+            "pos": "2",
+            "name": "Cautela · Rodella · Gaarde Pedersen",
+            "team": "Ligier #5 (Rinaldi Racing)",
+            "time": "1:39.124"
+          },
+          {
+            "pos": "3",
+            "name": "Bukhantsov · Cubides Olarte · Chou",
+            "team": "Ligier #13 (Inter Europol Competition)",
+            "time": "1:39.261"
+          },
+          {
+            "pos": "4",
+            "name": "Michal · Provost · Schwarze",
+            "team": "Duqueine #85 (R-ace GP)",
+            "time": "1:39.569"
+          },
+          {
+            "pos": "5",
+            "name": "Rammo · Favre · Henrion",
+            "team": "Ligier #4 (DKR Engineering)",
+            "time": "1:39.722"
+          },
+          {
+            "pos": "6",
+            "name": "Stern · Quintarelli · Nogales",
+            "team": "Ligier #8 (Team Virage)",
+            "time": "1:39.777"
+          },
+          {
+            "pos": "7",
+            "name": "Meichtry · Ried · Kristensen",
+            "team": "Ligier #31 (Racing Spirit of Léman)",
+            "time": "1:39.802"
+          },
+          {
+            "pos": "8",
+            "name": "Bell · Dedecker · van der Snel",
+            "team": "Ligier #11 (EuroInternational)",
+            "time": "1:39.820"
+          },
+          {
+            "pos": "9",
+            "name": "Adcock · Tribaudini · Briggs",
+            "team": "Ligier #68 (M Racing)",
+            "time": "1:39.884"
+          },
+          {
+            "pos": "10",
+            "name": "Woodward · Fecury · Gravlund",
+            "team": "Ligier #35 (Ultimate)",
+            "time": "1:40.075"
           }
         ]
       },
@@ -460,7 +656,86 @@
             "pos": "1",
             "name": "Al-Khelaifi · Hanses · Aron",
             "team": "Mercedes-AMG #62 (Team Qatar by Iron Lynx)",
-            "time": ""
+            "time": "1:43.151",
+            "note": "Pole di classe"
+          },
+          {
+            "pos": "2",
+            "name": "Mateu · Fossard · Hasse-Clot",
+            "team": "Aston Martin #59 (Racing Spirit of Léman)",
+            "time": "1:43.213"
+          },
+          {
+            "pos": "3",
+            "name": "Kurzejewski · Sargent · Lietz",
+            "team": "Porsche #75 (Proton Competition)",
+            "time": "1:43.343"
+          },
+          {
+            "pos": "4",
+            "name": "Kimura · Jaubert · Serra",
+            "team": "Ferrari #57 (Kessel Racing)",
+            "time": "1:43.491"
+          },
+          {
+            "pos": "5",
+            "name": "Gilbert · Rueda · Leroux",
+            "team": "Ferrari #74 (Kessel Racing)",
+            "time": "1:43.557"
+          },
+          {
+            "pos": "6",
+            "name": "McDonald · Udell · Eastwood",
+            "team": "Corvette #33 (TF Sport)",
+            "time": "1:43.636"
+          },
+          {
+            "pos": "7",
+            "name": "Toledo · Wadoux · Agostini",
+            "team": "Ferrari #50 (Richard Mille AF Corse)",
+            "time": "1:43.755"
+          },
+          {
+            "pos": "8",
+            "name": "Cameron · Perel · Griffin",
+            "team": "Ferrari #55 (Spirit of Race)",
+            "time": "1:43.772"
+          },
+          {
+            "pos": "9",
+            "name": "Berry · van Eijndhoven · King",
+            "team": "Porsche #77 (Proton Competition)",
+            "time": "1:43.787"
+          },
+          {
+            "pos": "10",
+            "name": "Naran · Andrade · Sette Câmara",
+            "team": "Mercedes-AMG #63 (Iron Lynx)",
+            "time": "1:43.959"
+          },
+          {
+            "pos": "11",
+            "name": "Moritz · Paque · Bachler",
+            "team": "Porsche #54 (High Class Racing)",
+            "time": "1:44.005"
+          },
+          {
+            "pos": "12",
+            "name": "Wainwright · Hanafin · Jansen",
+            "team": "Ferrari #86 (GR Racing)",
+            "time": "1:44.841"
+          },
+          {
+            "pos": "13",
+            "name": "Samani · Laursen · Rigon",
+            "team": "Ferrari #51 (AF Corse)",
+            "time": "1:44.893"
+          },
+          {
+            "pos": "14",
+            "name": "Birch · Patterson · Boyd",
+            "team": "McLaren #23 (United Autosports)",
+            "time": "1:45.062"
           }
         ]
       }
