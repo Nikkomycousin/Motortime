@@ -121,6 +121,16 @@
       "top": false
     },
     {
+      "id": "2026-12-15-tom-hart-ingegnere-verstappen",
+      "title": "Red Bull, Tom Hart sarà il nuovo ingegnere di pista di Verstappen",
+      "summary": "Dal gennaio 2027 prende il posto di Lambiase, che ha già lasciato la squadra. Hart lavora con l'olandese dal 2021 e lo ha già seguito al muretto in alcune gare del 2026; Tom McCullough diventa responsabile dell'attività in pista.",
+      "tag": "Red Bull",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/red-bull-2027-reorganisation/",
+      "published": "2026-12-15T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-14-ferrari-dopo-vasseur-candidati",
       "title": "Ferrari, la scelta del nuovo team principal entro l'inizio del 2027",
       "summary": "Dopo le dimissioni di Vasseur, Maranello punta a indicare il successore prima del via della prossima stagione. Tra i nomi che circolano ci sono Massimo Rivola, Antonello Coletta e Christian Horner, mentre Vigna guida la squadra ad interim.",
@@ -1150,19 +1160,10 @@
       "source": "L'Altra Imola",
       "url": "https://www.laltraimola.it/2026/11/10/f1-sfuma-lipotesi-imola-la-fia-conferma-i-gran-premi-di-qatar-e-abu-dhabi/",
       "published": "2026-11-10T12:54:00Z"
-    },
-    {
-      "id": "2026-11-10-aduo-terzo-periodo",
-      "title": "ADUO, terzo periodo: la FIA non concede nuovi aiuti ai motoristi",
-      "summary": "La revisione FIA sulle gare da Zandvoort ad Austin lascia invariate le concessioni: Red Bull Powertrains resta il riferimento, Mercedes ha un'omologazione extra, mentre Ferrari, Audi e Honda mantengono il pacchetto massimo. La prossima verifica riguarderà le prime sei gare del 2027.",
-      "tag": "Paddock",
-      "source": "Sky Sport",
-      "url": "https://sport.sky.it/formula-1/2026/11/10/f1-risultati-aduo-2026-power-unit-fia",
-      "published": "2026-11-10T12:38:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-21T20:51:00Z",
+    "updated": "2026-12-21T22:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

@@ -52,14 +52,13 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T20:51:00Z",
+    "updated": "2026-12-21T22:48:00Z",
     "nextGp": {
       "name": "4 Ore di Jerez – Gara 1",
       "circuit": "Circuito de Jerez",
-      "date": "2027-01-15T23:00:00Z",
-      "dateOnly": true,
+      "date": "2027-01-16T13:00:00Z",
       "label": "Gara 1",
-      "note": "Gara 2 domenica 17 gennaio"
+      "note": "Gara 2 domenica 17 gennaio alle 14:00"
     }
   },
   "weekend": {
@@ -67,10 +66,61 @@
     "circuit": "Circuito de Jerez – Ángel Nieto",
     "lat": 36.71,
     "lon": -6.03,
-    "updated": "2026-11-15T18:55:00Z",
+    "updated": "2026-12-21T22:48:00Z",
     "freeChannel": "Dove vederla",
     "tv8note": "Nessuna diretta TV in chiaro in Italia: di solito la serie trasmette le gare in streaming gratuito sui suoi canali ufficiali (sito e YouTube).",
-    "sessions": []
+    "sessions": [
+      {
+        "name": "Prove libere 1",
+        "start": "2027-01-15T09:30:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": false
+      },
+      {
+        "name": "Prove libere 2",
+        "start": "2027-01-15T13:00:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": false
+      },
+      {
+        "name": "Qualifiche GT3 (Gara 1)",
+        "start": "2027-01-15T15:50:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": true
+      },
+      {
+        "name": "Qualifiche GT3 (Gara 2)",
+        "start": "2027-01-15T16:15:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": true
+      },
+      {
+        "name": "Qualifiche Hypercar e LMP2 (Gara 1)",
+        "start": "2027-01-15T16:40:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": true
+      },
+      {
+        "name": "Qualifiche Hypercar e LMP2 (Gara 2)",
+        "start": "2027-01-15T17:05:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": true
+      },
+      {
+        "name": "Gara 1 (4 Ore)",
+        "start": "2027-01-16T13:00:00Z",
+        "end": "2027-01-16T17:00:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": true
+      },
+      {
+        "name": "Gara 2 (4 Ore)",
+        "start": "2027-01-17T13:00:00Z",
+        "end": "2027-01-17T17:00:00Z",
+        "live": "Streaming sui canali ufficiali della serie",
+        "key": true
+      }
+    ]
   },
   "results": {
     "gp": "4 Ore di Le Castellet",
