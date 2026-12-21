@@ -181,7 +181,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T22:48:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
@@ -204,7 +204,7 @@
   "results": {
     "gp": "Petit Le Mans",
     "round": 11,
-    "updated": "2026-11-17T19:50:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "summary": "La finale 2026 a Road Atlanta, segnata da un numero record di neutralizzazioni, ha regalato alla Porsche il primo successo assoluto al Petit Le Mans: la 963 #6 di Penske con Campbell, Estre e Laurens Vanthoor ha preceduto di appena 1,2 secondi la BMW #24 di WRT, con le Cadillac di Wayne Taylor Racing terza e quarta. La pole era andata a Tom Blomqvist con l'Acura di Meyer Shank. In LMP2 ha vinto la #04 di CrowdStrike by APR, in GTD Pro l'Aston Martin #68 di Car Blanche e in GTD la Mercedes-AMG #57 di Winward Racing. I titoli sono andati a Cadillac Whelen (GTP), Paul Miller Racing (GTD Pro), CrowdStrike by APR (LMP2) e Winward Racing (GTD).",
     "tabs": [
       {
@@ -568,14 +568,101 @@
             "pos": "1",
             "name": "Blomqvist",
             "team": "Acura #60 (Meyer Shank Racing)",
+            "time": "1:09.703"
+          },
+          {
+            "pos": "2",
+            "name": "Yelloly",
+            "team": "Acura #93 (Meyer Shank Racing)",
+            "time": "1:09.925",
+            "note": "Prima fila tutta Acura"
+          },
+          {
+            "pos": "3",
+            "name": "van der Linde",
+            "team": "BMW #24 (BMW M Team WRT)",
+            "time": "1:10.082"
+          },
+          {
+            "pos": "4",
+            "name": "Aitken",
+            "team": "Cadillac #31 (Cadillac Whelen)",
+            "time": ""
+          },
+          {
+            "pos": "5",
+            "name": "L. Vanthoor",
+            "team": "Porsche #6 (Porsche Penske Motorsport)",
+            "time": "1:10.248"
+          },
+          {
+            "pos": "6",
+            "name": "Delétraz",
+            "team": "Cadillac #40 (Cadillac Wayne Taylor Racing)",
+            "time": ""
+          }
+        ]
+      },
+      {
+        "label": "Qualifiche",
+        "cls": "LMP2",
+        "kind": "quali",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Hyett",
+            "team": "Oreca #99 (AO Racing)",
             "time": ""
           },
           {
             "pos": "2",
-            "name": "Yelloly · van der Zande",
-            "team": "Acura #93 (Meyer Shank Racing)",
-            "time": "",
-            "note": "Prima fila tutta Acura"
+            "name": "Clarke",
+            "team": "Oreca #43 (Inter Europol Competition)",
+            "time": "+0.223"
+          },
+          {
+            "pos": "3",
+            "name": "Goikhberg",
+            "team": "Oreca #52 (Bryan Herta Autosport with PR1/Mathiasen)",
+            "time": ""
+          }
+        ]
+      },
+      {
+        "label": "Qualifiche",
+        "cls": "GTD Pro",
+        "kind": "quali",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Verhagen",
+            "team": "BMW #1 (Paul Miller Racing)",
+            "time": "1:18.194"
+          },
+          {
+            "pos": "2",
+            "name": "Drudi",
+            "team": "Aston Martin #68 (Car Blanche)",
+            "time": "+0.144"
+          }
+        ]
+      },
+      {
+        "label": "Qualifiche",
+        "cls": "GTD",
+        "kind": "quali",
+        "rows": [
+          {
+            "pos": "1",
+            "name": "Ellis",
+            "team": "Mercedes-AMG #57 (Winward Racing)",
+            "time": "1:18.674"
+          },
+          {
+            "pos": "2",
+            "name": "Fuoco",
+            "team": "Ferrari #21 (AF Corse)",
+            "time": "+0.161"
           }
         ]
       }

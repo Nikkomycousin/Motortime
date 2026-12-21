@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-16-dunne-indycar-coyne-2027",
+      "title": "Il campione F2 Alex Dunne va in IndyCar: nel 2027 correrà con Dale Coyne",
+      "summary": "Senza un sedile in Formula 1, l'irlandese sbarca negli Stati Uniti: guiderà la Honda #18 per tutta la stagione, accanto al campione Indy NXT Nikita Johnson.",
+      "tag": "Mercato",
+      "source": "IndyCar",
+      "url": "https://www.indycar.com/news/2026/12/12-16-dcr-news",
+      "published": "2026-12-16T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-08-tsuboi-prema-f2-2027",
       "title": "Sho Tsuboi passa in Formula 2 con Prema per il 2027",
       "summary": "Il campione giapponese della Super GT e della Super Formula approda in F2 a oltre trent'anni, più anziano di gran parte dei piloti di F1.",
@@ -302,7 +312,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T22:48:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",

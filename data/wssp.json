@@ -62,7 +62,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T22:48:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
@@ -75,9 +75,11 @@
   "weekend": {
     "gp": "Round d'Australia",
     "circuit": "Phillip Island Grand Prix Circuit",
-    "updated": "2026-11-11T15:50:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "tv8note": "Nel 2026 la Supersport è stata trasmessa in Italia su Sky Sport MotoGP e NOW; la copertura televisiva del 2027, anche in chiaro, non è ancora stata comunicata.",
-    "sessions": []
+    "sessions": [],
+    "lat": -38.5,
+    "lon": 145.24
   },
   "results": {
     "gp": "Round di Jerez",

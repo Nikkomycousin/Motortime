@@ -41,6 +41,16 @@
       "top": false
     },
     {
+      "id": "2026-10-19-maccagnani-trident-2027",
+      "title": "Maccagnani promosso in F3: stagione completa con Trident nel 2027",
+      "summary": "Il giovane italiano della Ferrari Driver Academy, già visto in alcune gare del 2026, disputerà il suo primo campionato intero con la squadra italiana.",
+      "tag": "Mercato",
+      "source": "Trident Motorsport",
+      "url": "https://www.tridentmotorsport.com/en/news/trident-motorsport-announces-niccol%C3%B2-maccagnani-for-the-2027-fia-f3-championship.html",
+      "published": "2026-10-19T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-10-19-gowda-ln4-fusion",
       "title": "Dion Gowda debutta in F3 nel 2027 con il team di Lando Norris",
       "summary": "Il diciottenne indiano, campione rookie della FRECA 2025, correrà con LN4 Fusion, la nuova squadra di Norris che rileva il posto di AIX Racing. Suoi compagni saranno James Egozi e Gabriel Gomez.",
@@ -92,7 +102,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T22:48:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -105,9 +115,11 @@
   "weekend": {
     "gp": "Round 1 · Sakhir (Bahrain)",
     "circuit": "Bahrain International Circuit",
-    "updated": "2026-11-11T15:50:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "tv8note": "In Italia la F3 va in onda su Sky Sport F1 e in streaming su NOW: non è prevista una diretta in chiaro.",
-    "sessions": []
+    "sessions": [],
+    "lat": 26.03,
+    "lon": 50.51
   },
   "results": {
     "gp": "Madrid (Spagna)",

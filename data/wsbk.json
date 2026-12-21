@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-16-calendario-presentazioni-2027",
+      "title": "Superbike 2027, le date delle presentazioni: Go Eleven il 17 gennaio, BMW per ultima",
+      "summary": "Dopo Motoxracing toccherà a Go Eleven a Prato Nevoso e a Kawasaki il 23 gennaio a Verona. Ducati è attesa a inizio febbraio, BMW il 14 a Phillip Island; il programma è ancora provvisorio.",
+      "tag": "Team",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/16/wsbk/2027-worldsbk-heres-the-launch-schedule.html",
+      "published": "2026-12-16T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-10-baldassarri-davanti-test-valencia",
       "title": "Test di Valencia, Baldassarri il più veloce davanti a Lecuona e Oliveira",
       "summary": "Nell'ultima giornata dei test invernali in Spagna il pilota del team Go Eleven ha firmato il miglior tempo con la Ducati, precedendo le BMW di Lecuona e Oliveira. Quarto il debuttante Morbidelli.",
@@ -122,7 +132,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T22:48:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
@@ -135,9 +145,11 @@
   "weekend": {
     "gp": "Round d'Australia",
     "circuit": "Phillip Island Grand Prix Circuit",
-    "updated": "2026-11-11T15:45:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "tv8note": "Nel 2026 la Superbike è andata in onda su Sky Sport MotoGP e NOW, con le gare anche in chiaro su TV8 (in diretta o in differita a seconda del round); la copertura 2027 non è ancora stata comunicata.",
-    "sessions": []
+    "sessions": [],
+    "lat": -38.5,
+    "lon": 145.24
   },
   "results": {
     "gp": "Round di Jerez",

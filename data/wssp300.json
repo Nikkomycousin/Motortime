@@ -52,7 +52,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T22:48:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "nextGp": {
       "name": "Round del Portogallo",
       "circuit": "Portimão",
@@ -65,9 +65,11 @@
   "weekend": {
     "gp": "Round del Portogallo",
     "circuit": "Autódromo Internacional do Algarve",
-    "updated": "2026-11-11T15:50:00Z",
+    "updated": "2026-12-21T23:49:00Z",
     "tv8note": "Nel 2026 le gare della Sportbike sono state trasmesse da Sky Sport e in streaming su NOW, oltre che sul VideoPass ufficiale WorldSBK; nessuna diretta in chiaro. La copertura 2027 non è ancora stata comunicata.",
-    "sessions": []
+    "sessions": [],
+    "lat": 37.23,
+    "lon": -8.63
   },
   "results": {
     "gp": "Round di Spagna",
