@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-18-era-rasmussen-daytona",
+      "title": "Era Motorsport schiera Rasmussen in LMP2 alla 24 Ore di Daytona",
+      "summary": "Il pilota IndyCar Christian Rasmussen completa l'equipaggio LMP2 della Era Motorsport per la Rolex 24, al fianco di Dalziel, Milesi e Keating, quest'ultimo alla diciassettesima partecipazione.",
+      "tag": "Piloti",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/18/indycar-s-rasmussen-joins-dalziel-milesi-and-keating-in-era-motorsport-lmp2-for-rolex-24",
+      "published": "2026-12-18T18:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-17-ford-gtd-daytona",
+      "title": "Ford ufficializza gli equipaggi GTD Pro e GTD per la Rolex 24",
+      "summary": "La Casa dell'Ovale ha definito i piloti delle sue Mustang GT3 nelle due classi GT per la 24 Ore di Daytona, con Rockenfeller e Priaulx già presenti nella entry list provvisoria.",
+      "tag": "Team",
+      "source": "RACER",
+      "url": "https://racer.com/2026/12/17/ford-confirms-gtd-pro-and-gtd-rolex-24-line-ups",
+      "published": "2026-12-17T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-11-test-daytona-bmw-porsche",
       "title": "Test di Daytona: BMW e Porsche Penske davanti nelle ultime sessioni",
       "summary": "Due giorni di prove a Daytona in vista della 24 Ore, con condizioni variabili il primo giorno. Cadillac ha monopolizzato la seconda sessione, mentre BMW e Porsche Penske hanno firmato i migliori tempi delle sessioni conclusive.",
@@ -151,7 +171,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-20T23:55:00Z",
+    "updated": "2026-12-21T07:50:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
