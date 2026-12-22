@@ -51,6 +51,16 @@
       "top": false
     },
     {
+      "id": "2026-12-21-vowles-ultimatum-williams",
+      "title": "Williams, secondo la stampa Vowles si gioca il posto nelle prime cinque gare",
+      "summary": "Dal Giappone arriva la voce di un ultimatum: il team principal dovrebbe riportare la squadra nella parte alta del centro gruppo entro il GP di Cina 2027. Tra i possibili sostituti si fa il nome di Christian Horner, ma dalla Williams non ci sono conferme.",
+      "tag": "Team",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/christian-horner-ferrari-williams-team-principal/",
+      "published": "2026-12-21T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-21-elkann-rivola-offerta",
       "title": "Ferrari, Elkann incontra Rivola: offerta sul tavolo, il nodo è l'autonomia",
       "summary": "Secondo la stampa italiana il presidente ha proposto formalmente al numero uno di Aprilia Racing il ruolo di team principal. Rivola chiede garanzie sui poteri decisionali; nessuna conferma ufficiale dalle parti.",
@@ -118,6 +128,16 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/12/17/williams-f1-reserve-driver-luke-browning/",
       "published": "2026-12-17T14:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-17-fia-dodicesima-squadra-cinese",
+      "title": "La FIA apre a una dodicesima squadra cinese, ma per ora non c'è alcuna candidatura",
+      "summary": "Il presidente Ben Sulayem vedrebbe bene un team cinese in griglia, purché sia il progetto giusto. Si parla dell'interesse di BYD e Geely, ma nessun ingresso è stato approvato.",
+      "tag": "Paddock",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/17/fia-president-greenlights-future-12th-formula-1-team-with-chinese-backing/",
+      "published": "2026-12-17T12:00:00Z",
       "top": false
     },
     {
@@ -1148,28 +1168,10 @@
       "source": "formula1.com",
       "url": "https://www.formula1.com/en/latest/article/bearman-relieved-horrible-three-weeks-for-haas-are-over.2DZIcOEVILLVUfQT00bStA",
       "published": "2026-11-11T10:35:00Z"
-    },
-    {
-      "id": "2026-11-11-camara-haas-resto-stagione",
-      "title": "Câmara e la Haas trattano per il finale di stagione: «Non so ancora»",
-      "summary": "L'ingaggio del brasiliano era stato annunciato solo per Interlagos e ora si discute se resterà fino ad Abu Dhabi. Restare in F1 significherebbe però rinunciare alla corsa al titolo F2, di cui è leader.",
-      "tag": "Mercato",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/rafael-camara-reveals-discussions-to-see-out-f1-season-with-haas",
-      "published": "2026-11-11T01:05:00Z"
-    },
-    {
-      "id": "2026-11-10-hamilton-confine-gaza",
-      "title": "Hamilton al confine con Gaza prima di Las Vegas per conoscere gli aiuti umanitari",
-      "summary": "Il pilota Ferrari si è recato sul lato egiziano del valico di Rafah, incontrando operatori e responsabili della Mezzaluna Rossa a El Arish. Una visita fuori dalla pista arrivata due giorni dopo il suo 400° Gran Premio.",
-      "tag": "Paddock",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/f1-today-hamilton-visits-gaza-border-as-f1-drops-imola-and-las-vegas-finale-threat-emerges/",
-      "published": "2026-11-10T22:17:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-22T18:48:00Z",
+    "updated": "2026-12-22T20:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

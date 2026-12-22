@@ -51,6 +51,16 @@
       "top": false
     },
     {
+      "id": "2026-12-13-100-km-campioni-ranch",
+      "title": "100 km dei Campioni, al Ranch di Rossi vincono Augusto Fernández e Farioli",
+      "summary": "La coppia ha rimontato dal dodicesimo posto in griglia, precedendo Marini-Di Giannantonio e Baltus-Manzi. Valentino Rossi, in squadra con David Alonso, ha chiuso undicesimo dopo una caduta del compagno.",
+      "tag": "Paddock",
+      "source": "Due Ruote",
+      "url": "https://www.dueruote.it/sport/xoffroad/2026/12/13/100-km-dei-campioni-2026-vincono-fernandez-e-farioli/",
+      "published": "2026-12-13T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-12-yamaha-meregalli-v4-dati",
       "title": "Yamaha, Meregalli spiega il 2026 nero: con il V4 persi i dati di anni",
       "summary": "Il passaggio dal quattro cilindri in linea al V4 ha reso inutilizzabili i riferimenti di assetto accumulati, costringendo il team a ripartire quasi da zero su ogni pista. La Casa ha chiuso ultima tra i costruttori con 113 punti.",
@@ -742,7 +752,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-22T18:48:00Z",
+    "updated": "2026-12-22T20:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
