@@ -11,6 +11,26 @@
       "top": false
     },
     {
+      "id": "2026-12-22-adelaide-morta-operaia-cantiere",
+      "title": "Tragedia ad Adelaide: muore una giovane lavoratrice nel cantiere del circuito MotoGP",
+      "summary": "Una donna di poco più di vent'anni ha perso la vita dopo essere stata colpita da un escavatore nel cantiere del nuovo tracciato cittadino. L'ente per la sicurezza sul lavoro SafeWork SA ha aperto un'indagine; la MotoGP si è detta sconvolta.",
+      "tag": "Paddock",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track",
+      "published": "2026-12-22T09:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-19-manager-fernandez-aprilia-sottovalutato",
+      "title": "Il manager di Raúl Fernández: «Aprilia lo ha sottovalutato, Ducati lo seguiva dal 2021»",
+      "summary": "Paco Sánchez sostiene che la casa di Noale non abbia mai offerto al suo pilota un posto nella squadra ufficiale, mentre a Borgo Panigale lo tenevano d'occhio fin dalla stagione in Moto2. Parole di stima invece per Trackhouse, che lo ha liberato.",
+      "tag": "Mercato",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/19/motogp/il-manager-di-fernandez-ducati-tiene-docchio-raul-da-anni-aprilia-lha-sottovalutato.html",
+      "published": "2026-12-19T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-17-ufficiale-fernandez-ducati-gonzalez-trackhouse",
       "title": "Ufficiale: Raúl Fernández in Ducati con Acosta, Trackhouse ingaggia Manu González",
       "summary": "La Ducati ha annunciato Raúl Fernández nel team ufficiale per il 2027 e il 2028, al fianco di Pedro Acosta. Trackhouse lo libera nonostante il rinnovo firmato in estate e promuove in MotoGP il campione del mondo Moto2 Manu González.",
@@ -752,7 +772,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-22T20:48:00Z",
+    "updated": "2026-12-22T22:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
