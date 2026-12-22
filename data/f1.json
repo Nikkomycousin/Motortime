@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-21-rivola-no-tandem-coletta",
+      "title": "Ferrari, Rivola frena: no alla guida condivisa con Coletta",
+      "summary": "Secondo le ricostruzioni della stampa, l'ipotesi di affiancargli Antonello Coletta, responsabile dell'endurance, non convince Rivola, che vuole pieni poteri sulla parte sportiva. L'accordo per ora non c'è e Maranello tiene aperte altre strade.",
+      "tag": "Ferrari",
+      "source": "Eurosport",
+      "url": "https://eurosport.it/formula-1/rivola-riflette-sullofferta-ferrari-no-al-tandem-con-coletta-chiede-autonomia-totale-per-il-ruolo-di-team-principal_sto23366708/story.shtml",
+      "published": "2026-12-21T16:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-21-elkann-rivola-offerta",
       "title": "Ferrari, Elkann incontra Rivola: offerta sul tavolo, il nodo è l'autonomia",
       "summary": "Secondo la stampa italiana il presidente ha proposto formalmente al numero uno di Aprilia Racing il ruolo di team principal. Rivola chiede garanzie sui poteri decisionali; nessuna conferma ufficiale dalle parti.",
@@ -1151,19 +1161,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/max-verstappen-calls-for-red-bull-investigation-there-is-something-wrong",
       "published": "2026-11-10T13:20:00Z"
-    },
-    {
-      "id": "2026-11-10-fia-conferma-qatar-abu-dhabi",
-      "title": "Ufficiale: la FIA conferma Qatar e Abu Dhabi, Imola esce di scena",
-      "summary": "Ben Sulayem ha annunciato sui canali FIA che il conto alla rovescia per Lusail e Yas Marina è iniziato: il Mondiale si chiuderà in Medio Oriente come previsto. Tramonta così l'ipotesi di Imola come riserva per il 6 dicembre.",
-      "tag": "Calendario",
-      "source": "L'Altra Imola",
-      "url": "https://www.laltraimola.it/2026/11/10/f1-sfuma-lipotesi-imola-la-fia-conferma-i-gran-premi-di-qatar-e-abu-dhabi/",
-      "published": "2026-11-10T12:54:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-21T23:49:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

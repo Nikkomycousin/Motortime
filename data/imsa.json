@@ -181,7 +181,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T23:49:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
@@ -204,7 +204,7 @@
   "results": {
     "gp": "Petit Le Mans",
     "round": 11,
-    "updated": "2026-12-21T23:49:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "summary": "La finale 2026 a Road Atlanta, segnata da un numero record di neutralizzazioni, ha regalato alla Porsche il primo successo assoluto al Petit Le Mans: la 963 #6 di Penske con Campbell, Estre e Laurens Vanthoor ha preceduto di appena 1,2 secondi la BMW #24 di WRT, con le Cadillac di Wayne Taylor Racing terza e quarta. La pole era andata a Tom Blomqvist con l'Acura di Meyer Shank. In LMP2 ha vinto la #04 di CrowdStrike by APR, in GTD Pro l'Aston Martin #68 di Car Blanche e in GTD la Mercedes-AMG #57 di Winward Racing. I titoli sono andati a Cadillac Whelen (GTP), Paul Miller Racing (GTD Pro), CrowdStrike by APR (LMP2) e Winward Racing (GTD).",
     "tabs": [
       {
@@ -566,40 +566,70 @@
         "rows": [
           {
             "pos": "1",
-            "name": "Blomqvist",
+            "name": "Blomqvist · Braun · Dixon",
             "team": "Acura #60 (Meyer Shank Racing)",
             "time": "1:09.703"
           },
           {
             "pos": "2",
-            "name": "Yelloly",
+            "name": "Palou · van der Zande · Yelloly",
             "team": "Acura #93 (Meyer Shank Racing)",
             "time": "1:09.925",
             "note": "Prima fila tutta Acura"
           },
           {
             "pos": "3",
-            "name": "van der Linde",
+            "name": "Frijns · van der Linde · D. Vanthoor",
             "team": "BMW #24 (BMW M Team WRT)",
             "time": "1:10.082"
           },
           {
             "pos": "4",
-            "name": "Aitken",
+            "name": "Aitken · Bamber · Vesti",
             "team": "Cadillac #31 (Cadillac Whelen)",
-            "time": ""
+            "time": "1:10.171"
           },
           {
             "pos": "5",
-            "name": "L. Vanthoor",
+            "name": "Campbell · Estre · L. Vanthoor",
             "team": "Porsche #6 (Porsche Penske Motorsport)",
-            "time": "1:10.248"
+            "time": "1:10.208"
           },
           {
             "pos": "6",
-            "name": "Delétraz",
+            "name": "Delétraz · Herta · J. Taylor",
             "team": "Cadillac #40 (Cadillac Wayne Taylor Racing)",
-            "time": ""
+            "time": "1:10.304"
+          },
+          {
+            "pos": "7",
+            "name": "Andlauer · Heinrich · Nasr",
+            "team": "Porsche #7 (Porsche Penske Motorsport)",
+            "time": "1:10.325"
+          },
+          {
+            "pos": "8",
+            "name": "De Angelis · Gunn · Riberas",
+            "team": "Aston Martin #23 (Aston Martin THOR Team)",
+            "time": "1:10.363"
+          },
+          {
+            "pos": "9",
+            "name": "Eng · Magnussen · Wittmann",
+            "team": "BMW #25 (BMW M Team WRT)",
+            "time": "1:10.476"
+          },
+          {
+            "pos": "10",
+            "name": "Albuquerque · Stevens · R. Taylor",
+            "team": "Cadillac #10 (Cadillac Wayne Taylor Racing)",
+            "time": "1:10.530"
+          },
+          {
+            "pos": "11",
+            "name": "Frederick · Müller · van der Helm",
+            "team": "Porsche #5 (JDC-Miller MotorSports)",
+            "time": "1:11.001"
           }
         ]
       },
@@ -610,21 +640,69 @@
         "rows": [
           {
             "pos": "1",
-            "name": "Hyett",
+            "name": "Cameron · Edgar · Hyett",
             "team": "Oreca #99 (AO Racing)",
-            "time": ""
+            "time": "1:12.944"
           },
           {
             "pos": "2",
-            "name": "Clarke",
+            "name": "Clarke · Dillmann · Garg",
             "team": "Oreca #43 (Inter Europol Competition)",
-            "time": "+0.223"
+            "time": "1:13.167"
           },
           {
             "pos": "3",
-            "name": "Goikhberg",
+            "name": "Goikhberg · Thompson · Tincknell",
             "team": "Oreca #52 (Bryan Herta Autosport with PR1/Mathiasen)",
-            "time": ""
+            "time": "1:13.352"
+          },
+          {
+            "pos": "4",
+            "name": "di Resta · Goldburg · Lindh",
+            "team": "Oreca #22 (United Autosports)",
+            "time": "1:13.753"
+          },
+          {
+            "pos": "5",
+            "name": "Kurtz · Quinn · Sowery",
+            "team": "Oreca #04 (CrowdStrike Racing by APR)",
+            "time": "1:13.970"
+          },
+          {
+            "pos": "6",
+            "name": "Hansson · Lütke · Beche",
+            "team": "Oreca #11 (TDS Racing)",
+            "time": "1:13.985"
+          },
+          {
+            "pos": "7",
+            "name": "Fayer · Jensen · McElrea",
+            "team": "Oreca #2 (United Autosports)",
+            "time": "1:14.175"
+          },
+          {
+            "pos": "8",
+            "name": "Abel · Habsburg · Rao",
+            "team": "Oreca #18 (Era Motorsport)",
+            "time": "1:14.570"
+          },
+          {
+            "pos": "9",
+            "name": "Cumming · Espírito Santo · Fittipaldi",
+            "team": "Oreca #73 (Pratt Miller Motorsports)",
+            "time": "1:14.689"
+          },
+          {
+            "pos": "10",
+            "name": "Field · Jarvis · van der Snel",
+            "team": "Oreca #37 (Intersport Racing)",
+            "time": "1:15.307"
+          },
+          {
+            "pos": "11",
+            "name": "Álvarez · Farano · Vautier",
+            "team": "Oreca #8 (Tower Motorsports)",
+            "time": "1:15.423"
           }
         ]
       },
@@ -635,15 +713,87 @@
         "rows": [
           {
             "pos": "1",
-            "name": "Verhagen",
+            "name": "De Phillippi · Harper · Verhagen",
             "team": "BMW #1 (Paul Miller Racing)",
             "time": "1:18.194"
           },
           {
             "pos": "2",
-            "name": "Drudi",
+            "name": "Hasse-Clot · Sørensen · Drudi",
             "team": "Aston Martin #68 (Car Blanche)",
-            "time": "+0.144"
+            "time": "1:18.338"
+          },
+          {
+            "pos": "3",
+            "name": "Catsburg · Milner · Varrone",
+            "team": "Corvette #4 (Corvette Racing by Pratt Miller)",
+            "time": "1:18.355"
+          },
+          {
+            "pos": "4",
+            "name": "García · Kirchhöfer · Sims",
+            "team": "Corvette #3 (Corvette Racing by Pratt Miller)",
+            "time": "1:18.405"
+          },
+          {
+            "pos": "5",
+            "name": "King · Picariello · Tandy",
+            "team": "Porsche #77 (AO Racing)",
+            "time": "1:18.463"
+          },
+          {
+            "pos": "6",
+            "name": "Bachler · Jaminet · Preining",
+            "team": "Porsche #911 (Manthey Racing)",
+            "time": "1:18.495"
+          },
+          {
+            "pos": "7",
+            "name": "Pier Guidi · Rigon · Serra",
+            "team": "Ferrari #62 (Risi Competizione)",
+            "time": "1:18.710"
+          },
+          {
+            "pos": "8",
+            "name": "Caldarelli · Mitchell · Perera",
+            "team": "Lamborghini #9 (Pfaff Motorsports)",
+            "time": "1:18.756"
+          },
+          {
+            "pos": "9",
+            "name": "Esterson · Johnson · Goethe",
+            "team": "McLaren #59 (RLL Team McLaren)",
+            "time": "1:18.862"
+          },
+          {
+            "pos": "10",
+            "name": "Barker · Olsen · Rockenfeller",
+            "team": "Ford #64 (Ford Racing)",
+            "time": "1:18.876"
+          },
+          {
+            "pos": "11",
+            "name": "Mies · Priaulx · Vervisch",
+            "team": "Ford #65 (Ford Racing)",
+            "time": "1:18.909"
+          },
+          {
+            "pos": "12",
+            "name": "Barnicoat · Hawksworth · Kirkwood",
+            "team": "Lexus #14 (Vasser Sullivan Racing)",
+            "time": "1:18.915"
+          },
+          {
+            "pos": "13",
+            "name": "Altoè · Bourdais · Stevenson",
+            "team": "Corvette #74 (DragonSpeed)",
+            "time": "1:19.012"
+          },
+          {
+            "pos": "14",
+            "name": "Agostini · Calado · Molina",
+            "team": "Ferrari #033 (Triarsi Competizione)",
+            "time": "1:19.185"
           }
         ]
       },
@@ -654,15 +804,111 @@
         "rows": [
           {
             "pos": "1",
-            "name": "Ellis",
+            "name": "Dontje · Ellis · Ward",
             "team": "Mercedes-AMG #57 (Winward Racing)",
             "time": "1:18.674"
           },
           {
             "pos": "2",
-            "name": "Fuoco",
+            "name": "Fuoco · Mann · Wadoux",
             "team": "Ferrari #21 (AF Corse)",
-            "time": "+0.161"
+            "time": "1:18.835"
+          },
+          {
+            "pos": "3",
+            "name": "Montecalvo · Pedersen · Telitz",
+            "team": "Lexus #12 (Vasser Sullivan Racing)",
+            "time": "1:18.883"
+          },
+          {
+            "pos": "4",
+            "name": "Stolz · Hodenius · Roe",
+            "team": "Mercedes-AMG #80 (Lone Star Racing)",
+            "time": "1:19.174"
+          },
+          {
+            "pos": "5",
+            "name": "Foley · Gallagher · Selldorff",
+            "team": "BMW #96 (Turner Motorsport)",
+            "time": "1:19.229"
+          },
+          {
+            "pos": "6",
+            "name": "Barrichello · Gamble · Robichon",
+            "team": "Aston Martin #27 (Heart of Racing Team)",
+            "time": "1:19.233"
+          },
+          {
+            "pos": "7",
+            "name": "Costa · Udell · Patrese",
+            "team": "Ferrari #34 (Conquest Racing)",
+            "time": "1:19.258"
+          },
+          {
+            "pos": "8",
+            "name": "Doyle · Formal · Hindman",
+            "team": "Lamborghini #45 (Wayne Taylor Racing)",
+            "time": "1:19.499"
+          },
+          {
+            "pos": "9",
+            "name": "Heylen · Vanier · Yardley",
+            "team": "Porsche #28 (RS1)",
+            "time": "1:19.525"
+          },
+          {
+            "pos": "10",
+            "name": "Koch · Megennis · Triarsi",
+            "team": "Ferrari #023 (Triarsi Competizione)",
+            "time": "1:19.714"
+          },
+          {
+            "pos": "11",
+            "name": "Adelson · Ilott · Sargent",
+            "team": "Porsche #120 (Wright Motorsports)",
+            "time": "1:19.922"
+          },
+          {
+            "pos": "12",
+            "name": "Eastwood · Filippi · Yoluç",
+            "team": "Corvette #36 (DXDT Racing)",
+            "time": "1:20.114"
+          },
+          {
+            "pos": "13",
+            "name": "Bechtolsheimer · Hand · Walker",
+            "team": "Ford #66 (Gradient Racing)",
+            "time": "1:20.363"
+          },
+          {
+            "pos": "14",
+            "name": "Altzman · Fraga · Monk",
+            "team": "Ford #16 (Myers Riley Motorsports)",
+            "time": "1:20.479"
+          },
+          {
+            "pos": "15",
+            "name": "Bell · Fidani · Kern",
+            "team": "Corvette #13 (13 Autosport)",
+            "time": "1:20.565"
+          },
+          {
+            "pos": "16",
+            "name": "Iribe · Rueda · Schandorff",
+            "team": "Ferrari #70 (Inception Racing)",
+            "time": "1:20.576"
+          },
+          {
+            "pos": "17",
+            "name": "Hardwick · Pera · Schuring",
+            "team": "Porsche #912 (Manthey 1st Phorm)",
+            "time": "1:20.584"
+          },
+          {
+            "pos": "18",
+            "name": "Potter · Pumpelly · Farnbacher",
+            "team": "Aston Martin #44 (Magnus Racing)",
+            "time": "1:21.163"
           }
         ]
       }

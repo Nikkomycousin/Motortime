@@ -52,7 +52,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T23:49:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "nextGp": {
       "name": "Round del Portogallo",
       "circuit": "Portimão",
@@ -74,7 +74,7 @@
   "results": {
     "gp": "Round di Spagna",
     "round": 8,
-    "updated": "2026-11-23T14:40:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "summary": "Ultimo round della prima stagione della Sportbike, la classe che dal 2026 ha preso il posto della Supersport 300. In Gara 1 Xavi Artigas ha vinto in volata su Fleerackers e Fuertes, mentre il leader Salvador è rimasto senza punti dopo un contatto con Carter Thompson, poi penalizzato. In Gara 2 Thompson ha dominato davanti a Torres e Osuna; Salvador ha rimontato fino al quarto posto, ma l'ottava piazza è bastata ad Artigas per laurearsi campione con otto punti di margine.",
     "podium": [
       {
@@ -590,31 +590,169 @@
             "pos": "6",
             "name": "Antonio Torres",
             "team": "ProDina Kawasaki",
-            "time": "n.d."
+            "time": "1:47.189"
           },
           {
             "pos": "7",
             "name": "Matteo Vannucci",
             "team": "Revo-M2 Aprilia",
-            "time": "n.d."
+            "time": "1:47.345"
           },
           {
             "pos": "8",
             "name": "Álvaro Fuertes",
             "team": "Deza-Box 77 Kawasaki",
-            "time": "n.d."
+            "time": "1:47.345"
           },
           {
             "pos": "9",
             "name": "Ferre Fleerackers",
             "team": "Track & Trades Wixx Suzuki",
-            "time": "n.d."
+            "time": "1:47.406"
           },
           {
             "pos": "10",
             "name": "Julian Correa",
             "team": "Pons Italika Kawasaki",
-            "time": "n.d."
+            "time": "1:47.407"
+          },
+          {
+            "pos": "11",
+            "name": "José Osuna",
+            "team": "Deza-Box 77 Kawasaki",
+            "time": "1:47.468"
+          },
+          {
+            "pos": "12",
+            "name": "Fenton Seabright",
+            "team": "PHR Performance Triumph",
+            "time": "1:47.690"
+          },
+          {
+            "pos": "13",
+            "name": "Taiyo Aksu",
+            "team": "PATA AG Motorsport Yamaha",
+            "time": "1:47.880"
+          },
+          {
+            "pos": "14",
+            "name": "Mirko Gennai",
+            "team": "BGR Smrz Yamaha",
+            "time": "1:47.886"
+          },
+          {
+            "pos": "15",
+            "name": "Roberto Fernández",
+            "team": "MTM Kawasaki",
+            "time": "1:47.891"
+          },
+          {
+            "pos": "16",
+            "name": "Bruno Ieraci",
+            "team": "CM Triumph Factory Racing",
+            "time": "1:47.908"
+          },
+          {
+            "pos": "17",
+            "name": "Humberto Maier",
+            "team": "AD78 FIMLA Yamaha",
+            "time": "1:47.983"
+          },
+          {
+            "pos": "18",
+            "name": "Jeffrey Buis",
+            "team": "Track & Trades Wixx Suzuki",
+            "time": "1:48.006"
+          },
+          {
+            "pos": "19",
+            "name": "Felix Mulya",
+            "team": "ProGP NitiRacing Yamaha",
+            "time": "1:48.086"
+          },
+          {
+            "pos": "20",
+            "name": "Gonzalo Sánchez",
+            "team": "ARCO MotoR University Yamaha",
+            "time": "1:48.130"
+          },
+          {
+            "pos": "21",
+            "name": "Mattia Sorrenti",
+            "team": "Revo-M2 Aprilia",
+            "time": "1:48.239"
+          },
+          {
+            "pos": "22",
+            "name": "Harrison Dessoy",
+            "team": "PHR Performance Triumph",
+            "time": "1:48.265"
+          },
+          {
+            "pos": "23",
+            "name": "Elia Bartolini",
+            "team": "CM Triumph Factory Racing",
+            "time": "1:48.294"
+          },
+          {
+            "pos": "24",
+            "name": "Beñat Fernández",
+            "team": "Kove Racing Team 109",
+            "time": "1:48.295"
+          },
+          {
+            "pos": "25",
+            "name": "Hugo De Cancellis",
+            "team": "Kove Racing Team 109",
+            "time": "1:48.464"
+          },
+          {
+            "pos": "26",
+            "name": "Arai Agaska",
+            "team": "ProGP NitiRacing Yamaha",
+            "time": "1:48.506"
+          },
+          {
+            "pos": "27",
+            "name": "Gabin Cazard",
+            "team": "AD78 FIMLA Yamaha",
+            "time": "1:48.674"
+          },
+          {
+            "pos": "28",
+            "name": "Luca Agostinelli",
+            "team": "MMR Aprilia",
+            "time": "1:49.232"
+          },
+          {
+            "pos": "29",
+            "name": "Indi Schunselaar",
+            "team": "Ten Kate Yamaha",
+            "time": "1:49.241"
+          },
+          {
+            "pos": "30",
+            "name": "Troy Sovička",
+            "team": "BGR Smrz Yamaha",
+            "time": "1:49.543"
+          },
+          {
+            "pos": "31",
+            "name": "Jurrien Van Crugten",
+            "team": "MMR Aprilia",
+            "time": "1:49.779"
+          },
+          {
+            "pos": "32",
+            "name": "Mattia Martella",
+            "team": "Miguel Oliveira Team Yamaha",
+            "time": "1:50.690"
+          },
+          {
+            "pos": "33",
+            "name": "Alessandro Di Persio",
+            "team": "ARCO MotoR University Yamaha",
+            "time": "1:50.903"
           }
         ]
       }

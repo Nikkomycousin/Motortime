@@ -62,7 +62,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T23:49:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
@@ -84,7 +84,7 @@
   "results": {
     "gp": "Round di Jerez",
     "round": 12,
-    "updated": "2026-11-11T15:50:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "summary": "Albert Arenas, già campione, ha festeggiato il titolo vincendo Gara 1 a Jerez dopo aver firmato la pole con il nuovo record assoluto della pista. In Gara 2 lo spagnolo è caduto al primo giro insieme a Tom Booth-Amos, e Jeremy Alcoba ha vinto davanti al compagno Dominique Aegerter, regalando a Kawasaki la prima doppietta in Supersport dal 2016. La gara è stata interrotta con la bandiera rossa al dodicesimo giro per una caduta di Jorge Navarro, con Matteo Ferrari terzo. Grazie a questo risultato Alcoba ha chiuso il campionato al terzo posto, superando Can Öncü.",
     "podium": [
       {
@@ -611,25 +611,139 @@
             "pos": "10",
             "name": "Simon Jespersen",
             "team": "EAB Racing Ducati",
-            "time": "—"
+            "time": "1:42.034"
           },
           {
             "pos": "11",
             "name": "Lucas Mahias",
             "team": "GMT94 Yamaha",
-            "time": "—"
+            "time": "1:42.054"
           },
           {
             "pos": "12",
             "name": "Valentin Debise",
             "team": "ZXMOTO Evan Bros",
-            "time": "—"
+            "time": "1:42.072"
           },
           {
             "pos": "13",
             "name": "Filippo Farioli",
             "team": "VFT Racing Yamaha",
-            "time": "—"
+            "time": "1:42.108"
+          },
+          {
+            "pos": "14",
+            "name": "Eric Fernández",
+            "team": "Cerba Yamaha",
+            "time": "1:42.153"
+          },
+          {
+            "pos": "15",
+            "name": "Ondřej Vostatek",
+            "team": "Compos Racing Triumph",
+            "time": "1:42.165"
+          },
+          {
+            "pos": "16",
+            "name": "Corentin Perolari",
+            "team": "Honda Racing WorldSSP",
+            "time": "1:42.340"
+          },
+          {
+            "pos": "17",
+            "name": "Roberto García",
+            "team": "GMT94 Yamaha",
+            "time": "1:42.382"
+          },
+          {
+            "pos": "18",
+            "name": "Borja Jiménez",
+            "team": "WRP Racing Ducati",
+            "time": "1:42.403"
+          },
+          {
+            "pos": "19",
+            "name": "Philipp Öttl",
+            "team": "Feel Racing Ducati",
+            "time": "1:42.429"
+          },
+          {
+            "pos": "20",
+            "name": "Leonardo Taccini",
+            "team": "Althea Racing Ducati",
+            "time": "1:42.455"
+          },
+          {
+            "pos": "21",
+            "name": "Yuki Okamoto",
+            "team": "Pata Yamaha Ten Kate",
+            "time": "1:42.510"
+          },
+          {
+            "pos": "22",
+            "name": "Josh Whatley",
+            "team": "Orelac Verdnatura Ducati",
+            "time": "1:42.576"
+          },
+          {
+            "pos": "23",
+            "name": "Raffaele De Rosa",
+            "team": "QJMOTOR Factory Racing",
+            "time": "1:42.603"
+          },
+          {
+            "pos": "24",
+            "name": "Aldi Satya Mahendra",
+            "team": "AS Blu Cru Yamaha",
+            "time": "1:42.801"
+          },
+          {
+            "pos": "25",
+            "name": "Federico Caricasulo",
+            "team": "ZXMOTO Evan Bros",
+            "time": "1:42.885"
+          },
+          {
+            "pos": "26",
+            "name": "Oliver König",
+            "team": "Compos Racing Triumph",
+            "time": "1:43.098"
+          },
+          {
+            "pos": "27",
+            "name": "Marco Tapia",
+            "team": "Renzi Corse Ducati",
+            "time": "1:43.214"
+          },
+          {
+            "pos": "28",
+            "name": "Bahattin Sofuoğlu",
+            "team": "QJMOTOR Factory Racing",
+            "time": "1:43.456"
+          },
+          {
+            "pos": "29",
+            "name": "Samuel Di Sora",
+            "team": "Flembbo MV Agusta",
+            "time": "1:43.644"
+          },
+          {
+            "pos": "30",
+            "name": "Andreas Kofler",
+            "team": "D34G Racing Yamaha",
+            "time": "1:43.775"
+          },
+          {
+            "pos": "31",
+            "name": "Andrea Giombini",
+            "team": "Motozoo MV Agusta",
+            "time": "1:43.893"
+          },
+          {
+            "pos": "32",
+            "name": "Ana Carrasco",
+            "team": "Honda Racing WorldSSP",
+            "time": "1:44.031"
           }
         ]
       }

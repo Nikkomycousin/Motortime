@@ -31,6 +31,16 @@
       "top": true
     },
     {
+      "id": "2026-12-14-paddock-separati-2027",
+      "title": "Dal 2027 la MotoGP avrà un paddock separato da Moto2 e Moto3",
+      "summary": "La divisione sarà introdotta per gradi, partendo dai circuiti che hanno spazi adeguati, con accrediti distinti. L'obiettivo è ridurre l'affollamento e dare più risalto alla classe regina.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/14/motogp/ora-e-ufficiale-dal-2027-paddock-separati-tra-motogp-e-moto2moto3.html",
+      "published": "2026-12-14T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-11-raul-fernandez-instagram-trackhouse",
       "title": "Raúl Fernández toglie Trackhouse dal profilo social: indizio verso la Ducati",
       "summary": "Lo spagnolo ha rimosso ogni riferimento a Trackhouse dalla sua biografia su Instagram, un segnale che alimenta le voci sul passaggio al team ufficiale Ducati al posto di Márquez.",
@@ -712,7 +722,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T23:49:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

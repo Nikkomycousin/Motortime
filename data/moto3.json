@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-19-sic58-ceduta-amt",
+      "title": "Paolo Simoncelli cede la SIC58 agli australiani di AMT",
+      "summary": "Il team di Moto3 passa al gruppo Australasian Motorsports Team, ma nel 2027 conserverà nome e colori. Simoncelli resta come ambasciatore e consulente; in sella ci saranno Casey O'Gorman e Ruche Moodley.",
+      "tag": "Team",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/19/moto3/sic58-squadra-corse-sold-to-australian-buyers-but-simoncelli-stays.html",
+      "published": "2026-12-19T12:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-11-29-valencia-almansa-vince-moto3",
       "title": "Moto3, Almansa vince l'ultima gara a Valencia: Carpe e Quiles sul podio",
       "summary": "David Almansa si prende il GP di Valencia all'ultimo giro davanti a Carpe e al campione Quiles, blindando il secondo posto iridato. Pini cade al terzo giro, Morelli sesto.",
@@ -162,7 +172,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-21T23:49:00Z",
+    "updated": "2026-12-22T07:49:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
