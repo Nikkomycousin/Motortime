@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-22-alpine-a527-milano-gucci",
+      "title": "Alpine svelerà la A527 a Milano il 17 febbraio con i colori Gucci",
+      "summary": "La squadra francese presenterà la monoposto 2027 e la nuova identità con Gucci come sponsor principale, alla vigilia dell'evento collettivo della F1. Finisce così l'era del rosa BWT.",
+      "tag": "Team",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/alpine-2027-car-launch/",
+      "published": "2026-12-22T15:11:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-22-audi-binotto-compressione",
+      "title": "Audi, Binotto: nel 2027 più compressione, in palio circa 0,15 secondi al giro",
+      "summary": "Dal 2027 la FIA misurerà il rapporto di compressione solo a 130 gradi, senza più la prova a freddo. L'Audi, che nel 2026 era rimasta sotto il limite di 16:1, conta di guadagnare fino a 5 kW.",
+      "tag": "Team",
+      "source": "AutoRacing1",
+      "url": "https://www.autoracing1.com/pl/513625/formula-1-news-binotto-says-new-f1-engine-rule-offers-audi-boost/",
+      "published": "2026-12-22T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-22-ferrari-horner-colloqui",
       "title": "Ferrari, avviati i colloqui con Horner: durata e poteri i nodi da sciogliere",
       "summary": "Secondo AutoRacer Maranello ha aperto un dialogo diretto con l'ex team principal della Red Bull, mentre la pista Rivola è frenata dal tema dell'autonomia. Nessuna conferma ufficiale: la decisione potrebbe slittare a inizio 2027.",
@@ -1146,28 +1166,10 @@
       "source": "Grande Prêmio",
       "url": "https://grandepremio.com/en/f1/f1-today-hamilton-visits-gaza-border-as-f1-drops-imola-and-las-vegas-finale-threat-emerges/",
       "published": "2026-11-10T22:17:00Z"
-    },
-    {
-      "id": "2026-11-10-vowles-williams-passo-falso",
-      "title": "Vowles: «Ci siamo fatti prendere dall'entusiasmo, il 2026 è solo un passo falso»",
-      "summary": "Il team principal Williams riconosce che la squadra si è montata la testa dopo il quinto posto del 2025 e che il cambio di regolamento l'ha fatta scivolare al nono posto con 12 punti. Vowles dice di non sentire pressione sul suo ruolo e ritiene che il tetto di spesa stia allargando il divario tra i team.",
-      "tag": "Team",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13610745/james-vowles-williams-boss-admits-team-got-carried-away-with-success-but-says-2026-f1-season-struggles-are-only-a-blip",
-      "published": "2026-11-10T19:46:00Z"
-    },
-    {
-      "id": "2026-11-10-ocon-haas-tribunale",
-      "title": "Ocon-Haas, il licenziamento rischia di finire in tribunale",
-      "summary": "Secondo Speed Week la separazione tra Ocon e la Haas, decisa dopo lo scontro con Komatsu in Messico, potrebbe sfociare in una disputa contrattuale. Ocon nega qualsiasi contatto fisico, mentre Wolff difende la scelta del team principal.",
-      "tag": "Team",
-      "source": "F1GrandPrix.it",
-      "url": "https://f1grandprix.motorionline.com/ocon-haas-licenziamento-battaglia-legale-wolff/",
-      "published": "2026-11-10T17:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-22T13:48:00Z",
+    "updated": "2026-12-22T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

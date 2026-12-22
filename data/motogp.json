@@ -51,6 +51,16 @@
       "top": false
     },
     {
+      "id": "2026-12-12-yamaha-meregalli-v4-dati",
+      "title": "Yamaha, Meregalli spiega il 2026 nero: con il V4 persi i dati di anni",
+      "summary": "Il passaggio dal quattro cilindri in linea al V4 ha reso inutilizzabili i riferimenti di assetto accumulati, costringendo il team a ripartire quasi da zero su ogni pista. La Casa ha chiuso ultima tra i costruttori con 113 punti.",
+      "tag": "Team",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/12/motogp/meregalli-explains-yamahas-struggles-in-2026-we-lost-all-our-data.html",
+      "published": "2026-12-12T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-11-raul-fernandez-instagram-trackhouse",
       "title": "Raúl Fernández toglie Trackhouse dal profilo social: indizio verso la Ducati",
       "summary": "Lo spagnolo ha rimosso ogni riferimento a Trackhouse dalla sua biografia su Instagram, un segnale che alimenta le voci sul passaggio al team ufficiale Ducati al posto di Márquez.",
@@ -732,7 +742,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-22T13:48:00Z",
+    "updated": "2026-12-22T18:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
