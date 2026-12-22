@@ -21,9 +21,19 @@
       "top": false
     },
     {
+      "id": "2026-12-11-lecuona-operazione-polso",
+      "title": "Lecuona, intervento al polso sinistro durante la pausa invernale",
+      "summary": "Il pilota Ducati ha programmato per il 15 dicembre la rimozione delle placche inserite dopo la caduta di Balaton Park del 2025. L'obiettivo è tornare in forma a gennaio.",
+      "tag": "Ducati",
+      "source": "WorldSBK.com",
+      "url": "https://www.worldsbk.com/en/news/2026/12/11/lecuona-discusses-good-valencia-test-reveals-surgery-plans-on-left-wrist/1270848",
+      "published": "2026-12-11T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-10-baldassarri-davanti-test-valencia",
       "title": "Test di Valencia, Baldassarri il più veloce davanti a Lecuona e Oliveira",
-      "summary": "Nell'ultima giornata dei test invernali in Spagna il pilota del team Go Eleven ha firmato il miglior tempo con la Ducati, precedendo le BMW di Lecuona e Oliveira. Quarto il debuttante Morbidelli.",
+      "summary": "Nell'ultima giornata dei test invernali in Spagna il pilota del team Go Eleven ha firmato il miglior tempo con la Ducati, precedendo la Ducati ufficiale di Lecuona e la BMW di Oliveira. Quarto il debuttante Morbidelli.",
       "tag": "Gare",
       "source": "Moto.it",
       "url": "https://www.moto.it/superbike/sbk-baldassarri-il-piu-veloce-nei-test-di-valencia.html",
@@ -142,7 +152,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-22T22:48:00Z",
+    "updated": "2026-12-22T23:49:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
