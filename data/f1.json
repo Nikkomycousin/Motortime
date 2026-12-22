@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-22-ferrari-horner-colloqui",
+      "title": "Ferrari, avviati i colloqui con Horner: durata e poteri i nodi da sciogliere",
+      "summary": "Secondo AutoRacer Maranello ha aperto un dialogo diretto con l'ex team principal della Red Bull, mentre la pista Rivola è frenata dal tema dell'autonomia. Nessuna conferma ufficiale: la decisione potrebbe slittare a inizio 2027.",
+      "tag": "Ferrari",
+      "source": "AutoRacer",
+      "url": "https://autoracer.it/f1-colloqui-avviati-tra-la-ferrari-e-christian-horner/",
+      "published": "2026-12-22T09:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-21-rivola-no-tandem-coletta",
       "title": "Ferrari, Rivola frena: no alla guida condivisa con Coletta",
       "summary": "Secondo le ricostruzioni della stampa, l'ipotesi di affiancargli Antonello Coletta, responsabile dell'endurance, non convince Rivola, che vuole pieni poteri sulla parte sportiva. L'accordo per ora non c'è e Maranello tiene aperte altre strade.",
@@ -11,6 +21,16 @@
       "top": false
     },
     {
+      "id": "2026-12-21-cowell-lascia-aston-martin",
+      "title": "Aston Martin, Cowell va via: dalla Honda arriva David George",
+      "summary": "Andy Cowell saluta la squadra a fine dicembre dopo due anni e mezzo in ruoli di vertice. Da gennaio l'integrazione della power unit passerà a George, nominato direttore tecnico di quest'area.",
+      "tag": "Team",
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+      "published": "2026-12-21T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-21-elkann-rivola-offerta",
       "title": "Ferrari, Elkann incontra Rivola: offerta sul tavolo, il nodo è l'autonomia",
       "summary": "Secondo la stampa italiana il presidente ha proposto formalmente al numero uno di Aprilia Racing il ruolo di team principal. Rivola chiede garanzie sui poteri decisionali; nessuna conferma ufficiale dalle parti.",
@@ -18,7 +38,7 @@
       "source": "Sport e Finanza",
       "url": "https://www.sportefinanza.it/2026/12/21/ferrari-rivola-elkann-incontro-team-principal/",
       "published": "2026-12-21T10:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-21-f1-record-pubblico-2026",
@@ -28,6 +48,16 @@
       "source": "GrandPrix.com",
       "url": "https://www.grandprix.com/news/formula-1-reports-record-7-2-million-season-attendance.html",
       "published": "2026-12-21T09:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-19-antonelli-festa-imola",
+      "title": "Antonelli, festa mondiale a Imola davanti a ventimila tifosi",
+      "summary": "Il campione del mondo ha girato con la Mercedes W16 per dodici tornate, come il suo numero di gara, nonostante nebbia e asfalto bagnato. Durante l'evento ha ricevuto anche il Primo Tricolore.",
+      "tag": "Mondiale",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/kimi-antonelli-ai-tifosi-siamo-campioni-grazie-a-tutti_2f626818-3ccb-4464-a587-6e04913cd6b0.html",
+      "published": "2026-12-19T16:00:00Z",
       "top": false
     },
     {
@@ -1134,37 +1164,10 @@
       "source": "F1GrandPrix.it",
       "url": "https://f1grandprix.motorionline.com/ocon-haas-licenziamento-battaglia-legale-wolff/",
       "published": "2026-11-10T17:00:00Z"
-    },
-    {
-      "id": "2026-11-10-pirelli-wet-critiche",
-      "title": "Gomme da bagnato sotto accusa dopo Interlagos, Pirelli si difende",
-      "summary": "Hadjar, Verstappen e Sainz lamentano aquaplaning e una finestra di utilizzo troppo stretta per wet e intermedie; Norris teme il freddo di Las Vegas. Pirelli ribatte che intermedie e soft hanno funzionato come previsto.",
-      "tag": "Paddock",
-      "source": "F1GrandPrix.it",
-      "url": "https://f1grandprix.motorionline.com/f1-pirelli-le-gomme-wet-finiscono-sotto-accusa/",
-      "published": "2026-11-10T16:00:00Z"
-    },
-    {
-      "id": "2026-11-10-alonso-non-si-diverte",
-      "title": "Alonso ammette: «Non mi diverto più, faccio il mio lavoro»",
-      "summary": "Lo spagnolo è frustrato dal deficit della power unit Honda sui rettilinei, pur lodando la tenuta in curva dell'Aston Martin sul bagnato in Brasile. Il team, assicura, sa dove intervenire in vista del 2027.",
-      "tag": "Team",
-      "source": "F1GrandPrix.it",
-      "url": "https://f1grandprix.motorionline.com/alonso-non-si-diverte-piu-f1-problemi-honda/",
-      "published": "2026-11-10T15:00:00Z"
-    },
-    {
-      "id": "2026-11-10-verstappen-chiede-indagine",
-      "title": "Verstappen chiede a Red Bull di indagare: «In Brasile qualcosa non andava»",
-      "summary": "Secondo a Interlagos partendo dal fondo, Verstappen lamenta un sovrasterzo anomalo con le gomme slick nelle curve veloci e vuole capire se sulla vettura si sia rotto qualcosa o ci sia stata una perdita aerodinamica.",
-      "tag": "Red Bull",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/max-verstappen-calls-for-red-bull-investigation-there-is-something-wrong",
-      "published": "2026-11-10T13:20:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-22T10:48:00Z",
+    "updated": "2026-12-22T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

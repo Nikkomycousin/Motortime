@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-22-aprilia-numeri-2026",
+      "title": "Aprilia, i numeri di un 2026 da ricordare: 11 vittorie e due titoli mondiali",
+      "summary": "Tra squadra ufficiale e Trackhouse la casa di Noale ha raccolto anche 35 podi e 13 pole position, oltre ai titoli costruttori e team. Nel 2027 ripartirà con la coppia italiana Bagnaia-Bezzecchi.",
+      "tag": "Aprilia",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/motogp/2026/12/22/motogp-aprilia-bagnaia-bezzecchi-piloti-piu-vincenti",
+      "published": "2026-12-22T11:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-17-ufficiale-fernandez-ducati-gonzalez-trackhouse",
       "title": "Ufficiale: Raúl Fernández in Ducati con Acosta, Trackhouse ingaggia Manu González",
       "summary": "La Ducati ha annunciato Raúl Fernández nel team ufficiale per il 2027 e il 2028, al fianco di Pedro Acosta. Trackhouse lo libera nonostante il rinnovo firmato in estate e promuove in MotoGP il campione del mondo Moto2 Manu González.",
@@ -722,7 +732,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-22T10:48:00Z",
+    "updated": "2026-12-22T13:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
