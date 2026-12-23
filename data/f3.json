@@ -112,7 +112,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-23T22:49:00Z",
+    "updated": "2026-12-23T23:49:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -134,7 +134,7 @@
   "results": {
     "gp": "Madrid (Spagna)",
     "round": 9,
-    "updated": "2026-12-23T22:49:00Z",
+    "updated": "2026-12-23T23:49:00Z",
     "summary": "Finale di stagione al Madring con tre gare. Naël domina la Sprint davanti alle due Prema di Wharton e Powell, poi Clerot coglie il primo successo in F3 nella Feature 1, in cui il ritiro di Slater consegna il titolo a squadre alla Campos e porta Ugochukwu alla pari in classifica. Nella Feature 2 Taponen vince partendo dalla pole, mentre il secondo posto basta a Ugochukwu per laurearsi campione con 14 punti su Slater, solo ottavo.",
     "podium": [
       {
@@ -787,25 +787,25 @@
             "pos": "13",
             "name": "Matteo De Palo",
             "team": "Trident",
-            "time": "—"
+            "time": "+0.607"
           },
           {
             "pos": "14",
             "name": "Fionn McLaughlin",
             "team": "Hitech",
-            "time": "—"
+            "time": "+0.623"
           },
           {
             "pos": "15",
             "name": "Yevan David",
             "team": "AIX Racing",
-            "time": "—"
+            "time": "+0.623"
           },
           {
             "pos": "16",
             "name": "Mattia Colnaghi",
             "team": "MP Motorsport",
-            "time": "—"
+            "time": "+0.661"
           },
           {
             "pos": "17",
@@ -817,37 +817,61 @@
             "pos": "18",
             "name": "Hiyu Yamakoshi",
             "team": "Van Amersfoort Racing",
-            "time": "—"
+            "time": "+0.715"
           },
           {
             "pos": "19",
             "name": "Maciej Gładysz",
             "team": "ART Grand Prix",
-            "time": "—"
+            "time": "+0.811"
           },
           {
             "pos": "20",
             "name": "Kanato Le",
             "team": "ART Grand Prix",
-            "time": "—"
+            "time": "+0.882"
           },
           {
             "pos": "21",
             "name": "Nicola Lacorte",
             "team": "DAMS Lucas Oil",
-            "time": "—"
+            "time": "+1.057"
           },
           {
             "pos": "22",
             "name": "Brando Badoer",
             "team": "Rodin Motorsport",
-            "time": "—"
+            "time": "+1.221"
           },
           {
             "pos": "23",
             "name": "José Garfias",
             "team": "Prema Racing",
-            "time": "—"
+            "time": "+1.235"
+          },
+          {
+            "pos": "25",
+            "name": "Fernando Barrichello",
+            "team": "AIX Racing",
+            "time": "+1.400"
+          },
+          {
+            "pos": "26",
+            "name": "Noah Strømsted",
+            "team": "Trident",
+            "time": "+1.659"
+          },
+          {
+            "pos": "27",
+            "name": "Niccolò Maccagnani",
+            "team": "Rodin Motorsport",
+            "time": "+2.165"
+          },
+          {
+            "pos": "28",
+            "name": "Nandhavud Bhirombhakdi",
+            "team": "DAMS Lucas Oil",
+            "time": "+2.350"
           }
         ]
       },
@@ -920,13 +944,109 @@
             "pos": "11",
             "name": "Brando Badoer",
             "team": "Rodin Motorsport",
-            "time": "—"
+            "time": "+0.364"
           },
           {
             "pos": "12",
             "name": "Alex Powell",
             "team": "Prema Racing",
-            "time": "—"
+            "time": "+0.383"
+          },
+          {
+            "pos": "13",
+            "name": "Théophile Naël",
+            "team": "Campos Racing",
+            "time": "+0.501"
+          },
+          {
+            "pos": "14",
+            "name": "Jin Nakamura",
+            "team": "Hitech",
+            "time": "+0.587"
+          },
+          {
+            "pos": "15",
+            "name": "Hiyu Yamakoshi",
+            "team": "Van Amersfoort Racing",
+            "time": "+0.597"
+          },
+          {
+            "pos": "16",
+            "name": "Fionn McLaughlin",
+            "team": "Hitech",
+            "time": "+0.635"
+          },
+          {
+            "pos": "17",
+            "name": "Bruno del Pino",
+            "team": "Van Amersfoort Racing",
+            "time": "+0.691"
+          },
+          {
+            "pos": "18",
+            "name": "James Wharton",
+            "team": "Prema Racing",
+            "time": "+0.691"
+          },
+          {
+            "pos": "19",
+            "name": "Noah Strømsted",
+            "team": "Trident",
+            "time": "+0.794"
+          },
+          {
+            "pos": "20",
+            "name": "Matteo De Palo",
+            "team": "Trident",
+            "time": "+0.852"
+          },
+          {
+            "pos": "21",
+            "name": "José Garfias",
+            "team": "Prema Racing",
+            "time": "+1.000"
+          },
+          {
+            "pos": "22",
+            "name": "Kanato Le",
+            "team": "ART Grand Prix",
+            "time": "+1.012"
+          },
+          {
+            "pos": "23",
+            "name": "Maciej Gładysz",
+            "team": "ART Grand Prix",
+            "time": "+1.308"
+          },
+          {
+            "pos": "24",
+            "name": "Nicola Lacorte",
+            "team": "DAMS Lucas Oil",
+            "time": "+1.378"
+          },
+          {
+            "pos": "25",
+            "name": "Michael Shin",
+            "team": "Hitech",
+            "time": "+1.687"
+          },
+          {
+            "pos": "26",
+            "name": "Niccolò Maccagnani",
+            "team": "Rodin Motorsport",
+            "time": "+1.746"
+          },
+          {
+            "pos": "27",
+            "name": "Fernando Barrichello",
+            "team": "AIX Racing",
+            "time": "+1.835"
+          },
+          {
+            "pos": "28",
+            "name": "Nandhavud Bhirombhakdi",
+            "team": "DAMS Lucas Oil",
+            "time": "senza tempo"
           }
         ]
       }

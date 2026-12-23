@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-23-bearman-calo-haas",
+      "title": "Bearman e il calo della Haas: «Sapevo che l'avvio non poteva durare»",
+      "summary": "Il britannico ammette che i risultati di inizio 2026 erano superiori al reale valore della macchina e dovevano molto anche ai problemi degli avversari.",
+      "tag": "Team",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/exclusive-oliver-bearman-reveals-unexpected-drop-in-rollercoaster-haas-campaign",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-23-perez-meglio-cadillac",
+      "title": "Pérez: «In Cadillac sono un pilota migliore che ai tempi della Red Bull»",
+      "summary": "Pur avendo chiuso il 2026 senza punti, il messicano si sente cresciuto e ne attribuisce il merito a un ambiente che lo sostiene, aspetto che ammette di aver sottovalutato in passato.",
+      "tag": "Paddock",
+      "source": "news.gp",
+      "url": "https://www.news.gp/en/perez-believes-he-is-a-better-f1-driver-at-cadillac-than-he-was-at-red-bull",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-mercedes-lord-regole-2027",
       "title": "Mercedes avverte: motore e aerodinamica 2027 possono rimescolare le carte",
       "summary": "Il vice team principal Bradley Lord si aspetta una lotta più serrata: cala la potenza massima dell'ibrido, sale il peso del motore termico e cambia l'aerodinamica del fondo.",
@@ -78,6 +98,16 @@
       "source": "Tuttosport",
       "url": "https://www.tuttosport.com/news/formula-1/2026/12/22-153479206/kimi_antonelli_e_la_ferrari_domenicali_due_mondi_che_dovranno_incontrarsi",
       "published": "2026-12-22T14:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-22-scheckter-leclerc-hamilton",
+      "title": "Scheckter critica Leclerc: «Tra i due ferraristi terrei Hamilton»",
+      "summary": "L'ex campione del mondo della Ferrari contesta al monegasco i contatti in pista con il compagno nel 2026 e sostiene che, dovendo scegliere, rinuncerebbe a lui.",
+      "tag": "Ferrari",
+      "source": "Sportmediaset",
+      "url": "https://sportmediaset.mediaset.it/formula1/ferrari-scheckter-licenzierei-leclerc-non-hamilton_120442657-202602k.shtml",
+      "published": "2026-12-22T12:00:00Z",
       "top": false
     },
     {
@@ -1154,37 +1184,10 @@
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/lewis-hamilton-says-ferrari-must-165000794.html",
       "published": "2026-11-16T07:50:00Z"
-    },
-    {
-      "id": "2026-11-15-trofeo-neon-las-vegas",
-      "title": "Las Vegas svela il trofeo del vincitore: si illumina come un'insegna della Strip",
-      "summary": "Gli organizzatori del GP di Las Vegas hanno presentato il nuovo trofeo per il vincitore, con un design luminoso al neon ispirato alle insegne della città. Sarà consegnato sul podio della gara di sabato notte.",
-      "tag": "Paddock",
-      "source": "Paddock News 24",
-      "url": "https://www.paddocknews24.com/en/news-f1/las-vegas-gp-trophy-revealed-the-neon-design-inspired-by-the-city",
-      "published": "2026-11-15T10:50:00Z"
-    },
-    {
-      "id": "2026-11-14-sainz-williams-fine-stagione",
-      "title": "Sainz: «Con questa Williams preferirei che Las Vegas fosse l'ultima gara»",
-      "summary": "Lo spagnolo ammette che la FW48 è lenta in ogni condizione e che il finale di stagione si preannuncia in salita. Per questo vedrebbe con favore una chiusura anticipata del 2026, con la testa già al progetto 2027.",
-      "tag": "Team",
-      "source": "f1-fansite.com",
-      "url": "https://www.f1-fansite.com/f1-news/sainz-would-welcome-an-early-end-to-williams-2026-misery/",
-      "published": "2026-11-14T09:00:00Z"
-    },
-    {
-      "id": "2026-11-13-williams-martins-riserva-vegas",
-      "title": "Williams sceglie Victor Martins come riserva per il GP di Las Vegas",
-      "summary": "Con Browning impegnato in Super Formula, sarà il francese dell'Academy Williams a tenersi pronto per sostituire Albon o Sainz. Non accadeva da Singapore.",
-      "tag": "Team",
-      "source": "Motorsport Week",
-      "url": "https://www.motorsportweek.com/2026/11/13/williams-f1-las-vegas-gp-reserve-driver/",
-      "published": "2026-11-13T18:10:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-23T22:49:00Z",
+    "updated": "2026-12-23T23:49:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
