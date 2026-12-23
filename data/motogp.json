@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-valera-acosta-ducati",
+      "title": "Valera: «Acosta ha scelto la Ducati per non rischiare, ricorda Lorenzo»",
+      "summary": "Il manager spiega la scelta dello spagnolo con la solidità dei numeri della moto di Borgo Panigale. A suo avviso l'arrivo di Raúl Fernández in rosso indebolisce anche la squadra satellite dell'Aprilia.",
+      "tag": "Mercato",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/23/motogp/valera-acosta-ha-scelto-ducati-per-non-rischiare-lui-e-simile-a-lorenzo.html",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-vinales-rins-addio-motogp",
       "title": "Viñales e Rins, da rivali in Moto3 all'uscita di scena dalla MotoGP",
       "summary": "I due spagnoli, che si giocarono il titolo Moto3 a Valencia, non saranno in griglia nel 2027. Viñales esclude la Superbike e valuterebbe un ruolo da terzo pilota per una casa; Rins non ha trovato l'accordo con i team del Mondiale delle derivate.",
@@ -8,6 +18,26 @@
       "source": "Corsedimoto",
       "url": "https://corsedimoto.com/motogp/rivali-moto3-addio-motogp-parabola-amara-vinales-rins",
       "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-22-valera-martin-yamaha-pazienza",
+      "title": "Martín in Yamaha, il manager Valera: «Servirà molta pazienza»",
+      "summary": "Lo spagnolo ha preferito la Yamaha alla Honda, che lo aveva cercato. Per Valera la crescita dell'Aprilia dimostra che anche a Iwata la risalita è possibile.",
+      "tag": "Mercato",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html",
+      "published": "2026-12-22T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-22-pagelle-pernat-2026",
+      "title": "Le pagelle di Pernat: 10 all'Aprilia, 9 alla Ducati, solo 3 alla Yamaha",
+      "summary": "Carlo Pernat dà i voti alle Case dopo il Mondiale 2026: Aprilia promossa a pieni voti ma senza lode, Ducati subito dietro, Honda ferma a 5 e Yamaha ultima.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/22/motogp/carlo-pernats-report-card-10-without-honours-for-aprilia-9-for-ducati-and-3-for-yamaha.html",
+      "published": "2026-12-22T12:00:00Z",
       "top": false
     },
     {
@@ -769,40 +799,10 @@
       "url": "https://www.oasport.it/2026/11/ordine-darrivo-motogp-gp-qatar-2026-risultati-e-classifica-gara/",
       "published": "2026-11-08T16:50:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-08-bagnaia-fratture-piede",
-      "title": "Bagnaia, doppia frattura al piede destro: operazione e rientro da valutare",
-      "summary": "Tamponato da Aldeguer al via della Sprint, il pilota Ducati ha riportato la frattura del quarto e quinto metatarso del piede destro e ha saltato la gara di domenica. Rientrato in Italia per l'intervento, punta a tornare in sella prima del passaggio all'Aprilia.",
-      "tag": "Ducati",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/motogp/news/1109828/1/pecco-bagnaia-responds-motogp-injury-setback-after-qatar-crash",
-      "published": "2026-11-08T09:51:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-07-sprint-lusail-contatto",
-      "title": "Sprint del Qatar a Márquez, Bezzecchi a terra dopo il contatto alla curva 1",
-      "summary": "Lo scontro per la vittoria tra Márquez e Bezzecchi è stato giudicato un normale incidente di gara, tra il disappunto dell'Aprilia. Lo spagnolo ha vinto davanti a Di Giannantonio e Martín.",
-      "tag": "Gare",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/motogp-marquez-butta-giu-bezzecchi-viene-graziato-e-vince-in-scioltezza-la-sprint-di-lusail/",
-      "published": "2026-11-07T17:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-01-yamaha-rinuncia-qatar",
-      "title": "Yamaha rinuncia al GP del Qatar per motivi di sicurezza, MotoGP esprime disappunto",
-      "summary": "La casa giapponese ha mantenuto le restrizioni di viaggio verso il Medio Oriente e non ha schierato le sue quattro moto a Lusail. L'organizzatore ha parlato di conseguenze contrattuali, mentre eventuali sanzioni sportive spettano alla FIM.",
-      "tag": "Team",
-      "source": "Moto.it",
-      "url": "https://www.moto.it/MotoGP/ufficiale-yamaha-non-andra-gp-qatar-motogp-storce-la-bocca-disappunto.html",
-      "published": "2026-11-01T12:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-23T13:49:00Z",
+    "updated": "2026-12-23T18:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
