@@ -112,7 +112,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-23T20:48:00Z",
+    "updated": "2026-12-23T22:49:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -134,7 +134,7 @@
   "results": {
     "gp": "Madrid (Spagna)",
     "round": 9,
-    "updated": "2026-12-23T13:49:00Z",
+    "updated": "2026-12-23T22:49:00Z",
     "summary": "Finale di stagione al Madring con tre gare. Naël domina la Sprint davanti alle due Prema di Wharton e Powell, poi Clerot coglie il primo successo in F3 nella Feature 1, in cui il ritiro di Slater consegna il titolo a squadre alla Campos e porta Ugochukwu alla pari in classifica. Nella Feature 2 Taponen vince partendo dalla pole, mentre il secondo posto basta a Ugochukwu per laurearsi campione con 14 punti su Slater, solo ottavo.",
     "podium": [
       {
@@ -784,10 +784,70 @@
             "time": "+0.595"
           },
           {
+            "pos": "13",
+            "name": "Matteo De Palo",
+            "team": "Trident",
+            "time": "—"
+          },
+          {
+            "pos": "14",
+            "name": "Fionn McLaughlin",
+            "team": "Hitech",
+            "time": "—"
+          },
+          {
+            "pos": "15",
+            "name": "Yevan David",
+            "team": "AIX Racing",
+            "time": "—"
+          },
+          {
+            "pos": "16",
+            "name": "Mattia Colnaghi",
+            "team": "MP Motorsport",
+            "time": "—"
+          },
+          {
             "pos": "17",
             "name": "Freddie Slater",
             "team": "Trident",
             "time": "+0.680"
+          },
+          {
+            "pos": "18",
+            "name": "Hiyu Yamakoshi",
+            "team": "Van Amersfoort Racing",
+            "time": "—"
+          },
+          {
+            "pos": "19",
+            "name": "Maciej Gładysz",
+            "team": "ART Grand Prix",
+            "time": "—"
+          },
+          {
+            "pos": "20",
+            "name": "Kanato Le",
+            "team": "ART Grand Prix",
+            "time": "—"
+          },
+          {
+            "pos": "21",
+            "name": "Nicola Lacorte",
+            "team": "DAMS Lucas Oil",
+            "time": "—"
+          },
+          {
+            "pos": "22",
+            "name": "Brando Badoer",
+            "team": "Rodin Motorsport",
+            "time": "—"
+          },
+          {
+            "pos": "23",
+            "name": "José Garfias",
+            "team": "Prema Racing",
+            "time": "—"
           }
         ]
       },

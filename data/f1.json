@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-mercedes-lord-regole-2027",
+      "title": "Mercedes avverte: motore e aerodinamica 2027 possono rimescolare le carte",
+      "summary": "Il vice team principal Bradley Lord si aspetta una lotta più serrata: cala la potenza massima dell'ibrido, sale il peso del motore termico e cambia l'aerodinamica del fondo.",
+      "tag": "Mercedes",
+      "source": "Grande Prêmio",
+      "url": "https://grandepremio.com/en/f1/mercedes-warns-of-two-major-f1-2027-changes-that-could-bring-verstappen-closer-to-antonelli/",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-piero-ferrari-favorevole-horner",
       "title": "Ferrari, anche Piero Ferrari sarebbe favorevole a Horner: Vigna resta contrario",
       "summary": "Secondo la stampa il vicepresidente si è schierato con Elkann per l'ex capo della Red Bull, mentre l'amministratore delegato non è convinto. Nessuna conferma ufficiale: una decisione non è attesa prima del 6 gennaio.",
@@ -18,6 +28,16 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/",
       "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-23-galleria-vento-2027",
+      "title": "Galleria del vento 2027: Mercedes la più limitata, Red Bull e McLaren hanno più prove",
+      "summary": "In base alla classifica costruttori i campioni avranno 224 prove per periodo, contro le 240 della Ferrari, le 256 della Red Bull e le 272 della McLaren.",
+      "tag": "Team",
+      "source": "Grande Prêmio",
+      "url": "https://grandepremio.com/en/f1/f1-today-red-bull-gains-wind-tunnel-advantage-as-ferraris-leadership-plans-hit-roadblock/",
+      "published": "2026-12-23T11:00:00Z",
       "top": false
     },
     {
@@ -178,6 +198,16 @@
       "source": "The Race",
       "url": "https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/",
       "published": "2026-12-18T18:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-18-entry-list-f1-2027",
+      "title": "F1 2027, la lista iscritti FIA: Antonelli tiene il 12, nessuno correrà con l'1",
+      "summary": "Il campione rinuncia al numero 1 e Norris torna al 4, mentre Verstappen resta con il 3. Confermati 22 piloti e 11 squadre, con l'Alpine iscritta con il nome Gucci.",
+      "tag": "Mondiale",
+      "source": "FIA",
+      "url": "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf",
+      "published": "2026-12-18T16:00:00Z",
       "top": false
     },
     {
@@ -1151,37 +1181,10 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/11/13/williams-f1-las-vegas-gp-reserve-driver/",
       "published": "2026-11-13T18:10:00Z"
-    },
-    {
-      "id": "2026-11-13-antonelli-minaccia-verstappen",
-      "title": "Antonelli indica Verstappen come il rivale più pericoloso per il 2027",
-      "summary": "Il campione del mondo ritiene che sarà l'olandese a creargli più problemi nella difesa del titolo. Pesano le rimonte di Verstappen e la crescita della Red Bull nel finale di stagione.",
-      "tag": "Mondiale",
-      "source": "formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/antonelli-identifies-which-driver-poses-the-biggest-threat-to-his-title-defence-in-2027.6qjcpNnf8IerbXck8NpB05",
-      "published": "2026-11-13T16:43:00Z"
-    },
-    {
-      "id": "2026-11-13-mercedes-budget-cap-giovani",
-      "title": "Wolff svela la proposta Mercedes alla FIA: più margine per pagare i giovani",
-      "summary": "Mercedes ha chiesto alla FIA una deroga al budget cap per alzare gli stipendi dei dipendenti nei primi anni di carriera. Wolff ammette che l'idea non è stata accolta con entusiasmo, mentre anche Williams spinge per rivedere il tetto di spesa.",
-      "tag": "Mercedes",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/mercedes-fia-formula-1-cost-cap",
-      "published": "2026-11-13T08:14:00Z"
-    },
-    {
-      "id": "2026-11-13-verstappen-gomme-freddo-vegas",
-      "title": "Verstappen: a Las Vegas la chiave sarà mandare in temperatura le gomme",
-      "summary": "Con l'asfalto previsto intorno ai 10-12 gradi, Verstappen indica il riscaldamento degli pneumatici come fattore decisivo per la Red Bull, insieme alla gestione dell'energia sul lungo rettilineo. L'olandese ammette di non sapere se la squadra sarà la favorita, visti i problemi passati sulle piste fredde e a bassa aderenza.",
-      "tag": "Red Bull",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/max-verstappen-reveals-key-red-bull-factor-in-facing-major-las-vegas-issue",
-      "published": "2026-11-13T06:20:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-23T20:48:00Z",
+    "updated": "2026-12-23T22:49:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
