@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-ferrari-horner-poteri-pausa",
+      "title": "Ferrari, reparto corse chiuso fino al 6 gennaio: con Horner il nodo sono i poteri",
+      "summary": "Secondo la stampa i contatti con l'ex capo della Red Bull sono ripresi dopo il sondaggio con Rivola, ma resta da definire l'autonomia del ruolo. Durante la chiusura invernale Vigna continua a guidare la squadra ad interim.",
+      "tag": "Ferrari",
+      "source": "Sport e Finanza",
+      "url": "https://www.sportefinanza.it/2026/12/23/ferrari-horner-rivola-team-principal-poteri/",
+      "published": "2026-12-23T08:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-22-ferrari-modlinger-candidato",
       "title": "Ferrari, spunta Modlinger: il capo Porsche in Formula E tra i nomi per il muretto",
       "summary": "Secondo la stampa il manager tedesco, vincente in Formula E con la Porsche, è un'alternativa a Horner, mentre la pista Rivola ha rallentato. Da Maranello non c'è alcuna conferma.",
@@ -177,6 +187,16 @@
       "tag": "Paddock",
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/12/17/fia-president-greenlights-future-12th-formula-1-team-with-chinese-backing/",
+      "published": "2026-12-17T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-17-norris-mercedes-favorita-2027",
+      "title": "Norris vede ancora la Mercedes davanti nel 2027, ma crede nella rimonta McLaren",
+      "summary": "Per il britannico la squadra di Brackley ha la macchina migliore e ripartirà da riferimento. La fiducia nella McLaren nasce dai progressi già mostrati nel 2024 e nel 2025.",
+      "tag": "McLaren",
+      "source": "F1 in Generale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/norris-mercedes-favourite-2027-f1/",
       "published": "2026-12-17T12:00:00Z",
       "top": false
     },
@@ -1155,28 +1175,10 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/red-bull-nikola-tsolov-f1-2027-reserve-driver",
       "published": "2026-11-12T15:29:00Z"
-    },
-    {
-      "id": "2026-11-12-russell-accademia-kart",
-      "title": "Russell lancia la GR63 Academy per scoprire giovani talenti del kart",
-      "summary": "Il pilota Mercedes ha fondato un'accademia di karting che partirà nel 2027: selezioni aperte a Silverstone da dicembre e un campionato interamente finanziato per i 25 migliori. In palio una stagione 2028 pagata.",
-      "tag": "Mercedes",
-      "source": "formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/karting-is-where-it-all-started-for-me-russell-launches-new-academy-to-develop-young-racers.5kVDwrQLjkeQ8bYLZ5sqQ2",
-      "published": "2026-11-12T13:09:00Z"
-    },
-    {
-      "id": "2026-11-12-honda-indagine-batteria-stroll",
-      "title": "Honda indaga sulla batteria dopo il quattordicesimo ritiro di Stroll",
-      "summary": "Il guasto che ha fermato Stroll in Brasile si è già ripetuto più volte e la causa resta sconosciuta: Honda analizzerà dati e componenti per settimane per non portarsi il problema nel 2027.",
-      "tag": "Team",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/honda-investigation-lance-stroll-aston-martin-battery",
-      "published": "2026-11-12T12:47:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-23T07:48:00Z",
+    "updated": "2026-12-23T10:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

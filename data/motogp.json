@@ -802,14 +802,13 @@
     }
   ],
   "info": {
-    "updated": "2026-12-23T07:48:00Z",
+    "updated": "2026-12-23T10:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
-      "date": "2027-03-06T23:00:00Z",
-      "dateOnly": true,
+      "date": "2027-03-07T08:00:00Z",
       "label": "Gara",
-      "note": "Primo round del Mondiale 2027"
+      "note": "Primo round del Mondiale 2027; Sprint sabato 6 marzo alle 10:00 italiane"
     }
   },
   "weekend": {

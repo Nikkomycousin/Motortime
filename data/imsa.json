@@ -31,6 +31,16 @@
       "top": false
     },
     {
+      "id": "2026-12-17-browning-cadillac-whelen-daytona",
+      "title": "Browning debutta a Daytona: sarà il quarto pilota della Cadillac #31 Whelen",
+      "summary": "Il britannico, riserva della Williams in Formula 1, affiancherà Aitken, Bamber e Vesti nella classe GTP. Prende il posto che era di Connor Zilisch, atteso in LMP2 con AO Racing.",
+      "tag": "Piloti",
+      "source": "IMSA",
+      "url": "https://www.imsa.com/news/2026/december/17/luke-browning-formally-confirmed-in-cadillac-whelen-entry-for-rolex-24-at-daytona",
+      "published": "2026-12-17T16:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-17-gradient-vanier-daytona",
       "title": "Gradient Racing al completo per Daytona: arriva Zachary Vanier",
       "summary": "Vanier si unisce a Hand, Altzman e Bechtolsheimer sulla Ford Mustang GT3 #66 iscritta in GTD alla Rolex 24.",
@@ -201,14 +211,13 @@
     }
   ],
   "info": {
-    "updated": "2026-12-23T07:48:00Z",
+    "updated": "2026-12-23T10:48:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
-      "date": "2027-01-29T23:00:00Z",
-      "dateOnly": true,
+      "date": "2027-01-30T18:40:00Z",
       "label": "Gara",
-      "note": "Evento 28-31 gennaio 2027, gara sabato 30-domenica 31; test Roar 22-24 gennaio. Orario di partenza non ancora comunicato."
+      "note": "Evento 28-31 gennaio 2027, partenza sabato 30 alle 19:40 italiane; test Roar 22-24 gennaio."
     }
   },
   "weekend": {
