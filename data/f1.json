@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-23-piero-ferrari-favorevole-horner",
+      "title": "Ferrari, anche Piero Ferrari sarebbe favorevole a Horner: Vigna resta contrario",
+      "summary": "Secondo la stampa il vicepresidente si è schierato con Elkann per l'ex capo della Red Bull, mentre l'amministratore delegato non è convinto. Nessuna conferma ufficiale: una decisione non è attesa prima del 6 gennaio.",
+      "tag": "Ferrari",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/christian-horner-ferrari-update-massimo-rivola-demands",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-23-albon-williams-montagna-2027",
+      "title": "Albon realista sulla Williams 2027: «C'è una montagna da scalare»",
+      "summary": "Per il thailandese la distanza dalle migliori del centro gruppo è ancora ampia e il lavoro riguarda anche la fabbrica, non solo la monoposto. I progressi in galleria del vento lasciano però spazio all'ottimismo.",
+      "tag": "Team",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-ferrari-horner-poteri-pausa",
       "title": "Ferrari, reparto corse chiuso fino al 6 gennaio: con Horner il nodo sono i poteri",
       "summary": "Secondo la stampa i contatti con l'ex capo della Red Bull sono ripresi dopo il sondaggio con Rivola, ma resta da definire l'autonomia del ruolo. Durante la chiusura invernale Vigna continua a guidare la squadra ad interim.",
@@ -1158,28 +1178,10 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/max-verstappen-reveals-key-red-bull-factor-in-facing-major-las-vegas-issue",
       "published": "2026-11-13T06:20:00Z"
-    },
-    {
-      "id": "2026-11-13-red-bull-scambio-hadjar",
-      "title": "Mekies spiega perché Verstappen non ha restituito il secondo posto a Hadjar",
-      "summary": "In Brasile Hadjar aveva lasciato passare Verstappen chiedendo di riavere la posizione se Norris fosse rimasto irraggiungibile. Secondo Mekies lo scambio inverso era previsto, ma la pioggia ha aperto un distacco di oltre nove secondi rendendolo inutile.",
-      "tag": "Red Bull",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/red-bull-max-verstappen-isack-hadjar-team-radio",
-      "published": "2026-11-13T04:02:00Z"
-    },
-    {
-      "id": "2026-11-12-mercato-2027-ultimi-sedili",
-      "title": "Mercato 2027 quasi chiuso: Bottas in bilico in Cadillac, Herta in attesa",
-      "summary": "Con Lawson e Lindblad confermati in Racing Bulls resta da definire un ultimo posto: Bottas non ha certezze in Cadillac e il collaudatore Herta è il candidato principale. Bearman dovrebbe restare in Haas, mentre Ocon potrebbe ripartire da un ruolo di riserva.",
-      "tag": "Mercato",
-      "source": "formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/analysis-why-the-f1-driver-market-might-produce-one-last-twist-for-2027.6t7AwtqfHWkDqSgQZ3ElQ3",
-      "published": "2026-11-12T19:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-23T18:48:00Z",
+    "updated": "2026-12-23T20:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
