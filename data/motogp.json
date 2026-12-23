@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-vinales-rins-addio-motogp",
+      "title": "Viñales e Rins, da rivali in Moto3 all'uscita di scena dalla MotoGP",
+      "summary": "I due spagnoli, che si giocarono il titolo Moto3 a Valencia, non saranno in griglia nel 2027. Viñales esclude la Superbike e valuterebbe un ruolo da terzo pilota per una casa; Rins non ha trovato l'accordo con i team del Mondiale delle derivate.",
+      "tag": "Paddock",
+      "source": "Corsedimoto",
+      "url": "https://corsedimoto.com/motogp/rivali-moto3-addio-motogp-parabola-amara-vinales-rins",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-22-aprilia-numeri-2026",
       "title": "Aprilia, i numeri di un 2026 da ricordare: 11 vittorie e due titoli mondiali",
       "summary": "Tra squadra ufficiale e Trackhouse la casa di Noale ha raccolto anche 35 podi e 13 pole position, oltre ai titoli costruttori e team. Nel 2027 ripartirà con la coppia italiana Bagnaia-Bezzecchi.",
@@ -789,20 +799,10 @@
       "url": "https://www.moto.it/MotoGP/ufficiale-yamaha-non-andra-gp-qatar-motogp-storce-la-bocca-disappunto.html",
       "published": "2026-11-01T12:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-30-motogp-calendario-2027",
-      "title": "Calendario 2027: 22 GP dalla Thailandia a Valencia, debuttano Buenos Aires e Adelaide",
-      "summary": "Il Mondiale 2027 scatterà a Buriram il 7 marzo e chiuderà a Valencia il 28 novembre. Tornano l'Argentina, con il nuovo tracciato di Buenos Aires, e l'Australia, che si sposta sul circuito cittadino di Adelaide.",
-      "tag": "Calendario",
-      "source": "MotoGP.com",
-      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-      "published": "2026-09-25T12:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-23T10:48:00Z",
+    "updated": "2026-12-23T13:49:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

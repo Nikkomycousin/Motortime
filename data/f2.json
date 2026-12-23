@@ -342,7 +342,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-23T10:48:00Z",
+    "updated": "2026-12-23T13:49:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -363,7 +363,7 @@
   "results": {
     "gp": "Yas Marina (Abu Dhabi)",
     "round": 14,
-    "updated": "2026-12-11T13:55:00Z",
+    "updated": "2026-12-23T13:49:00Z",
     "summary": "Alex Dunne è il campione di Formula 2 2026, primo irlandese a riuscirci, e chiude anche con la vittoria nella Feature Race: Ugo Ugochukwu (Van Amersfoort), primo sotto la bandiera a scacchi, è stato squalificato nelle verifiche tecniche perché le paratie dell'ala anteriore erano più basse del minimo consentito. Dunne, che aveva perso il successo in pista per 5 secondi di penalità, sale così al primo posto davanti a Beganovic e a Bennett, risalito dal 15° posto. Nikola Tsolov è uscito di scena dopo un contatto con Mari Boya; gara interrotta con bandiera rossa al giro 7 per recuperare la vettura di Taponen. Campos Racing conquista il primo titolo a squadre.",
     "tabs": [
       {
@@ -411,28 +411,28 @@
             "pos": "6",
             "name": "Tasanapol Inthraphuvasak",
             "team": "ART Grand Prix",
-            "gap": "—",
+            "gap": "+11.3",
             "points": 8
           },
           {
             "pos": "7",
             "name": "Ritomo Miyata",
             "team": "Hitech",
-            "gap": "—",
+            "gap": "+14.7",
             "points": 6
           },
           {
             "pos": "8",
             "name": "Sebastián Montoya",
             "team": "DAMS Lucas Oil",
-            "gap": "—",
+            "gap": "+16.7",
             "points": 4
           },
           {
             "pos": "9",
             "name": "Freddie Slater",
             "team": "Invicta Racing",
-            "gap": "—",
+            "gap": "+17.3",
             "points": 4,
             "note": "Pole position (+2)"
           },
@@ -440,56 +440,56 @@
             "pos": "10",
             "name": "Rafael Villagómez",
             "team": "Van Amersfoort Racing",
-            "gap": "—",
+            "gap": "+17.8",
             "points": 1
           },
           {
             "pos": "11",
             "name": "Martinius Stenshorne",
             "team": "Rodin Motorsport",
-            "gap": "—",
+            "gap": "+21.2",
             "points": 0
           },
           {
             "pos": "12",
             "name": "Joshua Dürksen",
             "team": "Invicta Racing",
-            "gap": "—",
+            "gap": "+25.4",
             "points": 0
           },
           {
             "pos": "13",
             "name": "Gabriele Minì",
             "team": "MP Motorsport",
-            "gap": "—",
+            "gap": "+27.1",
             "points": 0
           },
           {
             "pos": "14",
             "name": "Nicola Lacorte",
             "team": "Prema Racing",
-            "gap": "—",
+            "gap": "+35.6",
             "points": 0
           },
           {
             "pos": "15",
             "name": "Emerson Fittipaldi Jr.",
             "team": "AIX Racing",
-            "gap": "—",
+            "gap": "+41.0",
             "points": 0
           },
           {
             "pos": "16",
             "name": "Nico Pino",
             "team": "AIX Racing",
-            "gap": "—",
+            "gap": "+42.3",
             "points": 0
           },
           {
             "pos": "17",
             "name": "Roman Bilinski",
             "team": "Hitech",
-            "gap": "—",
+            "gap": "+59.9",
             "points": 0
           },
           {

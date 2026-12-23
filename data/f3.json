@@ -112,7 +112,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-23T10:48:00Z",
+    "updated": "2026-12-23T13:49:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
@@ -134,7 +134,7 @@
   "results": {
     "gp": "Madrid (Spagna)",
     "round": 9,
-    "updated": "2026-12-21T20:51:00Z",
+    "updated": "2026-12-23T13:49:00Z",
     "summary": "Finale di stagione al Madring con tre gare. Naël domina la Sprint davanti alle due Prema di Wharton e Powell, poi Clerot coglie il primo successo in F3 nella Feature 1, in cui il ritiro di Slater consegna il titolo a squadre alla Campos e porta Ugochukwu alla pari in classifica. Nella Feature 2 Taponen vince partendo dalla pole, mentre il secondo posto basta a Ugochukwu per laurearsi campione con 14 punti su Slater, solo ottavo.",
     "podium": [
       {
@@ -528,7 +528,7 @@
             "pos": "1",
             "name": "Théophile Naël",
             "team": "Campos Racing",
-            "gap": "—",
+            "gap": "Vincitore",
             "points": 11,
             "note": "giro veloce"
           },
@@ -536,7 +536,7 @@
             "pos": "2",
             "name": "James Wharton",
             "team": "Prema Racing",
-            "gap": "—",
+            "gap": "+8.9",
             "points": 9,
             "note": "partito dalla pole (griglia invertita)"
           },
@@ -544,166 +544,166 @@
             "pos": "3",
             "name": "Alex Powell",
             "team": "Prema Racing",
-            "gap": "—",
+            "gap": "+11.2",
             "points": 8
           },
           {
             "pos": "4",
             "name": "Bruno del Pino",
             "team": "Van Amersfoort Racing",
-            "gap": "—",
+            "gap": "+13.7",
             "points": 7
           },
           {
             "pos": "5",
             "name": "Alessandro Giusti",
             "team": "MP Motorsport",
-            "gap": "—",
+            "gap": "+14.5",
             "points": 6
           },
           {
             "pos": "6",
             "name": "Ernesto Rivera",
             "team": "Campos Racing",
-            "gap": "—",
+            "gap": "+15.3",
             "points": 5
           },
           {
             "pos": "7",
             "name": "Jin Nakamura",
             "team": "Hitech",
-            "gap": "—",
+            "gap": "+20.3",
             "points": 4
           },
           {
             "pos": "8",
             "name": "Ugo Ugochukwu",
             "team": "Campos Racing",
-            "gap": "—",
+            "gap": "+20.8",
             "points": 3
           },
           {
             "pos": "9",
             "name": "Taito Kato",
             "team": "ART Grand Prix",
-            "gap": "—",
+            "gap": "+22.0",
             "points": 2
           },
           {
             "pos": "10",
             "name": "Tuukka Taponen",
             "team": "MP Motorsport",
-            "gap": "—",
+            "gap": "+23.6",
             "points": 1
           },
           {
             "pos": "11",
             "name": "Pedro Clerot",
             "team": "Rodin Motorsport",
-            "gap": "—"
+            "gap": "+25.5"
           },
           {
             "pos": "12",
             "name": "Matteo De Palo",
             "team": "Trident",
-            "gap": "—"
+            "gap": "+26.7"
           },
           {
             "pos": "13",
             "name": "Fionn McLaughlin",
             "team": "Hitech",
-            "gap": "—"
+            "gap": "+27.2"
           },
           {
             "pos": "14",
             "name": "Mattia Colnaghi",
             "team": "MP Motorsport",
-            "gap": "—"
+            "gap": "+28.1"
           },
           {
             "pos": "15",
             "name": "Enzo Deligny",
             "team": "Van Amersfoort Racing",
-            "gap": "—",
+            "gap": "+29.5",
             "note": "10s di penalità"
           },
           {
             "pos": "16",
             "name": "Yevan David",
             "team": "AIX Racing",
-            "gap": "—"
+            "gap": "+36.8"
           },
           {
             "pos": "17",
             "name": "Hiyu Yamakoshi",
             "team": "Van Amersfoort Racing",
-            "gap": "—"
+            "gap": "+37.1"
           },
           {
             "pos": "18",
             "name": "Freddie Slater",
             "team": "Trident",
-            "gap": "—"
+            "gap": "+37.5"
           },
           {
             "pos": "19",
             "name": "Maciej Gładysz",
             "team": "ART Grand Prix",
-            "gap": "—"
+            "gap": "+38.0"
           },
           {
             "pos": "20",
             "name": "Noah Strømsted",
             "team": "Trident",
-            "gap": "—"
+            "gap": "+38.5"
           },
           {
             "pos": "21",
             "name": "Brando Badoer",
             "team": "Rodin Motorsport",
-            "gap": "—"
+            "gap": "+39.5"
           },
           {
             "pos": "22",
             "name": "José Garfias",
             "team": "Prema Racing",
-            "gap": "—"
+            "gap": "+40.2"
           },
           {
             "pos": "23",
             "name": "Nicola Lacorte",
             "team": "DAMS Lucas Oil",
-            "gap": "—"
+            "gap": "+40.7"
           },
           {
             "pos": "24",
             "name": "Kanato Le",
             "team": "ART Grand Prix",
-            "gap": "—"
+            "gap": "+42.8"
           },
           {
             "pos": "25",
             "name": "Fernando Barrichello",
             "team": "AIX Racing",
-            "gap": "—"
+            "gap": "+43.8"
           },
           {
             "pos": "26",
             "name": "Michael Shin",
             "team": "Hitech",
-            "gap": "—"
+            "gap": "+44.8"
           },
           {
             "pos": "27",
             "name": "Nandhavud Bhirombhakdi",
             "team": "DAMS Lucas Oil",
-            "gap": "—"
+            "gap": "+47.1"
           },
           {
             "pos": "28",
             "name": "Niccolò Maccagnani",
             "team": "Rodin Motorsport",
-            "gap": "—"
+            "gap": "+48.1"
           }
         ]
       },
@@ -733,61 +733,61 @@
             "pos": "4",
             "name": "Ugo Ugochukwu",
             "team": "Campos Racing",
-            "time": "—"
+            "time": "+0.142"
           },
           {
             "pos": "5",
             "name": "Enzo Deligny",
             "team": "Van Amersfoort Racing",
-            "time": "—"
+            "time": "+0.215"
           },
           {
             "pos": "6",
             "name": "Jin Nakamura",
             "team": "Hitech",
-            "time": "—"
+            "time": "+0.322"
           },
           {
             "pos": "7",
             "name": "Ernesto Rivera",
             "team": "Campos Racing",
-            "time": "—"
+            "time": "+0.342"
           },
           {
             "pos": "8",
             "name": "Alessandro Giusti",
             "team": "MP Motorsport",
-            "time": "—"
+            "time": "+0.395"
           },
           {
             "pos": "9",
             "name": "Bruno del Pino",
             "team": "Van Amersfoort Racing",
-            "time": "—"
+            "time": "+0.410"
           },
           {
             "pos": "10",
             "name": "Alex Powell",
             "team": "Prema Racing",
-            "time": "—"
+            "time": "+0.448"
           },
           {
             "pos": "11",
             "name": "Théophile Naël",
             "team": "Campos Racing",
-            "time": "—"
+            "time": "+0.573"
           },
           {
             "pos": "12",
             "name": "James Wharton",
             "team": "Prema Racing",
-            "time": "—"
+            "time": "+0.595"
           },
           {
             "pos": "17",
             "name": "Freddie Slater",
             "team": "Trident",
-            "time": "—"
+            "time": "+0.680"
           }
         ]
       },
@@ -818,43 +818,43 @@
             "pos": "4",
             "name": "Taito Kato",
             "team": "ART Grand Prix",
-            "time": "—"
+            "time": "+0.106"
           },
           {
             "pos": "5",
             "name": "Mattia Colnaghi",
             "team": "MP Motorsport",
-            "time": "—"
+            "time": "+0.150"
           },
           {
             "pos": "6",
             "name": "Enzo Deligny",
             "team": "Van Amersfoort Racing",
-            "time": "—"
+            "time": "+0.158"
           },
           {
             "pos": "7",
             "name": "Alessandro Giusti",
             "team": "MP Motorsport",
-            "time": "—"
+            "time": "+0.203"
           },
           {
             "pos": "8",
             "name": "Freddie Slater",
             "team": "Trident",
-            "time": "—"
+            "time": "+0.222"
           },
           {
             "pos": "9",
             "name": "Yevan David",
             "team": "AIX Racing",
-            "time": "—"
+            "time": "+0.273"
           },
           {
             "pos": "10",
             "name": "Ernesto Rivera",
             "team": "Campos Racing",
-            "time": "—"
+            "time": "+0.282"
           },
           {
             "pos": "11",
