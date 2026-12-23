@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-22-ferrari-modlinger-candidato",
+      "title": "Ferrari, spunta Modlinger: il capo Porsche in Formula E tra i nomi per il muretto",
+      "summary": "Secondo la stampa il manager tedesco, vincente in Formula E con la Porsche, è un'alternativa a Horner, mentre la pista Rivola ha rallentato. Da Maranello non c'è alcuna conferma.",
+      "tag": "Ferrari",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/f1/f1-chi-e-florian-modlinger-il-nuovo-profilo-candidato-a-team-principal-ferrari/",
+      "published": "2026-12-22T16:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-22-alpine-a527-milano-gucci",
       "title": "Alpine svelerà la A527 a Milano il 17 febbraio con i colori Gucci",
       "summary": "La squadra francese presenterà la monoposto 2027 e la nuova identità con Gucci come sponsor principale, alla vigilia dell'evento collettivo della F1. Finisce così l'era del rosa BWT.",
@@ -48,6 +58,16 @@
       "source": "Crash.net",
       "url": "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
       "published": "2026-12-22T02:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-21-antonelli-papa-meloni",
+      "title": "Antonelli a Roma: il campione del mondo ricevuto dal Papa e da Meloni",
+      "summary": "Il pilota Mercedes ha donato a Leone XIV un casco autografato durante un'udienza privata in Vaticano. Nella stessa giornata è stato accolto anche a Palazzo Chigi.",
+      "tag": "Paddock",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/formula-1/2026/12/21/antonelli-palazzo-chigi-meloni-vaticano-papa-leone-foto",
+      "published": "2026-12-21T17:00:00Z",
       "top": false
     },
     {
@@ -328,6 +348,16 @@
       "source": "RaceFans",
       "url": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/",
       "published": "2026-12-09T15:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-09-fia-gm-maggioranza-cadillac",
+      "title": "Cadillac, la FIA vuole General Motors come socio di maggioranza",
+      "summary": "Il presidente Ben Sulayem ha detto che la Federazione sta parlando con il costruttore americano, mentre circolano voci di una vendita delle quote di TWG. Per ora nessun accordo è stato annunciato.",
+      "tag": "Team",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/cadillac-f1-ownership-general-motors-fia/",
+      "published": "2026-12-09T12:00:00Z",
       "top": false
     },
     {
@@ -1143,37 +1173,10 @@
       "source": "PlanetF1",
       "url": "https://www.planetf1.com/news/honda-investigation-lance-stroll-aston-martin-battery",
       "published": "2026-11-12T12:47:00Z"
-    },
-    {
-      "id": "2026-11-12-racing-bulls-lawson-lindblad-2027",
-      "title": "Racing Bulls conferma Lawson e Lindblad anche per il 2027",
-      "summary": "La squadra di Faenza ha ufficializzato la coppia attuale per la prossima stagione: Lawson, nono nel mondiale con 15 arrivi a punti, si guadagna la conferma dopo settimane di incertezza.",
-      "tag": "Mercato",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/liam-lawson-racing-bulls-f1-2027-announcement",
-      "published": "2026-11-12T11:04:00Z"
-    },
-    {
-      "id": "2026-11-11-mclaren-novita-las-vegas",
-      "title": "McLaren porta altre novità a Las Vegas: le basi della monoposto 2027",
-      "summary": "Dopo il successo di Norris a Interlagos con ala anteriore e fondo nuovi, Stella annuncia ulteriori componenti per Las Vegas. L'ala anteriore introdotta in Brasile sarà presente anche sulla vettura di lancio 2027.",
-      "tag": "McLaren",
-      "source": "racer.com",
-      "url": "https://racer.com/2026/11/11/more-new-mclaren-developments-for-las-vegas-gp-as-team-pushes-to-keep-momentum-building",
-      "published": "2026-11-11T17:24:00Z"
-    },
-    {
-      "id": "2026-11-11-mercedes-brasile-gomme-fredde",
-      "title": "Mercedes spiega il Brasile: W17 fuori finestra con le gomme fredde",
-      "summary": "Dall'analisi del team emerge che sul bagnato le gomme lavoravano sotto la temperatura ideale, rendendo la vettura molto sovrasterzante. Antonelli e Russell avevano descritto la macchina come «rotta» e hanno chiuso solo quarto e quinto.",
-      "tag": "Mercedes",
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/mercedes-brazilian-grand-prix-2026-investigation",
-      "published": "2026-11-11T16:21:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-22T23:49:00Z",
+    "updated": "2026-12-23T07:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

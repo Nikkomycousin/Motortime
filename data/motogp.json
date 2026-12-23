@@ -41,6 +41,16 @@
       "top": true
     },
     {
+      "id": "2026-12-16-aprilia-presentazione-noale",
+      "title": "Aprilia, la moto 2027 di Bagnaia e Bezzecchi si svela il 10 febbraio a Noale",
+      "summary": "La presentazione torna nella sede del reparto corse dopo gli anni negli studi TV di Milano. Sarà la prima Aprilia 850 dell'era Pirelli.",
+      "tag": "Aprilia",
+      "source": "OA Sport",
+      "url": "https://www.oasport.it/2026/12/aprilia-toglie-i-veli-ce-la-data-di-presentazione-della-moto-del-2027-in-motogp/",
+      "published": "2026-12-16T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-16-pirelli-gamma-gomme-motogp-2027",
       "title": "Pirelli presenta la gamma di gomme per la MotoGP 2027: cinque opzioni e nuovi colori",
       "summary": "Per l'era delle 850 Pirelli punta su una gamma semplice: tre mescole slick davanti e dietro, più intermedie e rain. L'obiettivo è usare le stesse cinque opzioni per l'85-90% dei weekend.",
@@ -792,7 +802,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-22T23:49:00Z",
+    "updated": "2026-12-23T07:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
