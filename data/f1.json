@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-hamilton-motore-ferrari",
+      "title": "Hamilton: «Sapevo già prima del via che alla Ferrari mancava velocità in rettilineo»",
+      "summary": "Il sette volte campione racconta che il limite di potenza era chiaro prima dell'inizio del 2026 e ritiene che con una power unit più competitiva la Ferrari avrebbe potuto vincere il Mondiale.",
+      "tag": "Ferrari",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/23/lewis-hamilton-ferrari-f1-engine-admission/",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-bearman-calo-haas",
       "title": "Bearman e il calo della Haas: «Sapevo che l'avvio non poteva durare»",
       "summary": "Il britannico ammette che i risultati di inizio 2026 erano superiori al reale valore della macchina e dovevano molto anche ai problemi degli avversari.",
@@ -1175,19 +1185,10 @@
       "source": "GPblog",
       "url": "https://www.gpblog.com/en/news/ferrari-reveals-fresh-look-for-hamilton-and-leclerc-at-the-las-vegas-gp",
       "published": "2026-11-16T10:00:00Z"
-    },
-    {
-      "id": "2026-11-16-hamilton-ferrari-secondo-posto",
-      "title": "Hamilton: prima difendere il secondo posto costruttori, poi pensare al 2027",
-      "summary": "Verso Las Vegas Hamilton chiede alla Ferrari di concentrarsi sul vicecampionato costruttori ancora in palio. Solo dopo, secondo il britannico, la squadra potrà voltare pagina e dedicarsi al progetto 2027.",
-      "tag": "Ferrari",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/lewis-hamilton-says-ferrari-must-165000794.html",
-      "published": "2026-11-16T07:50:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-24T07:48:00Z",
+    "updated": "2026-12-24T10:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

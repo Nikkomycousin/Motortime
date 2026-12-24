@@ -151,6 +151,16 @@
       "top": false
     },
     {
+      "id": "2026-12-13-rossi-favoriti-2027",
+      "title": "Rossi indica i favoriti 2027: Bagnaia, Bezzecchi e Acosta",
+      "summary": "Alla 100 km dei Campioni Valentino Rossi vede in corsa per il titolo i due piloti Aprilia e il nuovo ducatista, e cita con fiducia anche Aldeguer e Bulega.",
+      "tag": "Mondiale",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/rossi-names-his-favourites-for-the-2027-motogp-title/10883955/",
+      "published": "2026-12-13T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-13-100-km-campioni-ranch",
       "title": "100 km dei Campioni, al Ranch di Rossi vincono Augusto Fernández e Farioli",
       "summary": "La coppia ha rimontato dal dodicesimo posto in griglia, precedendo Marini-Di Giannantonio e Baltus-Manzi. Valentino Rossi, in squadra con David Alonso, ha chiuso undicesimo dopo una caduta del compagno.",
@@ -789,20 +799,10 @@
       "url": "https://grandepremio.com/en/motogp/motogp-today-marquez-closes-on-2026-title-as-martin-reveals-qatar-ordeal-and-portugal-hopes/",
       "published": "2026-11-09T22:15:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-09-portimao-match-point-marquez",
-      "title": "A Portimão Márquez può chiudere i conti: basta vincere la Sprint per il decimo titolo",
-      "summary": "Con 60 punti su Martín e 74 su Bezzecchi, al pilota Ducati serve il successo nella Sprint del sabato per laurearsi campione e superare i nove titoli di Valentino Rossi. Il verdetto è atteso nel penultimo round in Portogallo.",
-      "tag": "Mondiale",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/11/09/motogp-appuntamento-a-portimao-marc-marquez-prepara-la-festa_dfffb1c6-2eb1-4a5e-8714-ebee9586b43c.html",
-      "published": "2026-11-09T17:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-24T07:48:00Z",
+    "updated": "2026-12-24T10:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

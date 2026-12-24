@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-18-olivieri-audi-art",
+      "title": "Olivieri entra nell'Academy Audi e debutta in F3 con ART nel 2027",
+      "summary": "Il diciottenne italiano, campione europeo di Formula Regional 2026, entra nel programma giovani dell'Audi e correrà la sua prima stagione in F3 con ART Grand Prix.",
+      "tag": "Mercato",
+      "source": "FIA Formula 3",
+      "url": "https://www.fiaformula3.com/en/latest/article/emanuele-olivieri-steps-up-with-art-grand-prix-as-part-of-audi-development-driver-programme.1W1vTmO06lKouJW82ugcXM",
+      "published": "2026-12-18T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-17-nakamura-prema-f3-2027",
       "title": "Nakamura passa a Prema e completa la squadra per la F3 2027",
       "summary": "Il giapponese, vincitore della Sprint di Spa e 14° in campionato con Hitech, affronterà la seconda stagione accanto a Martin Molnár e Alex Powell.",
@@ -18,6 +28,16 @@
       "source": "Formula Scout",
       "url": "https://formulascout.com/bhirombhakdi-returns-for-second-season-with-dams-for-2027-formula-3-season/141923",
       "published": "2026-12-16T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-15-powell-prema",
+      "title": "Alex Powell titolare in F3 con Prema per tutto il 2027",
+      "summary": "Dopo le presenze del 2026 al posto di Louis Sharp, con il podio nella Sprint di Madrid, Powell affronterà la sua prima stagione completa accanto a Nakamura e Molnár.",
+      "tag": "Mercato",
+      "source": "FIA Formula 3",
+      "url": "https://www.fiaformula3.com/en/latest/article/prema-racing-signs-alex-powell-for-2027-campaign.7AGzIr8HPp1lr6u6w3Rj7O",
+      "published": "2026-12-15T12:00:00Z",
       "top": false
     },
     {
@@ -112,7 +132,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-24T07:48:00Z",
+    "updated": "2026-12-24T10:48:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
