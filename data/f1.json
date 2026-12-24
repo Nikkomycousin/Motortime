@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-24-perez-le-mans-verstappen-alonso",
+      "title": "Pérez sogna Le Mans con Verstappen e Alonso dopo la Formula 1",
+      "summary": "Il messicano della Cadillac si dice disponibile a dividere una vettura con i due campioni del mondo alla 24 Ore, una volta chiusa la carriera in F1. Per ora è solo un desiderio: non ci sono né una squadra né una data.",
+      "tag": "Paddock",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/24/sergio-perez-max-verstappen-le-mans/",
+      "published": "2026-12-24T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-villeneuve-avverte-horner",
       "title": "Villeneuve avverte Horner: «Alla Ferrari c'è un prezzo da pagare»",
       "summary": "Per l'ex campione del mondo a Maranello si pretendono risultati immediati e le critiche arrivano in fretta: dal 2010 sul muretto si sono alternati sei team principal. La Ferrari non ha ancora annunciato il successore di Vasseur.",
@@ -1180,19 +1190,10 @@
       "source": "Racer",
       "url": "https://racer.com/2026/11/17/antonelli-set-for-grid-penalty-for-mercedes-aduo-as-team-targets-p2-for-russell",
       "published": "2026-11-17T20:00:00Z"
-    },
-    {
-      "id": "2026-11-17-antonelli-decima-vittoria-las-vegas",
-      "title": "Las Vegas, Antonelli va a caccia della decima vittoria stagionale",
-      "summary": "Già campione del mondo, il pilota della Mercedes arriva sulla Strip con l'obiettivo di ritoccare il proprio bottino di successi nel 2026. Las Vegas apre il trittico finale della stagione.",
-      "tag": "Mercedes",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/11/17/f1-las-vegas-aspetta-il-circus-antonelli-vuole-la-decima_31f8835a-ac03-412b-b0b2-51558a665061.html",
-      "published": "2026-11-17T16:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-24T20:48:00Z",
+    "updated": "2026-12-24T22:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
