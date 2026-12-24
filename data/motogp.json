@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-24-finestra-mercato-ezpeleta",
+      "title": "MotoGP verso una finestra di mercato: per Ezpeleta le squadre sono tutte d'accordo",
+      "summary": "Carlos Ezpeleta spiega che si lavora a un periodo fisso per le trattative, come nel calcio, per evitare contratti firmati con troppo anticipo. Restano da definire gli aspetti legali e le sanzioni.",
+      "tag": "Mercato",
+      "source": "OA Sport",
+      "url": "https://www.oasport.it/2026/12/la-motogp-pensa-ad-una-finestra-di-mercato-ezpeleta-tutte-le-squadre-sono-daccordo/",
+      "published": "2026-12-24T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-24-aleix-espargaro-incidente-sepang",
+      "title": "Aleix Espargaró ripensa all'incidente di Sepang: «Credevo di morire»",
+      "summary": "Il collaudatore Honda racconta la caduta nei test in cui si ruppe quattro vertebre, una delle quali vicinissima al midollo. Il recupero è stato lungo, ma da un paio di mesi è tornato in moto.",
+      "tag": "Paddock",
+      "source": "Corse di Moto",
+      "url": "https://corsedimoto.com/motogp/motogp-aleix-espargaro-una-vertebra-a-millimetri-dal-midollo-pensavo-di-morire",
+      "published": "2026-12-24T10:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-pagelle-pernat-piloti",
       "title": "Pernat dà i voti ai piloti: Márquez 10 e lode, Acosta 9, Bagnaia solo 4",
       "summary": "Dopo le Case, il manager genovese giudica i protagonisti del 2026: insufficienza per Bagnaia, che considera comunque un patrimonio per il movimento. Per Marc Márquez immagina un futuro da proprietario di una squadra nel 2028.",
@@ -779,30 +799,10 @@
       "url": "https://sport.sky.it/motogp/2026/11/11/motogp-piloti-vittorie-gp-circuiti-diversi",
       "published": "2026-11-11T12:06:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-11-moreira-ritiro-qatar-gomito",
-      "title": "Moreira spiega il ritiro in Qatar: colpa di un nervo del gomito",
-      "summary": "Il debuttante della LCR Honda si è fermato al sedicesimo giro per un problema al nervo del gomito, strascico della caduta del Sachsenring in Moto2. Conta di tornare in piena forma per Portimão dopo una settimana di riposo.",
-      "tag": "Team",
-      "source": "Corsedimoto",
-      "url": "https://www.corsedimoto.com/motogp/diogo-moreira-svela-il-motivo-del-ritiro-in-qatar-il-nervo-del-gomito-e-andata-sempre-peggio",
-      "published": "2026-11-11T07:12:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-10-savadori-aprilia-rinnovo-2028",
-      "title": "Aprilia conferma Savadori: il collaudatore rinnova fino al 2028",
-      "summary": "Lorenzo Savadori resterà il test rider dell'Aprilia per altre due stagioni: l'accordo ufficiale lo lega alla Casa di Noale fino a tutto il 2028.",
-      "tag": "Mercato",
-      "source": "Sky Sport",
-      "url": "https://sport.sky.it/motogp/2026/11/10/motogp-lorenzo-savadori-aprilia-rinnovo-news",
-      "published": "2026-11-10T15:40:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-24T13:48:00Z",
+    "updated": "2026-12-24T18:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

@@ -201,6 +201,16 @@
       "top": false
     },
     {
+      "id": "2026-12-21-verstappen-24-ore-spa",
+      "title": "Verstappen, il manager Vermeulen: la 24 Ore di Spa 2027 è un'ipotesi concreta",
+      "summary": "Dopo la 24 Ore di Daytona di gennaio, Verstappen potrebbe correre anche a Spa, in un fine settimana libero dalla F1 a giugno. Vermeulen precisa però che non è stato ancora deciso nulla.",
+      "tag": "Red Bull",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/exclusive-max-verstappen-manager-hints-at-more-endurance-outings-in-2027",
+      "published": "2026-12-21T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-21-vowles-ultimatum-williams",
       "title": "Williams, secondo la stampa Vowles si gioca il posto nelle prime cinque gare",
       "summary": "Dal Giappone arriva la voce di un ultimatum: il team principal dovrebbe riportare la squadra nella parte alta del centro gruppo entro il GP di Cina 2027. Tra i possibili sostituti si fa il nome di Christian Horner, ma dalla Williams non ci sono conferme.",
@@ -1177,19 +1187,10 @@
       "source": "Motorsport.com",
       "url": "https://www.motorsport.com/f1/news/pirelli-doesnt-know-what-the-best-f1-strategy-is-for-las-vegas-gp/10778949/",
       "published": "2026-11-16T15:00:00Z"
-    },
-    {
-      "id": "2026-11-16-camara-haas-las-vegas",
-      "title": "Câmara confermato alla Haas per Las Vegas, Hirakawa userà la vettura nelle libere 1",
-      "summary": "La Haas tiene il leader della F2 Rafael Câmara accanto a Bearman anche nel GP di Las Vegas, dopo l'esordio di Interlagos. Ryo Hirakawa salirà in macchina nella prima sessione di prove libere.",
-      "tag": "Team",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13612731/rafael-camara-haas-keep-brazilian-driver-as-oliver-bearmans-team-mate-for-las-vegas-gp-following-home-debut",
-      "published": "2026-11-16T12:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-24T13:48:00Z",
+    "updated": "2026-12-24T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
