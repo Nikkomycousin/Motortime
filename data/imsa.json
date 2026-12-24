@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-rs1-yoluc-ghiretti-denning",
+      "title": "RS1 sceglie Yoluç, Ghiretti e Denning per l'Endurance Cup 2027",
+      "summary": "I tre si divideranno la Porsche 911 GT3 R della squadra nelle gare di durata della stagione. Per la 24 Ore di Daytona è atteso anche Michael Christensen.",
+      "tag": "Team",
+      "source": "Sportscar365",
+      "url": "https://sportscar365.com/imsa/iwsc/yoluc-ghiretti-denning-confirmed-for-endurance-cup-with-rs1/",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-22-kellymoss-hartog-rolex-24",
       "title": "Kellymoss al completo per Daytona: sulla Porsche #17 arriva Loek Hartog",
       "summary": "L'olandese sarà il quarto pilota della 911 GT3 R iscritta in GTD alla 24 Ore di fine gennaio. La squadra torna nella serie con Colin Braun e Michael Clark a tempo pieno.",
@@ -211,7 +221,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-23T23:49:00Z",
+    "updated": "2026-12-24T07:48:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
