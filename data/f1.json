@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-vasseur-tre-giorni",
+      "title": "Ferrari, un retroscena su Vasseur: a Maranello solo tre giorni a settimana",
+      "summary": "Secondo Motorsport.com l'ex team principal avrebbe lavorato con un rapporto da consulente, non a tempo pieno. Per la successione la Ferrari cercherebbe una figura presente ogni giorno; la squadra non ha confermato.",
+      "tag": "Ferrari",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/fred-vasseur-surprisingly-only-worked-part-time-at-ferrari---report",
+      "published": "2026-12-23T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-hamilton-motore-ferrari",
       "title": "Hamilton: «Sapevo già prima del via che alla Ferrari mancava velocità in rettilineo»",
       "summary": "Il sette volte campione racconta che il limite di potenza era chiaro prima dell'inizio del 2026 e ritiene che con una power unit più competitiva la Ferrari avrebbe potuto vincere il Mondiale.",
@@ -1176,19 +1186,10 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13612731/rafael-camara-haas-keep-brazilian-driver-as-oliver-bearmans-team-mate-for-las-vegas-gp-following-home-debut",
       "published": "2026-11-16T12:00:00Z"
-    },
-    {
-      "id": "2026-11-16-ferrari-look-las-vegas",
-      "title": "Ferrari, look speciale per Hamilton e Leclerc nel weekend di Las Vegas",
-      "summary": "La Scuderia ha confermato che a Las Vegas i suoi piloti si presenteranno con un'immagine rinnovata per l'appuntamento sulla Strip. Una scelta celebrativa per uno degli eventi più spettacolari del calendario.",
-      "tag": "Ferrari",
-      "source": "GPblog",
-      "url": "https://www.gpblog.com/en/news/ferrari-reveals-fresh-look-for-hamilton-and-leclerc-at-the-las-vegas-gp",
-      "published": "2026-11-16T10:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-24T10:48:00Z",
+    "updated": "2026-12-24T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

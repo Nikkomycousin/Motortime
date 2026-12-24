@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-thomas-ritorno-tds",
+      "title": "Steven Thomas torna in IMSA a tempo pieno: «Non pensavo sarebbe successo»",
+      "summary": "Dopo un anno lontano dalla serie, il pilota Bronze correrà in LMP2 con la Oreca #29 di TDS Racing insieme a Scott Huffaker e David Heinemeier Hansson.",
+      "tag": "Piloti",
+      "source": "Sportscar365",
+      "url": "https://sportscar365.com/imsa/iwsc/thomas-didnt-think-hed-be-back-in-imsa-again",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-rs1-yoluc-ghiretti-denning",
       "title": "RS1 sceglie Yoluç, Ghiretti e Denning per l'Endurance Cup 2027",
       "summary": "I tre si divideranno la Porsche 911 GT3 R della squadra nelle gare di durata della stagione. Per la 24 Ore di Daytona è atteso anche Michael Christensen.",
@@ -221,7 +231,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-24T10:48:00Z",
+    "updated": "2026-12-24T13:48:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",

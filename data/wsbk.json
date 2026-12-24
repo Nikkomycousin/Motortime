@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-22-bautista-motoamerica",
+      "title": "Bautista riparte dagli Stati Uniti: nel 2027 sarà in MotoAmerica con la Ducati",
+      "summary": "Rimasto senza sella nel Mondiale, lo spagnolo correrà nella Superbike americana con la Panigale V4 R del team Strack Racing. Il debutto è previsto a Road Atlanta dal 16 al 18 aprile.",
+      "tag": "Mercato",
+      "source": "MotoAmerica",
+      "url": "https://www.motoamerica.com/alvaro-bautista-strack-racing-2027-motoamerica-superbike-ducati/",
+      "published": "2026-12-22T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-16-calendario-presentazioni-2027",
       "title": "Superbike 2027, le date delle presentazioni: Go Eleven il 17 gennaio, BMW per ultima",
       "summary": "Dopo Motoxracing toccherà a Go Eleven a Prato Nevoso e a Kawasaki il 23 gennaio a Verona. Ducati è attesa a inizio febbraio, BMW il 14 a Phillip Island; il programma è ancora provvisorio.",
@@ -152,7 +162,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-24T10:48:00Z",
+    "updated": "2026-12-24T13:48:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",

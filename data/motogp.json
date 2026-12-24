@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-24-pagelle-pernat-piloti",
+      "title": "Pernat dà i voti ai piloti: Márquez 10 e lode, Acosta 9, Bagnaia solo 4",
+      "summary": "Dopo le Case, il manager genovese giudica i protagonisti del 2026: insufficienza per Bagnaia, che considera comunque un patrimonio per il movimento. Per Marc Márquez immagina un futuro da proprietario di una squadra nel 2028.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/24/motogp/carlo-pernats-report-card-bagnaia-is-an-asset-for-us-but-he-gives-him-a-4-marquez-gets-10-with.html",
+      "published": "2026-12-24T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-valera-acosta-ducati",
       "title": "Valera: «Acosta ha scelto la Ducati per non rischiare, ricorda Lorenzo»",
       "summary": "Il manager spiega la scelta dello spagnolo con la solidità dei numeri della moto di Borgo Panigale. A suo avviso l'arrivo di Raúl Fernández in rosso indebolisce anche la squadra satellite dell'Aprilia.",
@@ -789,20 +799,10 @@
       "url": "https://sport.sky.it/motogp/2026/11/10/motogp-lorenzo-savadori-aprilia-rinnovo-news",
       "published": "2026-11-10T15:40:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-09-martin-polso-qatar-portimao",
-      "title": "Martín: «Ho quasi saltato il Qatar per il polso», ma conta di recuperare per Portimão",
-      "summary": "Con il polso destro fratturato nella Sprint australiana, Martín ha rischiato di non correre a Lusail, dove ha chiuso terzo nella Sprint e settimo in gara. Il dolore resta forte in frenata, ma lo spagnolo si aspetta di stare meglio in Portogallo.",
-      "tag": "Aprilia",
-      "source": "grandepremio.com",
-      "url": "https://grandepremio.com/en/motogp/motogp-today-marquez-closes-on-2026-title-as-martin-reveals-qatar-ordeal-and-portugal-hopes/",
-      "published": "2026-11-09T22:15:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-24T10:48:00Z",
+    "updated": "2026-12-24T13:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
