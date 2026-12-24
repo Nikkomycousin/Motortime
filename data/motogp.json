@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-24-brembo-pinza-gp4-2027",
+      "title": "Brembo, la nuova pinza GP4 per le MotoGP 850: più leggera e più rigida",
+      "summary": "Dal 2027 i freni della MotoGP avranno una pinza ridisegnata, che secondo Brembo pesa 75 grammi in meno e guadagna circa il 5% di rigidità. Spariscono le alette di raffreddamento, mentre pastiglie e dischi restano compatibili con la versione attuale.",
+      "tag": "Paddock",
+      "source": "Corse di Moto",
+      "url": "https://corsedimoto.com/motogp/motogp-la-tecnica-nuova-pinza-brembo-gp4-cosa-cambia-per-il-2027",
+      "published": "2026-12-24T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-finestra-mercato-ezpeleta",
       "title": "MotoGP verso una finestra di mercato: per Ezpeleta le squadre sono tutte d'accordo",
       "summary": "Carlos Ezpeleta spiega che si lavora a un periodo fisso per le trattative, come nel calcio, per evitare contratti firmati con troppo anticipo. Restano da definire gli aspetti legali e le sanzioni.",
@@ -789,20 +799,10 @@
       "url": "https://www.paddocknews24.com/en/moto/motogp/motogp-bagnaias-surgery-is-successful-but-his-return-date-remains-uncertain",
       "published": "2026-11-11T17:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-11-bezzecchi-12-vittorie-12-piste",
-      "title": "Bezzecchi da record: le prime 12 vittorie in MotoGP su 12 circuiti diversi",
-      "summary": "Con il successo di Lusail Bezzecchi ha vinto ognuno dei suoi primi dodici GP della classe regina su una pista diversa, un primato nella storia della MotoGP.",
-      "tag": "Aprilia",
-      "source": "Sky Sport",
-      "url": "https://sport.sky.it/motogp/2026/11/11/motogp-piloti-vittorie-gp-circuiti-diversi",
-      "published": "2026-11-11T12:06:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-24T22:48:00Z",
+    "updated": "2026-12-24T23:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
