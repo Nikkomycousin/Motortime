@@ -11,6 +11,16 @@
       "top": true
     },
     {
+      "id": "2026-12-17-honda-hrc-msi-accordo",
+      "title": "Honda punta sui giovani: dal 2027 accordo con MSi dalla Moto4 alla Moto3 e alla Moto2",
+      "summary": "La collaborazione tra HRC e MSi vuole allargare la ricerca di talenti oltre l'Asia, dove il programma Honda già esistente andrà avanti.",
+      "tag": "Team",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/17/moto2/honda-hrc-and-msi-racing-join-forces-helping-young-riders-grow.html",
+      "published": "2026-12-17T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-29-valencia-almansa-vince-moto3",
       "title": "Moto3, Almansa vince l'ultima gara a Valencia: Carpe e Quiles sul podio",
       "summary": "David Almansa si prende il GP di Valencia all'ultimo giro davanti a Carpe e al campione Quiles, blindando il secondo posto iridato. Pini cade al terzo giro, Morelli sesto.",
@@ -172,7 +182,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-25T10:48:00Z",
+    "updated": "2026-12-25T13:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

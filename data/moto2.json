@@ -21,6 +21,16 @@
       "top": true
     },
     {
+      "id": "2026-12-17-honda-hrc-msi-accordo",
+      "title": "Honda e MSi alleate dal 2027: un percorso comune per i giovani fino alla Moto2",
+      "summary": "HRC e la squadra spagnola collaboreranno alla crescita dei talenti lungo tutta la scala, dalla Moto4 alla Moto2. Con MSi Ai Ogura aveva vinto il titolo Moto2 nel 2024.",
+      "tag": "Team",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/17/moto2/honda-hrc-and-msi-racing-join-forces-helping-young-riders-grow.html",
+      "published": "2026-12-17T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-29-moto2-penalita-escrig-veijer",
       "title": "Valencia, 16 secondi a Escrig e Veijer: González campione per soli 0,5 punti",
       "summary": "I commissari hanno sanzionato Escrig e Veijer per irregolarità sulla pressione delle gomme: inizialmente squalificati, la pena è stata trasformata in 16 secondi. Guevara sale secondo e González terzo, con il margine iridato che scende da 2,5 a 0,5 punti.",
@@ -202,7 +212,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-25T10:48:00Z",
+    "updated": "2026-12-25T13:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
