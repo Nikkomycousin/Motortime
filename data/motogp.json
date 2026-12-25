@@ -151,6 +151,16 @@
       "top": false
     },
     {
+      "id": "2026-12-19-bagnaia-scuse-marquez",
+      "title": "Bagnaia si scusa con Márquez: il rimpianto di non averlo sfidato ad armi pari",
+      "summary": "Nel saluto alla Ducati, il futuro pilota Aprilia si è detto dispiaciuto di non essere mai stato pronto a lottare in pista con il compagno di squadra nelle due stagioni insieme, e lo ha ringraziato per quanto ha imparato dal suo metodo di lavoro.",
+      "tag": "Ducati",
+      "source": "MotoGP News",
+      "url": "https://www.motogpnews.com/2026/12/19/francesco-bagnaia-tells-marc-marquez-hes-very-sorry-about-his-failures-as-ducati-teammates/",
+      "published": "2026-12-19T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-17-ufficiale-fernandez-ducati-gonzalez-trackhouse",
       "title": "Ufficiale: Raúl Fernández in Ducati con Acosta, Trackhouse ingaggia Manu González",
       "summary": "La Ducati ha annunciato Raúl Fernández nel team ufficiale per il 2027 e il 2028, al fianco di Pedro Acosta. Trackhouse lo libera nonostante il rinnovo firmato in estate e promuove in MotoGP il campione del mondo Moto2 Manu González.",
@@ -789,20 +799,10 @@
       "url": "https://www.gpone.com/en/2026/11/13/motogp/motogp-in-adelaide-first-centuries-old-trees-felled-for-circuit-police-step-in.html",
       "published": "2026-11-13T13:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-13-bagnaia-portimao-piano-b",
-      "title": "Bagnaia vuole correre a Portimão, Ducati pronta con Pirro o Lecuona",
-      "summary": "Dopo l'operazione per la frattura di due metatarsi del piede destro, Bagnaia punta almeno a provarci in Portogallo. Se non ce la facesse, Ducati valuta il collaudatore Pirro o Lecuona, reduce dalle sostituzioni in Gresini.",
-      "tag": "Ducati",
-      "source": "GPOne",
-      "url": "https://www.gpone.com/en/2026/11/13/motogp/bagnaia-undergoes-surgery-wants-to-race-at-portimao-ducati-prepares-plan-b-with-pirro-and-lecuona.html",
-      "published": "2026-11-13T10:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-25T13:48:00Z",
+    "updated": "2026-12-25T18:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
