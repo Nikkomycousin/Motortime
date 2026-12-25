@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-24-vasseur-errore-sviluppo-2026",
+      "title": "Vasseur ammette l'errore Ferrari: nel 2026 troppo telaio e poco motore",
+      "summary": "L'ex team principal riconosce che lo sviluppo iniziale della vettura 2026 ha privilegiato il telaio, trascurando la power unit. La Ferrari ha comunque chiuso seconda tra i costruttori, dopo il quarto posto del 2025.",
+      "tag": "Ferrari",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/fred-vasseur-reveals-critical-ferrari-mistake",
+      "published": "2026-12-24T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-villeneuve-avverte-horner",
       "title": "Villeneuve avverte Horner: «Alla Ferrari c'è un prezzo da pagare»",
       "summary": "Per l'ex campione del mondo a Maranello si pretendono risultati immediati e le critiche arrivano in fretta: dal 2010 sul muretto si sono alternati sei team principal. La Ferrari non ha ancora annunciato il successore di Vasseur.",
@@ -1183,19 +1193,10 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13613637/max-verstappen-says-he-trusts-f1-bosses-over-plans-to-proceed-with-season-ending-races-in-qatar-and-abu-dhabi-amid-conflict-in-middle-east",
       "published": "2026-11-19T08:00:00Z"
-    },
-    {
-      "id": "2026-11-18-ferrari-priorita-las-vegas",
-      "title": "Ferrari, la priorità per Las Vegas: la SF-26 deve superare un ostacolo",
-      "summary": "A Maranello hanno individuato il punto su cui lavorare per il weekend sulla Strip: la SF-26 deve risolvere un limite che sui circuiti cittadini veloci e freddi l'ha già penalizzata.",
-      "tag": "Ferrari",
-      "source": "F1 in Generale",
-      "url": "https://f1ingenerale.com/f1/news-f1/f1-ferrari-svela-la-priorita-per-las-vegas-la-sf26-chiamata-a-superare-un-grande-ostacolo/",
-      "published": "2026-11-18T17:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-25T22:51:00Z",
+    "updated": "2026-12-25T23:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
