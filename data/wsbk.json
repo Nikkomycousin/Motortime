@@ -162,7 +162,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-25T18:48:00Z",
+    "updated": "2026-12-25T20:48:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
@@ -175,8 +175,8 @@
   "weekend": {
     "gp": "Round d'Australia",
     "circuit": "Phillip Island Grand Prix Circuit",
-    "updated": "2026-12-21T23:49:00Z",
-    "tv8note": "Nel 2026 la Superbike è andata in onda su Sky Sport MotoGP e NOW, con le gare anche in chiaro su TV8 (in diretta o in differita a seconda del round); la copertura 2027 non è ancora stata comunicata.",
+    "updated": "2026-12-25T20:48:00Z",
+    "tv8note": "Anche nel 2027 la Superbike è su Sky Sport e NOW: l'accordo prevede le gare pure in chiaro su TV8, in diretta o in differita a seconda del round. Il palinsesto di Phillip Island non è ancora stato pubblicato.",
     "sessions": [],
     "lat": -38.5,
     "lon": 145.24

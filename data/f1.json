@@ -361,6 +361,16 @@
       "top": false
     },
     {
+      "id": "2026-12-17-renault-quota-otro-alpine",
+      "title": "Alpine, Renault vuole ricomprare la quota di Otro Capital per poi rivenderla",
+      "summary": "Secondo indiscrezioni la casa francese punta a riprendersi il 24% del team oggi in mano al fondo americano, così da scegliere direttamente il prossimo socio. Mancano ancora conferme ufficiali, prezzo e tempi.",
+      "tag": "Team",
+      "source": "The Race",
+      "url": "https://www.the-race.com/business/renault-seeks-to-buy-back-then-sell-otro-capitals-alpine-f1-stake/",
+      "published": "2026-12-17T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-16-ferrari-sf-27-presentazione",
       "title": "La Ferrari 2027 si chiamerà SF-27: presentazione a Maranello il 17 febbraio",
       "summary": "Al pranzo di Natale con la stampa l'amministratore delegato Benedetto Vigna ha svelato nome e data di lancio della nuova monoposto. Lo stesso giorno è previsto un primo shakedown a Fiorano, alla vigilia dell'evento collettivo di Milano.",
@@ -1182,19 +1192,10 @@
       "source": "F1 in Generale",
       "url": "https://f1ingenerale.com/f1/news-f1/f1-ferrari-svela-la-priorita-per-las-vegas-la-sf26-chiamata-a-superare-un-grande-ostacolo/",
       "published": "2026-11-18T17:00:00Z"
-    },
-    {
-      "id": "2026-11-18-verstappen-vegas-energia",
-      "title": "Verstappen avverte: a Las Vegas la gestione dell'energia peserà più del solito",
-      "summary": "Dopo una visita in fabbrica a Milton Keynes, l'olandese della Red Bull prevede comportamenti diversi delle vetture sul lungo rettilineo della Strip, dove il recupero di energia sarà decisivo. Verstappen è l'unico ad aver vinto due volte a Las Vegas.",
-      "tag": "Red Bull",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/max-verstappen-raises-different-behaviours-warning-ahead-of-unique-f1-challenge",
-      "published": "2026-11-18T12:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-25T18:48:00Z",
+    "updated": "2026-12-25T20:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
