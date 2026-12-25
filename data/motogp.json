@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-25-dovizioso-toprak",
+      "title": "Dovizioso avverte Toprak: in MotoGP il talento da solo non basta",
+      "summary": "Il collaudatore Yamaha considera Razgatlioglu un talento eccezionale, ma ritiene che debba cambiare approccio. Anche il direttore tecnico Bartolini lo invita a lavorare di più sui dettagli.",
+      "tag": "Paddock",
+      "source": "Corse di Moto",
+      "url": "https://corsedimoto.com/motogp/toprak-razgatlioglu-motogp-talento-non-basta-dovizioso-yamaha",
+      "published": "2026-12-25T07:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-24-gonzalez-supersport-300",
+      "title": "González, un primato in MotoGP: è il primo pilota arrivato dalla Supersport 300",
+      "summary": "Lo spagnolo, iridato della Supersport 300 nel 2019 e della Moto2 nel 2026, nel 2027 debutterà in MotoGP con l'Aprilia del team Trackhouse.",
+      "tag": "Paddock",
+      "source": "Corse di Moto",
+      "url": "https://corsedimoto.com/motogp/manuel-gonzalez-primo-pilota-supersport-300-motogp-2027",
+      "published": "2026-12-24T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-brembo-pinza-gp4-2027",
       "title": "Brembo, la nuova pinza GP4 per le MotoGP 850: più leggera e più rigida",
       "summary": "Dal 2027 i freni della MotoGP avranno una pinza ridisegnata, che secondo Brembo pesa 75 grammi in meno e guadagna circa il 5% di rigidità. Spariscono le alette di raffreddamento, mentre pastiglie e dischi restano compatibili con la versione attuale.",
@@ -779,30 +799,10 @@
       "url": "https://www.corsedimoto.com/motogp/ducati-gioca-danticipo-il-super-team-motogp-2027-si-svela-il-18-gennaio-a-madonna-di-campiglio",
       "published": "2026-11-12T14:14:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-12-test-jerez-850-pioggia",
-      "title": "Test collaudatori a Jerez sotto la pioggia: Pol Espargaró davanti a Bulega",
-      "summary": "Nella prima giornata bagnata con le nuove 850 il collaudatore KTM ha preceduto di otto decimi il campione Superbike Bulega, in pista solo al mattino; più staccati Savadori e Pirro.",
-      "tag": "Paddock",
-      "source": "Corsedimoto",
-      "url": "https://www.corsedimoto.com/motogp/test-jerez-sotto-la-pioggia-pol-espargaro-beffa-bulega-il-campione-sbk-a-otto-decimi",
-      "published": "2026-11-12T06:29:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-11-bagnaia-operato-torino",
-      "title": "Bagnaia operato a Torino: intervento riuscito, Portimão resta in forse",
-      "summary": "Al pilota Ducati sono state ridotte con una placca le fratture al quarto e quinto metatarso del piede destro. Pecco vorrebbe provarci in Portogallo, ma servirà l'ok dei medici; Tardozzi considera quasi certa la sua presenza a Valencia.",
-      "tag": "Ducati",
-      "source": "Paddock News 24",
-      "url": "https://www.paddocknews24.com/en/moto/motogp/motogp-bagnaias-surgery-is-successful-but-his-return-date-remains-uncertain",
-      "published": "2026-11-11T17:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-24T23:48:00Z",
+    "updated": "2026-12-25T07:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

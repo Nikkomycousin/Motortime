@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-24-kofler-2027",
+      "title": "Kofler, anche nel 2027 solo gare europee in Supersport",
+      "summary": "L'austriaco della Yamaha, a secco di punti nella stagione d'esordio, rinuncerà di nuovo alle trasferte extraeuropee: costerebbero circa 40.000 euro.",
+      "tag": "Mercato",
+      "source": "Speedweek",
+      "url": "https://www.speedweek.com/en/a/worldssp/no-overseas-races-andreas-kofler-supersport-world-championship-2027",
+      "published": "2026-12-24T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-07-entry-list-2027",
       "title": "Pubblicati gli iscritti 2027 di Supersport e Sportbike",
       "summary": "Insieme a quelle della Superbike sono uscite le liste ufficiali dei piloti permanenti di WorldSSP e WorldSPB per il 2027. Il paddock si prepara a una stagione di forti cambiamenti regolamentari.",
@@ -62,7 +72,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-24T23:48:00Z",
+    "updated": "2026-12-25T07:48:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
