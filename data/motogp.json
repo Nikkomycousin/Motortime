@@ -41,6 +41,16 @@
       "top": false
     },
     {
+      "id": "2026-12-24-griglia-motogp-2027-completa",
+      "title": "MotoGP 2027, griglia al completo: 22 piloti e sei debuttanti",
+      "summary": "Con l'arrivo di Manu González in Trackhouse accanto a Bastianini non restano più selle libere. Gli esordienti sono González, Guevara, Agius, Holgado, David Alonso e Bulega.",
+      "tag": "Mercato",
+      "source": "Grande Prêmio",
+      "url": "https://grandepremio.com/en/motogp/2027-motogp-grid-confirmed-all-22-riders-six-rookies-and-every-team-change/",
+      "published": "2026-12-24T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-aleix-espargaro-incidente-sepang",
       "title": "Aleix Espargaró ripensa all'incidente di Sepang: «Credevo di morire»",
       "summary": "Il collaudatore Honda racconta la caduta nei test in cui si ruppe quattro vertebre, una delle quali vicinissima al midollo. Il recupero è stato lungo, ma da un paio di mesi è tornato in moto.",
@@ -789,20 +799,10 @@
       "url": "https://www.gpone.com/en/2026/11/13/motogp/bagnaia-undergoes-surgery-wants-to-race-at-portimao-ducati-prepares-plan-b-with-pirro-and-lecuona.html",
       "published": "2026-11-13T10:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-12-ducati-presentazione-campiglio-2027",
-      "title": "Ducati svelerà la squadra 2027 il 18 gennaio a Madonna di Campiglio",
-      "summary": "Durante Campioni in Pista Márquez e Acosta si mostreranno per la prima volta insieme in rosso; il primo incontro in pista sarà già al test di Valencia, ma Acosta resta legato a KTM fino a fine anno.",
-      "tag": "Ducati",
-      "source": "Corsedimoto",
-      "url": "https://www.corsedimoto.com/motogp/ducati-gioca-danticipo-il-super-team-motogp-2027-si-svela-il-18-gennaio-a-madonna-di-campiglio",
-      "published": "2026-11-12T14:14:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-25T07:48:00Z",
+    "updated": "2026-12-25T10:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
