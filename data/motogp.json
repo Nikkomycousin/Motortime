@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-25-vergani-acosta-bezzecchi",
+      "title": "Vergani: «Acosta è il nuovo Márquez, ma Bezzecchi può puntare al titolo»",
+      "summary": "Il manager Alberto Vergani, intervistato da GPOne, vede in Pedro Acosta l'erede di Marc Márquez e considera Marco Bezzecchi un candidato credibile al Mondiale. A suo giudizio, a fine 2026 l'Aprilia valeva almeno quanto la Ducati.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://gpone.com/it/2026/12/25/motogp/vergani-ho-vinto-il-mondiale-della-mia-vita-dalligna-laveva-intuito-di-marquez.html",
+      "published": "2026-12-25T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-25-dovizioso-toprak",
       "title": "Dovizioso avverte Toprak: in MotoGP il talento da solo non basta",
       "summary": "Il collaudatore Yamaha considera Razgatlioglu un talento eccezionale, ma ritiene che debba cambiare approccio. Anche il direttore tecnico Bartolini lo invita a lavorare di più sui dettagli.",
@@ -789,20 +799,10 @@
       "url": "https://www.gpone.com/it/2026/11/13/motogp/lautodromo-di-buenos-aires-prende-forma-fine-lavori-prevista-per-marzo.html",
       "published": "2026-11-13T15:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-13-adelaide-alberi-polizia",
-      "title": "Adelaide, abbattuti i primi alberi secolari per il circuito: interviene la polizia",
-      "summary": "Sono partiti i lavori per il tracciato cittadino che ospiterà la MotoGP ad Adelaide, con il taglio dei primi alberi storici. La protesta sul posto ha richiesto l'intervento delle forze dell'ordine.",
-      "tag": "Calendario",
-      "source": "GPOne",
-      "url": "https://www.gpone.com/en/2026/11/13/motogp/motogp-in-adelaide-first-centuries-old-trees-felled-for-circuit-police-step-in.html",
-      "published": "2026-11-13T13:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-25T23:48:00Z",
+    "updated": "2026-12-26T07:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
