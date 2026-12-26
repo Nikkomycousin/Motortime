@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-26-ferrari-scelta-rinviata-gennaio",
+      "title": "Ferrari, la scelta del team principal slitta a gennaio",
+      "summary": "Secondo la stampa italiana Maranello ha messo in pausa la decisione durante la chiusura invernale, che dura fino al 6 gennaio. Rivola e Horner restano i nomi principali; nessun annuncio ufficiale dalla squadra.",
+      "tag": "Ferrari",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/ferrari-team-principal-christian-horner-massimo-rivola-decision",
+      "published": "2026-12-26T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-25-fia-tombazis-energia-troppo-complessa",
       "title": "La FIA ammette: gestione dell'energia troppo complessa nella F1 2026",
       "summary": "Per Nikolas Tombazis la parte energetica delle monoposto è risultata molto più complicata di quanto la Federazione volesse. Il bilancio della stagione resta però positivo, e modifiche ai motori sono previste per il 2027 e il 2028.",
@@ -1187,19 +1197,10 @@
       "url": "https://www.news.gp/it/una-forte-pioggia-interrompe-la-fp1-di-las-vegas-senza-che-siano-stati-registrati-tempi-sul-giro",
       "published": "2026-11-20T01:45:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-19-leclerc-giornalista-bandito",
-      "title": "Leclerc sul giornalista escluso dalla FIA: «Sorpreso dalle parole usate»",
-      "summary": "Alla vigilia di Las Vegas il ferrarista ha commentato il caso del cronista del Daily Mail privato dell'accredito dopo un articolo critico nei suoi confronti, dicendosi colpito dai termini dell'articolo ma senza entrare nel merito della decisione federale.",
-      "tag": "Paddock",
-      "source": "Motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-on-journalist-ban-i-was-surprised-by-the-choice-of-words/10875509/",
-      "published": "2026-11-19T20:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-26T20:48:00Z",
+    "updated": "2026-12-26T22:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
