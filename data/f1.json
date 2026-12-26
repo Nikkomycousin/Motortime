@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-25-fia-tombazis-energia-troppo-complessa",
+      "title": "La FIA ammette: gestione dell'energia troppo complessa nella F1 2026",
+      "summary": "Per Nikolas Tombazis la parte energetica delle monoposto è risultata molto più complicata di quanto la Federazione volesse. Il bilancio della stagione resta però positivo, e modifiche ai motori sono previste per il 2027 e il 2028.",
+      "tag": "Paddock",
+      "source": "Autosport / Yahoo Sports",
+      "url": "https://sports.yahoo.com/f1/articles/fia-reflects-f1s-2026-rules-090002602.html",
+      "published": "2026-12-25T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-perez-le-mans-verstappen-alonso",
       "title": "Pérez sogna Le Mans con Verstappen e Alonso dopo la Formula 1",
       "summary": "Il messicano della Cadillac si dice disponibile a dividere una vettura con i due campioni del mondo alla 24 Ore, una volta chiusa la carriera in F1. Per ora è solo un desiderio: non ci sono né una squadra né una data.",
@@ -1186,19 +1196,10 @@
       "source": "Motorsport.com",
       "url": "https://www.motorsport.com/f1/news/charles-leclerc-on-journalist-ban-i-was-surprised-by-the-choice-of-words/10875509/",
       "published": "2026-11-19T20:00:00Z"
-    },
-    {
-      "id": "2026-11-19-antonelli-penalita-las-vegas",
-      "title": "Las Vegas, Antonelli penalizzato di cinque posizioni in griglia",
-      "summary": "Il montaggio della sesta power unit stagionale, con il nuovo turbo ADUO della Mercedes, oltre il limite consentito costa ad Antonelli cinque posti sulla griglia di domenica. Il leader del Mondiale dovrà quindi rimontare per inseguire la vittoria sulla Strip.",
-      "tag": "Mercedes",
-      "source": "Motorsport Week",
-      "url": "https://www.motorsportweek.com/2026/11/19/kimi-antonelli-set-for-las-vegas-grid-penalty/",
-      "published": "2026-11-19T16:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-26T18:48:00Z",
+    "updated": "2026-12-26T20:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
