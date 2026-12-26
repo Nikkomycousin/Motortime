@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-26-chandhok-ferrari-pazienza",
+      "title": "Chandhok: «Al nuovo capo della Ferrari serviranno due o tre stagioni»",
+      "summary": "Per l'ex pilota, oggi commentatore, chi prenderà il posto di Vasseur non potrà cambiare le cose subito: riorganizzare i reparti richiede tempo. Il suo preferito per il ruolo è Massimo Rivola.",
+      "tag": "Ferrari",
+      "source": "Scuderia Fans",
+      "url": "https://scuderiafans.com/karun-chandhok-warns-ferraris-new-team-principal-will-need-two-or-three-seasons-to-make-an-impact/",
+      "published": "2026-12-26T18:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-26-stipendi-piloti-2026",
       "title": "Stipendi F1 2026: Verstappen il più pagato, Antonelli sale con il bonus mondiale",
       "summary": "Secondo le stime di Forbes, Verstappen ha incassato circa 72,5 milioni di dollari nel 2026, poco più di Hamilton. Il premio per il titolo porta Antonelli a ridosso del compagno Russell, avanti di appena mezzo milione.",
@@ -1187,20 +1197,10 @@
       "url": "https://www.formula1.com/en/latest/article/fp2-russell-beats-gasly-and-leclerc-to-top-spot-in-wet-las-vegas-gp-practice.62NwXdkf1krQs0esgViJtc",
       "published": "2026-11-20T05:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-20-las-vegas-fp1-pioggia",
-      "title": "Las Vegas, la pioggia cancella le libere 1: nessun tempo cronometrato",
-      "summary": "Un forte acquazzone ha bloccato la prima sessione sulla Strip e nessun pilota è riuscito a completare un giro cronometrato. Le squadre arrivano così alle qualifiche con pochissimi dati raccolti.",
-      "tag": "Gare",
-      "source": "news.gp",
-      "url": "https://www.news.gp/it/una-forte-pioggia-interrompe-la-fp1-di-las-vegas-senza-che-siano-stati-registrati-tempi-sul-giro",
-      "published": "2026-11-20T01:45:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-26T22:48:00Z",
+    "updated": "2026-12-26T23:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
