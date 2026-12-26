@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-23-honda-cbr-works-edition-2027",
+      "title": "Honda riparte da una CBR1000RR-R tutta nuova con Dixon e Chantra",
+      "summary": "Per il Mondiale 2027 la HRC conferma i suoi due piloti e punta su una Fireblade riprogettata da zero in telaio, aerodinamica e motore. A Jerez i primi test si sono concentrati su elettronica, assetto e passo gara.",
+      "tag": "Team",
+      "source": "paultan.org",
+      "url": "https://paultan.org/2026/12/23/honda-hrc-retains-jake-dixon-somkiat-chantra-for-2027-wsbk-with-all-new-cbr1000rr-r-fireblade-works-edition/",
+      "published": "2026-12-23T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-22-bautista-motoamerica",
       "title": "Bautista riparte dagli Stati Uniti: nel 2027 sarà in MotoAmerica con la Ducati",
       "summary": "Rimasto senza sella nel Mondiale, lo spagnolo correrà nella Superbike americana con la Panigale V4 R del team Strack Racing. Il debutto è previsto a Road Atlanta dal 16 al 18 aprile.",
@@ -172,7 +182,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-26T13:48:00Z",
+    "updated": "2026-12-26T18:48:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",

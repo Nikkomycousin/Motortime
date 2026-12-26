@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-26-stipendi-piloti-2026",
+      "title": "Stipendi F1 2026: Verstappen il più pagato, Antonelli sale con il bonus mondiale",
+      "summary": "Secondo le stime di Forbes, Verstappen ha incassato circa 72,5 milioni di dollari nel 2026, poco più di Hamilton. Il premio per il titolo porta Antonelli a ridosso del compagno Russell, avanti di appena mezzo milione.",
+      "tag": "Paddock",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/max-verstappen-edges-lewis-hamilton-in-f1-2026-pay-battle-as-antonelli-banks-24m-bonus",
+      "published": "2026-12-26T16:08:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-perez-le-mans-verstappen-alonso",
       "title": "Pérez sogna Le Mans con Verstappen e Alonso dopo la Formula 1",
       "summary": "Il messicano della Cadillac si dice disponibile a dividere una vettura con i due campioni del mondo alla 24 Ore, una volta chiusa la carriera in F1. Per ora è solo un desiderio: non ci sono né una squadra né una data.",
@@ -1185,19 +1195,10 @@
       "source": "Motorsport Week",
       "url": "https://www.motorsportweek.com/2026/11/19/kimi-antonelli-set-for-las-vegas-grid-penalty/",
       "published": "2026-11-19T16:00:00Z"
-    },
-    {
-      "id": "2026-11-19-hamilton-fiducia-ferrari",
-      "title": "Hamilton nega problemi di fiducia con la Ferrari dopo gli ordini ignorati",
-      "summary": "Nel media day di Las Vegas il sette volte campione ha respinto l'idea di una frattura con il muretto, dopo aver disatteso due volte le indicazioni del team nelle ultime gare. L'obiettivo resta il secondo posto tra i costruttori.",
-      "tag": "Ferrari",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13613635/lewis-hamilton-denies-lack-of-trust-with-ferrari-after-ignoring-instructions-from-pit-wall-twice-in-recent-races",
-      "published": "2026-11-19T08:30:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-26T13:48:00Z",
+    "updated": "2026-12-26T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

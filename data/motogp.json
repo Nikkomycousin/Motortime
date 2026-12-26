@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-26-addio-paolo-campanelli",
+      "title": "Lutto nel motociclismo: addio a Paolo Campanelli, aveva 95 anni",
+      "summary": "Il pilota marchigiano, nato a Mondolfo nel 1931, ha corso per oltre trent'anni con marchi come Benelli, MotoBi, Ducati e Gilera. Nel 1955 vinse il Motogiro d'Italia nella classe 125; anche il sindaco di Pesaro lo ha ricordato.",
+      "tag": "Paddock",
+      "source": "Moto.it",
+      "url": "https://www.moto.it/news/addio-a-paolo-campanelli-aveva-95-anni.html",
+      "published": "2026-12-26T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-25-vergani-acosta-bezzecchi",
       "title": "Vergani: «Acosta è il nuovo Márquez, ma Bezzecchi può puntare al titolo»",
       "summary": "Il manager Alberto Vergani, intervistato da GPOne, vede in Pedro Acosta l'erede di Marc Márquez e considera Marco Bezzecchi un candidato credibile al Mondiale. A suo giudizio, a fine 2026 l'Aprilia valeva almeno quanto la Ducati.",
@@ -789,20 +799,10 @@
       "url": "https://gpone.com/en/2026/11/16/motogp/bagnaia-to-miss-the-portimao-grand-prix-lecuona-to-replace-him.html",
       "published": "2026-11-16T11:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-14-test-valencia-aperti-pubblico",
-      "title": "Test di Valencia aperti al pubblico: attesi i debutti di Bagnaia, Bulega e Acosta",
-      "summary": "Dopo il finale di Portimão il Ricardo Tormo ospiterà i primi test della stagione 2027 e i tifosi potranno assistere dalle tribune. Grande curiosità per le prime uscite dei piloti con le nuove squadre.",
-      "tag": "Paddock",
-      "source": "gpone.com",
-      "url": "https://www.gpone.com/it/2026/11/14/motogp/i-test-di-valencia-aperti-al-pubblico-ecco-come-vedere-i-debutti-di-bagnaia-bulega-e-acosta.html",
-      "published": "2026-11-14T10:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-26T13:48:00Z",
+    "updated": "2026-12-26T18:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
