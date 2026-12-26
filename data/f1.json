@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-24-horner-senza-quote",
+      "title": "Horner, secondo la stampa sì alla Ferrari anche senza quote societarie",
+      "summary": "Stando a Motorsport.com l'ex capo della Red Bull avrebbe rinunciato alla richiesta di entrare nel capitale, chiedendo però pieni poteri sulla squadra. Né lui né la Ferrari hanno confermato trattative.",
+      "tag": "Ferrari",
+      "source": "Motorsport.com",
+      "url": "https://sports.yahoo.com/f1/articles/christian-horner-relaxes-ownership-demand-140002909.html",
+      "published": "2026-12-24T14:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-vasseur-errore-sviluppo-2026",
       "title": "Vasseur ammette l'errore Ferrari: nel 2026 troppo telaio e poco motore",
       "summary": "L'ex team principal riconosce che lo sviluppo iniziale della vettura 2026 ha privilegiato il telaio, trascurando la power unit. La Ferrari ha comunque chiuso seconda tra i costruttori, dopo il quarto posto del 2025.",
@@ -1184,19 +1194,10 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13613635/lewis-hamilton-denies-lack-of-trust-with-ferrari-after-ignoring-instructions-from-pit-wall-twice-in-recent-races",
       "published": "2026-11-19T08:30:00Z"
-    },
-    {
-      "id": "2026-11-19-verstappen-qatar-abu-dhabi",
-      "title": "Verstappen si fida della F1 sulle gare finali in Qatar e Abu Dhabi",
-      "summary": "Alla vigilia di Las Vegas l'olandese ha detto di avere fiducia nelle valutazioni dei vertici della F1, che hanno confermato i due appuntamenti conclusivi in Medio Oriente nonostante il conflitto nella regione.",
-      "tag": "Calendario",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13613637/max-verstappen-says-he-trusts-f1-bosses-over-plans-to-proceed-with-season-ending-races-in-qatar-and-abu-dhabi-amid-conflict-in-middle-east",
-      "published": "2026-11-19T08:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-26T10:48:00Z",
+    "updated": "2026-12-26T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

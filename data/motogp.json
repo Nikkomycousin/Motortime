@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-25-favoriti-mondiale-2027",
+      "title": "MotoGP 2027, cinque favoriti per il dopo Márquez: Bezzecchi in cima alla lista",
+      "summary": "MotoGP News indica cinque candidati al titolo lasciato libero dal ritiro di Marc Márquez e mette davanti a tutti il pilota dell'Aprilia, secondo nel Mondiale 2026.",
+      "tag": "Mondiale",
+      "source": "MotoGP News",
+      "url": "https://www.motogpnews.com/2026/12/25/five-2027-motogp-title-favourites-as-marco-bezzecchi-leads-rivals-eyeing-marc-marquezs-vacant-crown/",
+      "published": "2026-12-25T10:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-25-dovizioso-toprak",
       "title": "Dovizioso avverte Toprak: in MotoGP il talento da solo non basta",
       "summary": "Il collaudatore Yamaha considera Razgatlioglu un talento eccezionale, ma ritiene che debba cambiare approccio. Anche il direttore tecnico Bartolini lo invita a lavorare di più sui dettagli.",
@@ -789,20 +799,10 @@
       "url": "https://www.gpone.com/it/2026/11/14/motogp/i-test-di-valencia-aperti-al-pubblico-ecco-come-vedere-i-debutti-di-bagnaia-bulega-e-acosta.html",
       "published": "2026-11-14T10:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-13-buenos-aires-lavori",
-      "title": "Buenos Aires, l'autodromo prende forma: lavori da chiudere entro marzo",
-      "summary": "Procede la ristrutturazione dell'autodromo argentino in vista del ritorno della MotoGP. La fine dei cantieri è prevista per il mese di marzo.",
-      "tag": "Calendario",
-      "source": "GPOne",
-      "url": "https://www.gpone.com/it/2026/11/13/motogp/lautodromo-di-buenos-aires-prende-forma-fine-lavori-prevista-per-marzo.html",
-      "published": "2026-11-13T15:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-26T10:48:00Z",
+    "updated": "2026-12-26T13:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
