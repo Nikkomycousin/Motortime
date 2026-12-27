@@ -191,6 +191,16 @@
       "top": false
     },
     {
+      "id": "2026-12-18-aleix-espargaro-ducati-fernandez",
+      "title": "Aleix Espargaró: «Aldeguer era la scelta logica per Ducati, ma così si indebolisce l'Aprilia»",
+      "summary": "Il collaudatore Honda avrebbe promosso Fermín Aldeguer nel team ufficiale, ma considera comunque valida la mossa di Ducati: prendere Raúl Fernández toglie un pilota forte a una rivale diretta.",
+      "tag": "Ducati",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/18/motogp/aleix-espargaro-raul-fernandez-in-ducati-e-una-buona-mossa-indebolisce-laprilia.html",
+      "published": "2026-12-18T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-17-ufficiale-fernandez-ducati-gonzalez-trackhouse",
       "title": "Ufficiale: Raúl Fernández in Ducati con Acosta, Trackhouse ingaggia Manu González",
       "summary": "La Ducati ha annunciato Raúl Fernández nel team ufficiale per il 2027 e il 2028, al fianco di Pedro Acosta. Trackhouse lo libera nonostante il rinnovo firmato in estate e promuove in MotoGP il campione del mondo Moto2 Manu González.",
@@ -789,20 +799,10 @@
       "url": "https://www.gpone.com/en/2026/11/16/motogp/the-portimao-grand-prix-changes-schedule-because-of-marc-marquez.html",
       "published": "2026-11-16T16:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-16-bagnaia-out-portimao-lecuona",
-      "title": "Bagnaia salta Portimão: al fianco di Márquez ci sarà Lecuona",
-      "summary": "Ducati ha deciso di non far correre Bagnaia in Portogallo dopo l'operazione al piede destro fratturato in Qatar. Sulla Desmosedici ufficiale lo sostituirà Iker Lecuona nel weekend in cui Márquez può chiudere il mondiale.",
-      "tag": "Ducati",
-      "source": "GPOne",
-      "url": "https://gpone.com/en/2026/11/16/motogp/bagnaia-to-miss-the-portimao-grand-prix-lecuona-to-replace-him.html",
-      "published": "2026-11-16T11:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-26T23:48:00Z",
+    "updated": "2026-12-27T07:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

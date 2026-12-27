@@ -531,6 +531,16 @@
       "top": false
     },
     {
+      "id": "2026-12-13-gpu-cfd-2028",
+      "title": "F1, dal 2028 via libera alle GPU per le simulazioni aerodinamiche",
+      "summary": "Il Consiglio Mondiale della FIA ha approvato il 10 dicembre l'uso dei processori grafici nei calcoli CFD, finora limitati alle CPU. Il vecchio conteggio delle ore lascia il posto a un tetto di 125 kW di potenza nominale per squadra; ammessi anche i modelli di intelligenza artificiale.",
+      "tag": "Mondiale",
+      "source": "VideoCardz",
+      "url": "https://videocardz.com/newz/f1-will-finally-lift-the-ban-on-gpu-accelerated-cfd-simulations-in-2028",
+      "published": "2026-12-13T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-12-antonelli-trofeo-gala-fia-shanghai",
       "title": "Gala FIA a Shanghai: Antonelli riceve il trofeo iridato, Mercedes premiata",
       "summary": "Alla cerimonia di premiazione FIA in Cina Kimi Antonelli ha ritirato il trofeo di campione del mondo 2026 e Mercedes quello costruttori. Assente Verstappen, secondo nel Mondiale.",
@@ -1187,20 +1197,10 @@
       "url": "https://www.f1oversteer.com/races/george-russell-tops-red-flagged-las-vegas-gp-fp2-as-max-verstappen-bemoans-engine-issue/",
       "published": "2026-11-20T06:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-20-las-vegas-fp2-russell",
-      "title": "Las Vegas, Russell il più veloce nelle libere 2 sul bagnato davanti a Gasly e Leclerc",
-      "summary": "Con l'asfalto che si asciugava, George Russell ha piazzato il miglior tempo all'ultimo tentativo in una sessione interrotta da una bandiera rossa. Seconda l'Alpine di Gasly, terza la Ferrari di Leclerc, Antonelli ottavo.",
-      "tag": "Gare",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/fp2-russell-beats-gasly-and-leclerc-to-top-spot-in-wet-las-vegas-gp-practice.62NwXdkf1krQs0esgViJtc",
-      "published": "2026-11-20T05:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-26T23:48:00Z",
+    "updated": "2026-12-27T07:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
