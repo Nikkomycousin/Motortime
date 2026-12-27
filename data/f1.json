@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-27-vermeulen-verstappen-daytona",
+      "title": "Verstappen, il manager sorpreso: metà delle vacanze di gennaio per Daytona",
+      "summary": "Raymond Vermeulen ammette di essersi stupito della scelta del pilota Red Bull, che dedicherà alla 24 Ore di Daytona due delle quattro settimane libere di gennaio. Su queste gare, spiega, non serve alcuna trattativa tra loro.",
+      "tag": "Red Bull",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/exclusive-max-verstappen-manager-voices-major-surprise-over-career-decision",
+      "published": "2026-12-27T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-27-villeneuve-verstappen-2027",
+      "title": "Villeneuve: «Il finale di stagione di Verstappen deve preoccupare i rivali»",
+      "summary": "Per il campione del mondo 1997, se la Red Bull ripartirà nel 2027 con il passo delle ultime gare sarà difficile da battere. Verstappen ha chiuso il 2026 al secondo posto dietro ad Antonelli.",
+      "tag": "Red Bull",
+      "source": "BVM Sports",
+      "url": "https://bvmsports.com/2026/12/27/villeneuve-verstappen-should-scare-f1-rivals-in-2027/",
+      "published": "2026-12-27T11:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-26-chandhok-ferrari-pazienza",
       "title": "Chandhok: «Al nuovo capo della Ferrari serviranno due o tre stagioni»",
       "summary": "Per l'ex pilota, oggi commentatore, chi prenderà il posto di Vasseur non potrà cambiare le cose subito: riorganizzare i reparti richiede tempo. Il suo preferito per il ruolo è Massimo Rivola.",
@@ -1177,30 +1197,10 @@
       "source": "RaceFans",
       "url": "https://www.racefans.net/2026/11/20/five-drivers-to-take-grid-penalties-at-las-vegas-grand-prix/",
       "published": "2026-11-20T17:00:00Z"
-    },
-    {
-      "id": "2026-11-20-leclerc-ferrari-non-male",
-      "title": "Leclerc dopo le libere di Las Vegas: «La Ferrari non è messa male»",
-      "summary": "Terzo nella sessione bagnata, il monegasco vede segnali incoraggianti per la SF-26 in vista di qualifiche e gara. Restano però molte incognite sul comportamento delle gomme con l'asciutto.",
-      "tag": "Ferrari",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/ferrari-not-in-a-bad-place-after-practice-for-las-vegas-grand-prix-says.2I4MSR4aIpLcKUPUPOxoWS",
-      "published": "2026-11-20T08:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-20-verstappen-motore-vegas",
-      "title": "Verstappen solo tredicesimo nelle libere di Las Vegas, frenato da un problema al motore",
-      "summary": "Il pilota Red Bull ha chiuso la seconda sessione lontano dai primi e ha lamentato un inconveniente alla power unit. Per lui una giornata da archiviare in fretta in vista delle qualifiche.",
-      "tag": "Red Bull",
-      "source": "F1 Oversteer",
-      "url": "https://www.f1oversteer.com/races/george-russell-tops-red-flagged-las-vegas-gp-fp2-as-max-verstappen-bemoans-engine-issue/",
-      "published": "2026-11-20T06:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-27T10:48:00Z",
+    "updated": "2026-12-27T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
