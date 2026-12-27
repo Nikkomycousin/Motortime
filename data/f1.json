@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-27-wolff-mercedes-traiettoria",
+      "title": "Wolff avverte la Mercedes: «Andamento preoccupante» nonostante i due titoli",
+      "summary": "Il team principal guarda al finale di stagione altalenante: molto bene in Qatar, meno nelle gare precedenti. Il timore è che i rivali, già cresciuti nella seconda parte dell'anno, si avvicinino ancora nel 2027.",
+      "tag": "Mercedes",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/27/toto-wolff-raises-concerns-over-worrying-mercedes-trait-that-could-hinder-2027-challenge/",
+      "published": "2026-12-27T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-27-red-bull-rischio-2027",
       "title": "Red Bull, Mekies annuncia una monoposto 2027 rivoluzionata: «Prenderemo grandi rischi»",
       "summary": "Il team principal spiega che la squadra cambierà gran parte della vettura, convinto che senza una scelta aggressiva non ci sarebbero possibilità di lottare per la vittoria. Secondo il direttore tecnico Waché, della RB22 resterà quasi nulla.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX",
       "published": "2026-11-22T05:45:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-21-las-vegas-ferrari-fuori-q2",
-      "title": "Ferrari, disastro a Las Vegas: Leclerc e Hamilton eliminati in Q2",
-      "summary": "Dopo un buon venerdì, le due Rosse non vanno oltre l'11° e il 12° posto in qualifica. Leclerc ammette che la squadra ha sbagliato tutto nella sessione decisiva.",
-      "tag": "Ferrari",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/charles-leclerc-si-sfoga-dopo-le-qualifiche-a-las-vegas-non-ne-abbiamo-fatta-una-giusta/",
-      "published": "2026-11-21T06:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-27T22:48:00Z",
+    "updated": "2026-12-27T23:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
