@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-27-verstappen-pensato-ritiro",
+      "title": "Verstappen: «A inizio 2026 ho pensato seriamente al ritiro»",
+      "summary": "In un'intervista di fine anno il pilota Red Bull racconta di aver detto alla compagna, al padre e al manager che il 2026 poteva essere la sua ultima stagione, deluso dalle nuove power unit. Decisiva la disponibilità di FIA e Formula 1 a discutere miglioramenti.",
+      "tag": "Red Bull",
+      "source": "Tuttosport",
+      "url": "https://www.tuttosport.com/news/formula-1/2026/12/27-153539502/ci_ho_pensato_davvero_questo_il_mio_ultimo_anno_verstappen_il_clamoroso_retroscena",
+      "published": "2026-12-27T12:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-27-vermeulen-verstappen-daytona",
       "title": "Verstappen, il manager sorpreso: metà delle vacanze di gennaio per Daytona",
       "summary": "Raymond Vermeulen ammette di essersi stupito della scelta del pilota Red Bull, che dedicherà alla 24 Ore di Daytona due delle quattro settimane libere di gennaio. Su queste gare, spiega, non serve alcuna trattativa tra loro.",
@@ -1188,19 +1198,10 @@
       "source": "OA Sport",
       "url": "https://www.oasport.it/2026/11/f1-risultati-e-classifica-fp3-gp-las-vegas-2026-russell-precede-antonelli-e-norris-4-leclerc-6-verstappen-8-hamilton/",
       "published": "2026-11-21T01:40:00Z"
-    },
-    {
-      "id": "2026-11-20-las-vegas-cinque-penalita",
-      "title": "Las Vegas, pioggia di penalità: Piastri e Sainz arretrano di dieci posizioni",
-      "summary": "Sono almeno cinque i piloti che sconteranno arretramenti in griglia sulla Strip per l'uso di componenti della power unit oltre il limite. Oltre ad Antonelli, i colpi più pesanti toccano a Piastri e Sainz, penalizzati di dieci posti.",
-      "tag": "Gare",
-      "source": "RaceFans",
-      "url": "https://www.racefans.net/2026/11/20/five-drivers-to-take-grid-penalties-at-las-vegas-grand-prix/",
-      "published": "2026-11-20T17:00:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-27T13:48:00Z",
+    "updated": "2026-12-27T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
