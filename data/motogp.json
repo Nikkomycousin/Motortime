@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-27-moreira-incidente-lleida",
+      "title": "Moreira positivo all'alcoltest dopo un incidente a Lleida: arrivano le scuse",
+      "summary": "La sera della vigilia di Natale il pilota Honda ha perso il controllo dell'auto a Lleida urtando diversi veicoli, senza feriti. Secondo la stampa rischia una multa di 500 euro e quattro punti sulla patente; sui social si è scusato e si è assunto la responsabilità.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/27/motogp/moreira-si-scusa-dopo-lincidente-mi-assumo-la-responsabilita-delle-mie-azioni.html",
+      "published": "2026-12-27T12:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-26-aprilia-piano-bagnaia",
       "title": "Aprilia, il piano per Bagnaia: ritrovare la fiducia come Bezzecchi e Ogura",
       "summary": "Il direttore tecnico Fabiano Sterlacchini mette tra le priorità del 2027 il rilancio di Pecco, nono nell'ultimo Mondiale con la Ducati. L'idea è seguire lo stesso metodo che ha funzionato con gli altri due piloti della casa di Noale.",
@@ -789,20 +799,10 @@
       "url": "https://www.motogp.com/en/news/2026/11/17/how-can-marc-marquez-be-crowned-world-champion-in-portugal/1185545",
       "published": "2026-11-17T14:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-17-martin-portimao-meglio",
-      "title": "Martín ci crede: «Sto decisamente meglio», Portimão ultima chance per riaprire il Mondiale",
-      "summary": "Dopo il Qatar corso con il polso dolorante, Martín dice di aver recuperato molto in vista del Portogallo. Con 60 punti da recuperare su Márquez, a Portimão deve guadagnare terreno per tenere vivo il titolo fino a Valencia.",
-      "tag": "Mondiale",
-      "source": "GPOne",
-      "url": "https://www.gpone.com/it/2026/11/17/motogp/portimao-lultima-speranza-di-martin-sto-decisamente-meglio.html",
-      "published": "2026-11-17T12:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-27T18:48:00Z",
+    "updated": "2026-12-27T20:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
