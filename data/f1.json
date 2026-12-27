@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-27-red-bull-rischio-2027",
+      "title": "Red Bull, Mekies annuncia una monoposto 2027 rivoluzionata: «Prenderemo grandi rischi»",
+      "summary": "Il team principal spiega che la squadra cambierà gran parte della vettura, convinto che senza una scelta aggressiva non ci sarebbero possibilità di lottare per la vittoria. Secondo il direttore tecnico Waché, della RB22 resterà quasi nulla.",
+      "tag": "Red Bull",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/red-bull-confirm-significant-f1-2027-changes-in-risk-approach",
+      "published": "2026-12-27T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-27-arnoux-horner-ferrari",
+      "title": "Arnoux promuove Horner alla Ferrari, ma solo con pieni poteri",
+      "summary": "L'ex pilota della Rossa vede bene l'inglese come team principal, a patto che Maranello sia disposta a lasciargli il controllo completo della squadra: altrimenti, sostiene, l'ingaggio non avrebbe senso.",
+      "tag": "Ferrari",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/ferrari-title-winner-backs-christian-horner-becoming-team-boss-on-one-condition",
+      "published": "2026-12-27T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-27-verstappen-pensato-ritiro",
       "title": "Verstappen: «A inizio 2026 ho pensato seriamente al ritiro»",
       "summary": "In un'intervista di fine anno il pilota Red Bull racconta di aver detto alla compagna, al padre e al manager che il 2026 poteva essere la sua ultima stagione, deluso dalle nuove power unit. Decisiva la disponibilità di FIA e Formula 1 a discutere miglioramenti.",
@@ -1179,29 +1199,10 @@
       "url": "https://www.oasport.it/2026/11/charles-leclerc-si-sfoga-dopo-le-qualifiche-a-las-vegas-non-ne-abbiamo-fatta-una-giusta/",
       "published": "2026-11-21T06:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-21-las-vegas-qualifiche-verstappen-pole",
-      "title": "Las Vegas, Antonelli il più veloce ma la pole va a Verstappen",
-      "summary": "Antonelli firma il miglior giro in qualifica, ma la penalità di cinque posizioni per il motore consegna la partenza al palo a Verstappen. In prima fila con l'olandese ci sarà Russell, poi Norris.",
-      "tag": "Gare",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/antonelli-quickest-in-las-vegas-gp-qualifying-as-verstappen-inherits-pole-position.6R7udh8iYMHunSOGI6zStK",
-      "published": "2026-11-21T05:15:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-21-las-vegas-fp3-russell",
-      "title": "Las Vegas, Russell davanti a tutti nelle FP3",
-      "summary": "Nell'ultimo turno di libere Russell precede il compagno Antonelli e Norris; Leclerc quarto, Verstappen sesto e Hamilton ottavo.",
-      "tag": "Gare",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/f1-risultati-e-classifica-fp3-gp-las-vegas-2026-russell-precede-antonelli-e-norris-4-leclerc-6-verstappen-8-hamilton/",
-      "published": "2026-11-21T01:40:00Z"
     }
   ],
   "info": {
-    "updated": "2026-12-27T20:48:00Z",
+    "updated": "2026-12-27T22:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
