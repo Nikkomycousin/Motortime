@@ -1,6 +1,36 @@
 {
   "news": [
     {
+      "id": "2026-12-28-bezzecchi-senza-sprint-campione",
+      "title": "Bezzecchi, il conto senza le Sprint: con le vecchie regole avrebbe vinto il titolo",
+      "summary": "Contando solo le gare della domenica il pilota Aprilia avrebbe chiuso il 2026 a 315 punti, contro i 295 di Marc Márquez e i 283 di Martín. È un calcolo teorico: senza le Sprint sarebbero cambiate anche le strategie.",
+      "tag": "Aprilia",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/28/motogp/scusate-ma-che-fine-ha-fatto-marco-bezzecchi-senza-le-sprint-sarebbe-campione-del-mondo.html",
+      "published": "2026-12-28T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-28-honda-addio-rc213v",
+      "title": "Honda saluta la RC213V: 86 vittorie in 15 stagioni, ora tocca alla RC214V",
+      "summary": "La moto dei titoli di Marc Márquez ha corso il suo ultimo Gran Premio a Valencia. Dal 2027, con il passaggio alle 850, la sostituisce la RC214V affidata anche a Quartararo.",
+      "tag": "Team",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/28/motogp/addio-honda-rc213v-la-moto-che-esalto-marquez-e-piego-lorenzo.html",
+      "published": "2026-12-28T11:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-27-doohan-marquez-infortuni",
+      "title": "Doohan: «Senza gli infortuni Marc Márquez avrebbe vinto più titoli»",
+      "summary": "Per il cinque volte iridato australiano lo spagnolo avrebbe potuto raccogliere ancora di più in carriera. Doohan rivede qualcosa della propria storia nella capacità di Márquez di adattarsi ai limiti fisici.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2026/12/27/motogp/mick-doohan-marc-marquez-avrebbe-conquistato-piu-titoli-senza-gli-infortuni.html",
+      "published": "2026-12-27T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-27-moreira-incidente-lleida",
       "title": "Moreira positivo all'alcoltest dopo un incidente a Lleida: arrivano le scuse",
       "summary": "La sera della vigilia di Natale il pilota Honda ha perso il controllo dell'auto a Lleida urtando diversi veicoli, senza feriti. Secondo la stampa rischia una multa di 500 euro e quattro punti sulla patente; sui social si è scusato e si è assunto la responsabilità.",
@@ -769,40 +799,10 @@
       "url": "https://sport.sky.it/motogp/video/2026/11/19/motogp-marquez-intervista-gp-portogallo-portimao-1141093",
       "published": "2026-11-19T14:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-18-aprilia-derby-martin-bezzecchi",
-      "title": "Márquez vede il decimo titolo, in Aprilia si accende il derby Martín-Bezzecchi",
-      "summary": "Alla vigilia di Portimão Márquez è a un passo dal decimo mondiale, mentre in casa Aprilia la sfida interna tra Martín e Bezzecchi si fa sempre più calda.",
-      "tag": "Aprilia",
-      "source": "Corsedimoto",
-      "url": "https://www.corsedimoto.com/motogp/motogp-marquez-decimo-titolo-portimao-derby-martin-bezzecchi-aprilia",
-      "published": "2026-11-18T16:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-18-bezzecchi-martin-portimao",
-      "title": "Bezzecchi e Martín promuovono Portimão: «Una pista che ci piace»",
-      "summary": "Alla vigilia del penultimo appuntamento i due piloti Aprilia si dicono fiduciosi sul tracciato dell'Algarve, dove Bezzecchi vinse lo scorso anno. Martín deve battere Márquez per tenere aperto il Mondiale.",
-      "tag": "Aprilia",
-      "source": "QS Quotidiano Sportivo",
-      "url": "https://sport.quotidiano.net/motomondiale/moto-gp-portogallo-bez-e-martin-in-coro-pista-bella-e-che-piace-ee943a2f",
-      "published": "2026-11-18T14:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-18-dixon-sostituisce-mir",
-      "title": "Mir out a Portimão: la Honda chiama Jake Dixon",
-      "summary": "Il pilota inglese, impegnato in Superbike, prende il posto di Joan Mir per il GP del Portogallo e affiancherà Luca Marini nel team ufficiale Honda.",
-      "tag": "Team",
-      "source": "MotoGP.com",
-      "url": "https://www.motogp.com/en/news/grand-prix/portugal",
-      "published": "2026-11-18T12:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-28T10:49:00Z",
+    "updated": "2026-12-28T13:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

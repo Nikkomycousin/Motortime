@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-28-red-bull-mekies-sviluppo-2027-anticipato",
+      "title": "Red Bull, Mekies: «Lavorare in anticipo sul 2027 ci farà partire più avanti»",
+      "summary": "Fuori dalla lotta per il titolo 2026, la squadra ha spostato presto le risorse sulla nuova monoposto. Il team principal conta così di essere molto più vicino ai primi già dalla gara d'apertura, dopo un 2026 cominciato in ritardo per l'impegno sulla power unit.",
+      "tag": "Red Bull",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/exclusive-red-bull-reveal-crucial-difference-as-fresh-f1-title-target-set",
+      "published": "2026-12-28T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-28-steiner-red-bull-horner-marko",
       "title": "Steiner: «La Red Bull sta meglio senza Horner e Marko»",
       "summary": "Secondo l'ex team principal della Haas, la squadra ha ritrovato un equilibrio nel corso del 2026 anche senza le due figure che la guidavano da anni. Verstappen però ritiene che restino problemi da risolvere.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.skysports.com/f1/news/13615086/lewis-hamilton-charles-leclerc-clashes-cannot-continue-after-las-vegas-gp-with-frederic-vasseur-to-speak-to-drivers-again",
       "published": "2026-11-22T20:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-22-las-vegas-ferrari-penalita",
-      "title": "Ferrari, doppia penalità a Las Vegas: Hamilton 7° e Leclerc 10°",
-      "summary": "Entrambe le Rosse vengono punite con 10 secondi: Hamilton per un vantaggio ottenuto fuori pista su Norris, Leclerc per il contatto con il compagno durante il loro duello.",
-      "tag": "Ferrari",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX",
-      "published": "2026-11-22T05:50:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-28T10:49:00Z",
+    "updated": "2026-12-28T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
