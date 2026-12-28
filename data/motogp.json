@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-28-dovizioso-yamaha-prudenza-2027",
+      "title": "Dovizioso prudente sulla Yamaha 2027: «Difficile lottare subito per il titolo»",
+      "summary": "Il collaudatore accoglie con favore le nuove regole, ma ritiene improbabile che la Yamaha di Martín e Ogura possa puntare subito al Mondiale. Salirà sulla nuova 850 nei test di Sepang, a cavallo tra gennaio e febbraio.",
+      "tag": "Team",
+      "source": "Corsedimoto",
+      "url": "https://www.corsedimoto.com/en/motogp/farewell-quartararo-enter-martin-and-ogura-dovizioso-urges-caution-over-yamahas-2027-project",
+      "published": "2026-12-28T13:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-28-bezzecchi-senza-sprint-campione",
       "title": "Bezzecchi, il conto senza le Sprint: con le vecchie regole avrebbe vinto il titolo",
       "summary": "Contando solo le gare della domenica il pilota Aprilia avrebbe chiuso il 2026 a 315 punti, contro i 295 di Marc Márquez e i 283 di Martín. È un calcolo teorico: senza le Sprint sarebbero cambiate anche le strategie.",
@@ -18,6 +28,16 @@
       "source": "GPOne",
       "url": "https://www.gpone.com/it/2026/12/28/motogp/addio-honda-rc213v-la-moto-che-esalto-marquez-e-piego-lorenzo.html",
       "published": "2026-12-28T11:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-28-nakasuga-ritiro-yamaha",
+      "title": "Nakasuga chiude la carriera a 45 anni: la leggenda Yamaha salì anche sul podio MotoGP",
+      "summary": "Il giapponese ha salutato le corse vincendo l'ultima gara della Superbike nazionale a Suzuka, in ottobre: è il suo 95° successo nella classe regina del campionato giapponese.",
+      "tag": "Paddock",
+      "source": "Corsedimoto",
+      "url": "https://www.corsedimoto.com/barsport/gloria-sbk-giappone-suzuka-ewc-podio-motogp-katsuyuki-nakasuga-leggenda-yamaha",
+      "published": "2026-12-28T10:00:00Z",
       "top": false
     },
     {
@@ -779,30 +799,10 @@
       "url": "https://www.motorsportweek.com/2026/11/20/alex-marquez-tops-motogp-practice-in-portugal-as-jorge-martin-scrapes-into-q2/",
       "published": "2026-11-20T16:15:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-20-portimao-fp1-bezzecchi-martin",
-      "title": "Portimão, Aprilia apre il weekend con la doppietta Bezzecchi-Martín nelle libere 1",
-      "summary": "Nella prima sessione del GP del Portogallo Bezzecchi ha preceduto il compagno Martín, firmando un uno-due Aprilia. Marc Márquez, che qui può chiudere il conto per il titolo, ha chiuso quarto.",
-      "tag": "Aprilia",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/motogp/news/1110321/1/marco-bezzecchi-leads-aprilia-1-2-portugal-motogp-fp1",
-      "published": "2026-11-20T11:35:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-19-marquez-14-punti-portimao",
-      "title": "Márquez a Portimão: «Ho in testa solo il 14, il titolo dipende da me»",
-      "summary": "Nella conferenza stampa del giovedì il leader del Mondiale ha spiegato che gli bastano 14 punti nel weekend portoghese per chiudere i conti, senza guardare ai risultati degli altri. Lo spagnolo ha anche escluso di pensare al ritiro dopo il decimo titolo.",
-      "tag": "Mondiale",
-      "source": "Sky Sport",
-      "url": "https://sport.sky.it/motogp/video/2026/11/19/motogp-marquez-intervista-gp-portogallo-portimao-1141093",
-      "published": "2026-11-19T14:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-28T20:48:00Z",
+    "updated": "2026-12-28T22:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
