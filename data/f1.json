@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-28-scambio-qatar-arabia",
+      "title": "F1 2027, ipotesi scambio di date tra Arabia Saudita e Qatar",
+      "summary": "Secondo indiscrezioni di AutoRacer, per le tensioni in Medio Oriente si valuta di invertire Gedda (marzo) e Lusail (dicembre), con possibili alternative anche per il Bahrain. Nulla di ufficiale: una decisione è attesa a gennaio.",
+      "tag": "Calendario",
+      "source": "F1-News.eu",
+      "url": "https://www.f1-news.eu/news/347474398726/f1-calendario-2027-ipotesi-scambio-tra-qatar-e-arabia-saudita",
+      "published": "2026-12-28T15:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-28-verstappen-ferrari-rumore",
+      "title": "Verstappen sul caos Ferrari: «Meno rumore si fa, meglio si è messi»",
+      "summary": "In un'intervista a Blick il pilota Red Bull evita di giudicare la ricerca del nuovo team principal a Maranello, ma osserva che le squadre più discrete sono di solito quelle messe meglio.",
+      "tag": "Ferrari",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/max-verstappen-ferrari-team-principal-search",
+      "published": "2026-12-28T14:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-28-red-bull-mekies-sviluppo-2027-anticipato",
       "title": "Red Bull, Mekies: «Lavorare in anticipo sul 2027 ci farà partire più avanti»",
       "summary": "Fuori dalla lotta per il titolo 2026, la squadra ha spostato presto le risorse sulla nuova monoposto. Il team principal conta così di essere molto più vicino ai primi già dalla gara d'apertura, dopo un 2026 cominciato in ritardo per l'impegno sulla power unit.",
@@ -1179,30 +1199,10 @@
       "url": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-ferrari-unmanageable-fred-vasseur",
       "published": "2026-11-23T15:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-23-cosa-resta-in-palio-dopo-las-vegas",
-      "title": "Titoli già assegnati, ma in Qatar e ad Abu Dhabi c'è ancora molto in palio",
-      "summary": "Con Antonelli e Mercedes già campioni, restano aperte le lotte per il secondo posto tra i piloti, dove Verstappen deve guardarsi da Hamilton e Russell, e per le posizioni d'onore tra i costruttori dietro la Mercedes.",
-      "tag": "Mondiale",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/what-is-still-at-stake-in-the-2026-f1-championship-after-las-vegas/",
-      "published": "2026-11-23T12:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-22-ferrari-hamilton-leclerc-vegas-vasseur",
-      "title": "Ferrari, nuovo contatto Hamilton-Leclerc a Las Vegas: Vasseur torna a parlare ai piloti",
-      "summary": "Dopo un altro duello ravvicinato tra i due ferraristi a Las Vegas, il team principal ha fatto capire che episodi simili non possono ripetersi. È previsto un nuovo confronto con entrambi prima del Qatar.",
-      "tag": "Ferrari",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13615086/lewis-hamilton-charles-leclerc-clashes-cannot-continue-after-las-vegas-gp-with-frederic-vasseur-to-speak-to-drivers-again",
-      "published": "2026-11-22T20:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-28T13:48:00Z",
+    "updated": "2026-12-28T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
