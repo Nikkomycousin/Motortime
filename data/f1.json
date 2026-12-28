@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-28-steiner-red-bull-horner-marko",
+      "title": "Steiner: «La Red Bull sta meglio senza Horner e Marko»",
+      "summary": "Secondo l'ex team principal della Haas, la squadra ha ritrovato un equilibrio nel corso del 2026 anche senza le due figure che la guidavano da anni. Verstappen però ritiene che restino problemi da risolvere.",
+      "tag": "Red Bull",
+      "source": "F1 Chronicle",
+      "url": "https://f1chronicle.com/red-bull-better-off-without-marko-horner-steiner/",
+      "published": "2026-12-28T06:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-27-wolff-mercedes-traiettoria",
       "title": "Wolff avverte la Mercedes: «Andamento preoccupante» nonostante i due titoli",
       "summary": "Il team principal guarda al finale di stagione altalenante: molto bene in Qatar, meno nelle gare precedenti. Il timore è che i rivali, già cresciuti nella seconda parte dell'anno, si avvicinino ancora nel 2027.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX",
       "published": "2026-11-22T05:50:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-22-las-vegas-gara-verstappen",
-      "title": "Verstappen vince la battaglia di Las Vegas, doppio podio McLaren",
-      "summary": "Gara ricca di sorpassi sulla Strip: Verstappen la spunta su Norris e Piastri, con Antonelli quarto dopo un problema nel finale. Ottimo quinto e sesto posto per le Alpine.",
-      "tag": "Gare",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX",
-      "published": "2026-11-22T05:45:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-27T23:48:00Z",
+    "updated": "2026-12-28T07:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

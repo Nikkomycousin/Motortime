@@ -31,6 +31,16 @@
       "top": false
     },
     {
+      "id": "2026-12-21-imsa-primo-rookie-test",
+      "title": "IMSA, primo test per esordienti: il 1° settembre 2027 a Road Atlanta",
+      "summary": "Il campionato WeatherTech avrà per la prima volta una giornata riservata ai debuttanti. Le squadre potranno così valutare nuovi piloti con mesi di anticipo sulla 24 Ore di Daytona successiva.",
+      "tag": "Campionato",
+      "source": "Sportscar365",
+      "url": "https://sportscar365.com/imsa/iwsc/imsa-set-for-first-ever-rookie-test-at-road-atlanta/",
+      "published": "2026-12-21T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-18-era-rasmussen-daytona",
       "title": "Era Motorsport schiera Rasmussen in LMP2 alla 24 Ore di Daytona",
       "summary": "Il pilota IndyCar Christian Rasmussen completa l'equipaggio LMP2 della Era Motorsport per la Rolex 24, al fianco di Dalziel, Milesi e Keating, quest'ultimo alla diciassettesima partecipazione.",
@@ -231,7 +241,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-27T23:48:00Z",
+    "updated": "2026-12-28T07:48:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
