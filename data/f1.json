@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-28-red-bull-rinnovi-wache-hodgkinson",
+      "title": "Red Bull blinda i suoi tecnici: rinnovano Waché e Hodgkinson",
+      "summary": "Il direttore tecnico Pierre Waché e il responsabile dei motori Ben Hodgkinson hanno prolungato il contratto con la Red Bull. La durata non è stata comunicata, ma secondo la stampa gli accordi arriverebbero almeno all'inizio del prossimo decennio.",
+      "tag": "Red Bull",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/breaking-red-bull-fends-off-rivals-with-major-contract-extensions",
+      "published": "2026-12-28T12:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-28-ferrari-dambrosio-vigna-horner",
       "title": "Ferrari divisa sul team principal: Vigna spinge d'Ambrosio, Elkann insiste su Horner",
       "summary": "Secondo le ricostruzioni di stampa, l'amministratore delegato Vigna preferirebbe promuovere Jérôme d'Ambrosio, mentre il presidente Elkann continua a trattare con Christian Horner. Non c'è ancora alcun accordo e resta da definire quanto potere avrà il nuovo responsabile.",
@@ -1189,20 +1199,10 @@
       "url": "https://sport.sky.it/formula-1/2026/11/26/formula-1-conferenza-gp-qatar-losail-live-streaming",
       "published": "2026-11-26T14:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-25-qatar-limite-27-giri-gomme",
-      "title": "Qatar, torna il limite di 27 giri per set: almeno due soste obbligate",
-      "summary": "Pirelli ripristina a Lusail il tetto massimo di 27 giri per ogni treno di gomme, come già accaduto in passato per i cordoli molto aggressivi. Su 57 giri di gara le squadre saranno quindi costrette a fermarsi almeno due volte.",
-      "tag": "Gare",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/news/1110887/1/f1s-27-lap-tyre-limit-rule-qatar-grand-prix-explained",
-      "published": "2026-11-25T16:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-28T22:48:00Z",
+    "updated": "2026-12-28T23:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
