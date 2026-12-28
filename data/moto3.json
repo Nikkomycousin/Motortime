@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-21-orari-gare-moto3-2027",
+      "title": "Moto3, nel 2027 la gara si sposta a mezzogiorno",
+      "summary": "Con i nuovi orari del Motomondiale la Moto3 aprirà la domenica di gara alle 12 locali, seguita dalla Moto2 alle 13:20 e dalla MotoGP alle 15. Alcuni round avranno orari diversi.",
+      "tag": "Calendario",
+      "source": "Moto.it",
+      "url": "https://www.moto.it/MotoGP/segnatevi-i-nuovi-orari-della-motogp-cambiano-slittano-tutti.html",
+      "published": "2026-12-21T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-19-sic58-ceduta-amt",
       "title": "Paolo Simoncelli cede la SIC58 agli australiani di AMT",
       "summary": "Il team di Moto3 passa al gruppo Australasian Motorsports Team, ma nel 2027 conserverà nome e colori. Simoncelli resta come ambasciatore e consulente; in sella ci saranno Casey O'Gorman e Ruche Moodley.",
@@ -182,7 +192,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-28T07:48:00Z",
+    "updated": "2026-12-28T10:49:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

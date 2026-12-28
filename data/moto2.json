@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-21-orari-gare-moto2-2027",
+      "title": "Moto2, nel 2027 si corre più tardi: gara di norma alle 13:20",
+      "summary": "Il nuovo programma dei weekend sposta in avanti anche la classe intermedia: la domenica la Moto2 partirà alle 13:20 locali, dopo la Moto3 e prima della MotoGP delle 15. Alcuni round avranno orari diversi.",
+      "tag": "Calendario",
+      "source": "Moto.it",
+      "url": "https://www.moto.it/MotoGP/segnatevi-i-nuovi-orari-della-motogp-cambiano-slittano-tutti.html",
+      "published": "2026-12-21T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-18-lunetta-boscoscuro-separazione",
       "title": "Moto2, Boscoscuro lascia a piedi Lunetta: al suo posto Zurutuza",
       "summary": "Secondo Sky Sport e Motosprint il team SpeedRS ha interrotto in anticipo il contratto del pilota romano, che ora cerca una sella per il 2027. Con Guido Pini dovrebbe esserci lo spagnolo Xabi Zurutuza.",
@@ -212,7 +222,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-28T07:48:00Z",
+    "updated": "2026-12-28T10:49:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

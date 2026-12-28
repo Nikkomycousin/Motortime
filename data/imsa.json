@@ -241,7 +241,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-28T07:48:00Z",
+    "updated": "2026-12-28T10:49:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
@@ -255,10 +255,45 @@
     "circuit": "Daytona International Speedway, Daytona Beach (Florida)",
     "lat": 29.19,
     "lon": -81.07,
-    "updated": "2026-11-15T15:40:00Z",
+    "updated": "2026-12-28T10:49:00Z",
     "freeChannel": "Dove vederla",
-    "tv8note": "Nessuna diretta in chiaro sulla TV italiana: fuori dagli Stati Uniti l'IMSA trasmette le gare in streaming gratuito sul proprio canale YouTube ufficiale e su IMSA.tv; eventuali coperture su canali satellitari vanno verificate più vicino alla gara.",
-    "sessions": []
+    "tv8note": "Nessuna diretta in chiaro sulla TV italiana: fuori dagli Stati Uniti l'IMSA trasmette le gare in streaming gratuito sul proprio canale YouTube ufficiale e su IMSA.tv; eventuali coperture su canali satellitari vanno verificate più vicino alla gara. Orari di prove e qualifiche provvisori.",
+    "sessions": [
+      {
+        "name": "Prove libere 1",
+        "start": "2027-01-28T14:55:00Z",
+        "end": "2027-01-28T16:25:00Z",
+        "live": "Streaming: IMSA.tv e canale YouTube IMSA (da confermare)",
+        "key": false
+      },
+      {
+        "name": "Qualifiche",
+        "start": "2027-01-28T19:10:00Z",
+        "end": "2027-01-28T20:25:00Z",
+        "live": "Streaming: IMSA.tv e canale YouTube IMSA (da confermare)",
+        "key": true
+      },
+      {
+        "name": "Prove libere 2",
+        "start": "2027-01-28T23:15:00Z",
+        "end": "2027-01-29T00:45:00Z",
+        "live": "Streaming: IMSA.tv e canale YouTube IMSA (da confermare)",
+        "key": false
+      },
+      {
+        "name": "Prove libere 3",
+        "start": "2027-01-29T16:20:00Z",
+        "end": "2027-01-29T17:20:00Z",
+        "live": "Streaming: IMSA.tv e canale YouTube IMSA (da confermare)",
+        "key": false
+      },
+      {
+        "name": "Gara (24 Ore)",
+        "start": "2027-01-30T18:40:00Z",
+        "live": "Streaming: IMSA.tv e canale YouTube IMSA (da confermare)",
+        "key": true
+      }
+    ]
   },
   "results": {
     "gp": "Petit Le Mans",
