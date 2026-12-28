@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-28-montella-sfida-2027",
+      "title": "Montella riparte da un 2026 record: 318 punti da indipendente",
+      "summary": "Terzo nel Mondiale con 14 podi, il pilota del Barni Spark ha superato il primato di punti per un indipendente che apparteneva a Razgatlioglu (315). Per il 2027 l'obiettivo è fare un altro passo avanti.",
+      "tag": "Ducati",
+      "source": "Corsedimoto",
+      "url": "https://www.corsedimoto.com/en/superbike/superbike-2027-yari-montellas-challenge-build-on-his-2026-breakthrough-and-break-the-ice",
+      "published": "2026-12-28T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-28-carboceramici-costo-cadute",
+      "title": "Freni carboceramici, il nodo delle cadute: stimati 30.000 euro a pilota",
+      "summary": "La cifra è la stima di un team indipendente, preoccupato dal prezzo dei dischi da sostituire dopo gli incidenti. Resta inoltre da chiarire nel regolamento 2027 se si potrà ancora correre con quelli in acciaio.",
+      "tag": "Team",
+      "source": "Corsedimoto",
+      "url": "https://www.corsedimoto.com/en/superbike/superbike-carbon-ceramic-brakes-eur30000-per-rider-the-cost-of-crashes",
+      "published": "2026-12-28T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-honda-cbr-works-edition-2027",
       "title": "Honda riparte da una CBR1000RR-R tutta nuova con Dixon e Chantra",
       "summary": "Per il Mondiale 2027 la HRC conferma i suoi due piloti e punta su una Fireblade riprogettata da zero in telaio, aerodinamica e motore. A Jerez i primi test si sono concentrati su elettronica, assetto e passo gara.",
@@ -182,7 +202,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-28T18:48:00Z",
+    "updated": "2026-12-28T20:48:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
