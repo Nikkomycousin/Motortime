@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-28-bbc-horner-elkann-riporto-diretto",
+      "title": "Horner-Ferrari, la BBC: vorrebbe rispondere solo a Elkann",
+      "summary": "Secondo l'emittente britannica l'ex capo della Red Bull chiede di riferire direttamente al presidente, scavalcando l'amministratore delegato Vigna, contrario al suo arrivo. La Ferrari dice di valutare candidati interni ed esterni.",
+      "tag": "Ferrari",
+      "source": "F1-News.eu",
+      "url": "https://www.f1-news.eu/news/484913352198/ferrari-bbc-horner-vuole-rispondere-solo-a-elkann",
+      "published": "2026-12-28T17:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-28-ferrari-dambrosio-vigna-horner",
       "title": "Ferrari divisa sul team principal: Vigna spinge d'Ambrosio, Elkann insiste su Horner",
       "summary": "Secondo le ricostruzioni di stampa, l'amministratore delegato Vigna preferirebbe promuovere Jérôme d'Ambrosio, mentre il presidente Elkann continua a trattare con Christian Horner. Non c'è ancora alcun accordo e resta da definire quanto potere avrà il nuovo responsabile.",
@@ -711,6 +721,16 @@
       "top": true
     },
     {
+      "id": "2026-12-12-mclaren-mercedes-v8-2030",
+      "title": "McLaren punta a restare con i motori Mercedes anche nell'era V8 del 2030",
+      "summary": "Zak Brown è fiducioso di proseguire con Mercedes quando cambieranno le regole e spiega di non avere preparato alternative. Resta da capire se passerà la proposta di limitare a due i team clienti per ogni costruttore.",
+      "tag": "McLaren",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/",
+      "published": "2026-12-12T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-12-fia-respinge-revisione-norris",
       "title": "La FIA respinge la revisione McLaren: resta la penalità a Norris di Abu Dhabi",
       "summary": "Gli steward hanno giudicato insufficienti i nuovi elementi portati dalla McLaren, a partire dal video, e la sanzione inflitta a Norris resta valida. Nessun cambiamento nella classifica Costruttori: la Red Bull conserva il terzo posto.",
@@ -1179,30 +1199,10 @@
       "url": "https://www.oasport.it/2026/11/f1-gp-qatar-2026-risultati-e-classifica-fp2-antonelli-davanti-a-tutti-ferrari-in-settima-ed-ottava-posizione/amp/",
       "published": "2026-11-27T18:10:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-27-perez-convocato-ritardo-conferenza",
-      "title": "Qatar, Pérez convocato dai commissari per un ritardo alla conferenza stampa",
-      "summary": "Il pilota Cadillac, che a Lusail sconterà già cinque posizioni in griglia per il contatto con Câmara a Las Vegas, è stato chiamato dalla FIA per essere arrivato in ritardo all'appuntamento con i media.",
-      "tag": "Paddock",
-      "source": "GPFans",
-      "url": "https://www.gpfans.com/en/f1-news/1093425/f1-sergio-perez-qatar-grand-prix-penalty-late-press-conference-cadillac/",
-      "published": "2026-11-26T18:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-26-verstappen-chiudere-al-meglio",
-      "title": "Verstappen verso Lusail: «Voglio chiudere al meglio la stagione»",
-      "summary": "Reduce dal successo di Las Vegas, il pilota Red Bull punta a un finale di 2026 in crescendo e torna sul botta e risposta con George Russell.",
-      "tag": "Red Bull",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/max-verstappen-si-lancia-verso-lusail-voglio-chiudere-al-meglio-la-stagione-su-george-russell/",
-      "published": "2026-11-26T17:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T10:48:00Z",
+    "updated": "2026-12-29T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
