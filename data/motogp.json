@@ -71,6 +71,16 @@
       "top": false
     },
     {
+      "id": "2026-12-28-lorenzo-ritiro-marquez",
+      "title": "Lorenzo sull'addio di Márquez: «Uno shock, ma ha fatto bene»",
+      "summary": "Intervistato da Sky a Dubai, il maiorchino considera Marc il più forte di sempre e ne approva la scelta di ritirarsi. Nella chiacchierata parla anche di Bagnaia in Aprilia e della Ducati che verrà.",
+      "tag": "Paddock",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/motogp/2026/12/28/jorge-lorenzo-marquez-valentino-rossi-intervista-video",
+      "published": "2026-12-28T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-28-honda-addio-rc213v",
       "title": "Honda saluta la RC213V: 86 vittorie in 15 stagioni, ora tocca alla RC214V",
       "summary": "La moto dei titoli di Marc Márquez ha corso il suo ultimo Gran Premio a Valencia. Dal 2027, con il passaggio alle 850, la sostituisce la RC214V affidata anche a Quartararo.",
@@ -789,20 +799,10 @@
       "url": "https://www.gpone.com/it/2026/11/22/motogp/portimao-warm-up-pista-e-umida-e-gomme-rain-aldeguer-il-piu-veloce.html",
       "published": "2026-11-22T09:55:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-21-marquez-cosa-serve-titolo-portimao",
-      "title": "Márquez, cosa serve domenica a Portimão per chiudere il Mondiale",
-      "summary": "Dopo la caduta nella Sprint il vantaggio su Martín è di 55 punti con 62 ancora in palio: allo spagnolo della Ducati basta non perderne più di sei in gara.",
-      "tag": "Mondiale",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/motogp-festa-rimandata-per-marc-marquez-cosa-gli-serve-per-vincere-il-mondiale-domenica-22-novembre-a-portimao/",
-      "published": "2026-11-21T16:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T22:48:00Z",
+    "updated": "2026-12-29T23:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
