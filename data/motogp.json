@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-29-aleix-espargaro-ritorno-sepang",
+      "title": "Aleix Espargaró e il ritorno a Sepang: «Avevo paura, ho pianto»",
+      "summary": "Il collaudatore Honda racconta quanto sia stato duro tornare sulla pista dell'incidente di aprile, tanto da chiedere alla moglie di accompagnarlo a un test. Per il 2027 vorrebbe un programma più leggero.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/29/motogp/aleix-espargaro-i-cried-the-first-time-i-went-back-to-sepang-after-the-injury-i-was-scared.html",
+      "published": "2026-12-29T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-km-gara-2026",
       "title": "Di Giannantonio il più instancabile: è suo il primato di chilometri in gara nel 2026",
       "summary": "Il pilota Ducati guida la classifica delle distanze percorse in gara davanti a Jorge Martín e Brad Binder. Marc Márquez non compare tra i primi dieci.",
@@ -789,20 +799,10 @@
       "url": "https://www.oasport.it/2026/11/live-motogp-gp-portogallo-2026-in-diretta-marquez-puo-chiudere-i-conti-nella-sprint/",
       "published": "2026-11-21T12:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-21-portimao-pole-bezzecchi-record",
-      "title": "Portimão, Bezzecchi in pole con il record della pista: Márquez secondo",
-      "summary": "Il pilota Aprilia ha firmato la sua sesta pole stagionale abbassando il primato del circuito dell'Algarve. Márquez parte dalla prima fila con il titolo a portata di mano, Martín solo settimo.",
-      "tag": "Gare",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/motogp-pole-e-record-della-pista-a-portimao-per-marco-bezzecchi-marquez-fa-il-massimo-martin-barcolla/",
-      "published": "2026-11-21T11:40:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T07:48:00Z",
+    "updated": "2026-12-29T10:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

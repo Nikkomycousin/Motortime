@@ -1,16 +1,6 @@
 {
   "news": [
     {
-      "id": "2026-12-28-red-bull-rinnovi-wache-hodgkinson",
-      "title": "Red Bull blinda i suoi tecnici: rinnovano Waché e Hodgkinson",
-      "summary": "Il direttore tecnico Pierre Waché e il responsabile dei motori Ben Hodgkinson hanno prolungato il contratto con la Red Bull. La durata non è stata comunicata, ma secondo la stampa gli accordi arriverebbero almeno all'inizio del prossimo decennio.",
-      "tag": "Red Bull",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/breaking-red-bull-fends-off-rivals-with-major-contract-extensions",
-      "published": "2026-12-28T12:00:00Z",
-      "top": true
-    },
-    {
       "id": "2026-12-28-ferrari-dambrosio-vigna-horner",
       "title": "Ferrari divisa sul team principal: Vigna spinge d'Ambrosio, Elkann insiste su Horner",
       "summary": "Secondo le ricostruzioni di stampa, l'amministratore delegato Vigna preferirebbe promuovere Jérôme d'Ambrosio, mentre il presidente Elkann continua a trattare con Christian Horner. Non c'è ancora alcun accordo e resta da definire quanto potere avrà il nuovo responsabile.",
@@ -49,6 +39,26 @@
       "url": "https://racingnews365.com/max-verstappen-takes-latest-shot-at-george-russell-in-huge-f1-wish",
       "published": "2026-12-28T13:00:00Z",
       "top": false
+    },
+    {
+      "id": "2026-12-28-verstappen-red-bull-non-favorita",
+      "title": "Verstappen frena: «Favoriti nel 2027? Non direi»",
+      "summary": "L'olandese ricorda che la Red Bull del 2026 è nata con difetti mai del tutto risolti e che in Qatar mancava ancora carico aerodinamico. Per la prossima stagione la monoposto cambierà molto.",
+      "tag": "Red Bull",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/red-bull-rb23-max-verstappen-ill",
+      "published": "2026-12-28T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-28-red-bull-rinnovi-wache-hodgkinson",
+      "title": "Red Bull blinda i suoi tecnici: rinnovano Waché e Hodgkinson",
+      "summary": "Il direttore tecnico Pierre Waché e il responsabile dei motori Ben Hodgkinson hanno prolungato il contratto con la Red Bull. La durata non è stata comunicata, ma secondo la stampa gli accordi arriverebbero almeno all'inizio del prossimo decennio.",
+      "tag": "Red Bull",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/breaking-red-bull-fends-off-rivals-with-major-contract-extensions",
+      "published": "2026-12-28T12:00:00Z",
+      "top": true
     },
     {
       "id": "2026-12-28-f1-2027-che-verra",
@@ -1189,20 +1199,10 @@
       "url": "https://www.oasport.it/2026/11/max-verstappen-si-lancia-verso-lusail-voglio-chiudere-al-meglio-la-stagione-su-george-russell/",
       "published": "2026-11-26T17:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-26-russell-verstappen-scontro-evitabile",
-      "title": "Russell sullo scontro con Verstappen: «Una polemica evitabile e inutile»",
-      "summary": "Nel giorno dei media in Qatar Russell ha definito superflua la tensione nata con Verstappen dopo l'ultimo episodio in pista, aggiungendo che l'olandese è libero di dire ciò che pensa. Il pilota Mercedes vuole chiudere la questione e concentrarsi sulle ultime due gare.",
-      "tag": "Paddock",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13616749/george-russell-admits-feud-with-max-verstappen-is-avoidable-and-unnecessary-ahead-of-qatar-grand-prix",
-      "published": "2026-11-26T16:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T07:48:00Z",
+    "updated": "2026-12-29T10:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
