@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-29-team-principal-top-10-2026",
+      "title": "I team principal votano il migliore del 2026: vince Verstappen, Antonelli secondo",
+      "summary": "Nel sondaggio anonimo di fine anno tra i capi delle 11 squadre l'olandese è primo per la sesta stagione di fila, davanti al campione del mondo. Completano i primi cinque Norris, Hamilton e Lawson; fuori dai dieci Piastri.",
+      "tag": "Mondiale",
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+      "published": "2026-12-29T13:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-29-ben-sulayem-tetto-ingaggi",
+      "title": "Ben Sulayem vuole un limite agli ingaggi dei piloti: «Presto mi odieranno di nuovo»",
+      "summary": "Al World Sports Summit di Dubai il presidente della FIA ha ipotizzato un freno agli stipendi, oggi esclusi dal tetto di spesa delle squadre. Per ora è solo un'idea: non ha indicato cifre né tempi.",
+      "tag": "Paddock",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/fia-president-hints-at-new-rule-impacting-verstappen-and-hamilton-i-will-be-hated",
+      "published": "2026-12-29T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-28-bbc-horner-elkann-riporto-diretto",
       "title": "Horner-Ferrari, la BBC: vorrebbe rispondere solo a Elkann",
       "summary": "Secondo l'emittente britannica l'ex capo della Red Bull chiede di riferire direttamente al presidente, scavalcando l'amministratore delegato Vigna, contrario al suo arrivo. La Ferrari dice di valutare candidati interni ed esterni.",
@@ -1179,30 +1199,10 @@
       "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
       "published": "2026-11-28T19:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-28-qatar-pole-russell",
-      "title": "Qatar, pole di Russell davanti ad Antonelli: prima fila tutta Mercedes",
-      "summary": "Russell batte il compagno per 128 millesimi con il giro del primo tentativo in Q3; Norris e Piastri completano la seconda fila, Hadjar quinto davanti a Verstappen.",
-      "tag": "Mercedes",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
-      "published": "2026-11-28T19:18:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-27-qatar-antonelli-domina-venerdi",
-      "title": "Qatar, Antonelli comanda FP1 e FP2: Mercedes davanti, Ferrari solo 7ª e 8ª",
-      "summary": "Kimi Antonelli ha chiuso in testa entrambe le sessioni di prove libere a Lusail, con Russell e Hadjar alle sue spalle nella prima. Nella seconda, segnata da più bandiere rosse, le Ferrari non sono andate oltre il settimo e l'ottavo tempo.",
-      "tag": "Mercedes",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/f1-gp-qatar-2026-risultati-e-classifica-fp2-antonelli-davanti-a-tutti-ferrari-in-settima-ed-ottava-posizione/amp/",
-      "published": "2026-11-27T18:10:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T13:48:00Z",
+    "updated": "2026-12-29T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

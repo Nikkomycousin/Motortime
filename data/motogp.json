@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-29-marquez-figlio-pilota",
+      "title": "Marc Márquez: «Se avessi un figlio, gli sconsiglierei di fare il pilota»",
+      "summary": "In un'intervista di fine anno lo spagnolo torna sulla scelta di lasciare: durante la lotta per il titolo l'aveva confidata solo al fratello Álex. Il 2027 gli servirà per capire che cosa lo appassiona lontano dalle gare.",
+      "tag": "Paddock",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/en/2026/12/29/motogp/marc-marquez-if-i-had-a-son-id-talk-him-out-of-becoming-a-rider.html",
+      "published": "2026-12-29T14:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2026-12-29-spettatori-2026-calo",
+      "title": "MotoGP, pubblico in lieve calo nel 2026: 87.000 presenze in meno la domenica",
+      "summary": "Il totale della stagione è di circa 3,6 milioni di spettatori, l'1,2% in meno del 2025, ma nel giorno di gara la flessione sale al 5,4%. In controtendenza Mugello e Misano, entrambi in crescita.",
+      "tag": "Mondiale",
+      "source": "Corse di Moto",
+      "url": "https://corsedimoto.com/paolo-gozzi-blog/motogp-la-domenica-perde-87-mila-spettatori-i-conti-di-liberty-media-tornano",
+      "published": "2026-12-29T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-aleix-espargaro-ritorno-sepang",
       "title": "Aleix Espargaró e il ritorno a Sepang: «Avevo paura, ho pianto»",
       "summary": "Il collaudatore Honda racconta quanto sia stato duro tornare sulla pista dell'incidente di aprile, tanto da chiedere alla moglie di accompagnarlo a un test. Per il 2027 vorrebbe un programma più leggero.",
@@ -779,30 +799,10 @@
       "url": "https://news.sportface.it/motori/motogp/motogp-portogallo-2026-sprint-bezzecchi-marquez-aprilia-titolo-team/2832485",
       "published": "2026-11-21T15:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-21-portimao-sprint-bezzecchi-marquez-cade",
-      "title": "Sprint di Portimão a Bezzecchi, Márquez cade e il titolo resta in sospeso",
-      "summary": "Il pilota Aprilia vince in solitaria davanti a Raúl Fernández e Álex Márquez. Marc Márquez scivola nel finale e dovrà attendere la gara di domenica per festeggiare il Mondiale.",
-      "tag": "Gare",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/motogp-marco-bezzecchi-fa-il-vuoto-nella-sprint-di-portimao-marquez-cade-e-rimanda-la-festa/",
-      "published": "2026-11-21T15:10:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-21-portimao-sprint-anticipata",
-      "title": "Portimão, Sprint anticipata alle 15:30 per il maltempo previsto",
-      "summary": "La direzione gara ha spostato in avanti di mezz'ora la partenza della Sprint a causa delle previsioni di forte pioggia nel pomeriggio. Márquez può chiudere il conto del Mondiale già oggi.",
-      "tag": "Calendario",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/11/live-motogp-gp-portogallo-2026-in-diretta-marquez-puo-chiudere-i-conti-nella-sprint/",
-      "published": "2026-11-21T12:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T13:48:00Z",
+    "updated": "2026-12-29T18:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

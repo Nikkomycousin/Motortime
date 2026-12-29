@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-29-aruba-ducati-nuovi-partner-2027",
+      "title": "Aruba Ducati si rinnova per il 2027: abbigliamento Macron e attrezzi Milwaukee",
+      "summary": "La squadra ufficiale di Lecuona e Morbidelli cambia fornitori per divise e officina. L'accordo con Macron è pluriennale, quello con Milwaukee copre le stagioni 2027 e 2028; le nuove collezioni si vedranno a inizio anno.",
+      "tag": "Ducati",
+      "source": "Speedweek",
+      "url": "https://www.speedweek.com/en/a/worldsbk-wc/aruba-it-ducati-new-2027-superbike-world-championship",
+      "published": "2026-12-29T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-bautista-libero-in-america",
       "title": "Bautista: «In America potrò guidare la Ducati come voglio»",
       "summary": "Lo spagnolo spiega la scelta del MotoAmerica: niente zavorra né limiti a giri motore e consumi. Punta a vincere, ma sa che il primo anno non sarà facile, e non sa se seguirà ancora la Superbike.",
@@ -212,7 +222,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-29T13:48:00Z",
+    "updated": "2026-12-29T18:48:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
