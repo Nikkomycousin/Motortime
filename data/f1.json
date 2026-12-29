@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-29-ocon-haas-video",
+      "title": "Ocon fuori anche dai ricordi: la Haas non lo mostra nel video sul 2026",
+      "summary": "Nel filmato di fine anno pubblicato dalla squadra americana il francese, lasciato a piedi a stagione in corso, non compare mai: spazio soprattutto a Bearman e Câmara. Tra i tifosi non sono mancate le critiche.",
+      "tag": "Paddock",
+      "source": "Autosprint",
+      "url": "https://autosprint.it/news/formula1/2026/12/29-9413701/i_colpi_di_scena_del_2026_ocon_fuori_dalla_f1_e_haas_lo_ignora_anche_nel_video_tributo",
+      "published": "2026-12-29T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-team-principal-top-10-2026",
       "title": "I team principal votano il migliore del 2026: vince Verstappen, Antonelli secondo",
       "summary": "Nel sondaggio anonimo di fine anno tra i capi delle 11 squadre l'olandese è primo per la sesta stagione di fila, davanti al campione del mondo. Completano i primi cinque Norris, Hamilton e Lawson; fuori dai dieci Piastri.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.mercedesamgf1.com/reports/race-report-eventful-sunday-in-doha",
       "published": "2026-11-29T18:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-29-qatar-antonelli-vince",
-      "title": "Antonelli domina in Qatar: doppietta Mercedes con Russell secondo",
-      "summary": "Il campione del mondo vince a Lusail con oltre mezzo minuto di vantaggio sul compagno, frenato da detriti raccolti nei primi giri. Terzo Piastri.",
-      "tag": "Gare",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
-      "published": "2026-11-29T17:40:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T20:48:00Z",
+    "updated": "2026-12-29T22:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
