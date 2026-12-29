@@ -549,13 +549,14 @@ def graph_delete(obj_id, token):
         raise RuntimeError(e.read().decode(errors="replace")) from None
 
 
-def old_schedule_posts(first_url, text_field, time_field, cutoff, pages=12):
+def old_schedule_posts(first_url, text_field, time_field, cutoff, pages=12, reels=False):
+    """Post con gli orari (e, su Instagram, tutti i Reel) più vecchi della data indicata."""
     out, url = [], first_url
     for _ in range(pages):
         data = graph_get(url)
         for x in data.get("data") or []:
             d = sc.parse(str(x.get(time_field, "")).replace("+0000", "+00:00"))
-            if d and d < cutoff and is_schedule_post(x.get(text_field)):
+            if d and d < cutoff and (is_schedule_post(x.get(text_field)) or (reels and x.get("media_product_type") == "REELS")):
                 out.append(x)
         url = (data.get("paging") or {}).get("next")
         if not url:
@@ -565,7 +566,7 @@ def old_schedule_posts(first_url, text_field, time_field, cutoff, pages=12):
 
 def cleanup():
     """Una volta al giorno cancella da Instagram e dalla Pagina Facebook i post con gli orari
-    pubblicati da più di un mese. Con --dry-run elenca soltanto, senza cancellare."""
+    pubblicati da più di un mese, e su Instagram anche i Reel. Con --dry-run elenca soltanto."""
     token = os.environ.get("META_PAGE_TOKEN", "").strip()
     dry = "--dry-run" in sys.argv
     now = now_utc()
@@ -578,7 +579,8 @@ def cleanup():
     found = []
     try:
         found += [("Instagram", x["id"], x.get("timestamp"), x.get("caption")) for x in old_schedule_posts(
-            f"{GRAPH}/{IG_USER}/media?fields=id,caption,timestamp&limit=50&access_token={q}", "caption", "timestamp", cutoff)]
+            f"{GRAPH}/{IG_USER}/media?fields=id,caption,timestamp,media_product_type&limit=50&access_token={q}",
+            "caption", "timestamp", cutoff, reels=True)]
     except Exception as ex:
         print(f"Pulizia Instagram: elenco non disponibile ({ex})", file=sys.stderr)
     try:
@@ -598,7 +600,7 @@ def cleanup():
             print(f"cancellato ({where}, {str(when)[:10]}): {title}")
         except Exception as ex:
             print(f"non cancellato ({where} {oid}): {ex}", file=sys.stderr)
-    print(f"Pulizia: {len(found)} post con orari più vecchi di {CLEAN_DAYS} giorni" + ("" if dry else f", cancellati {done}"))
+    print(f"Pulizia: {len(found)} post con orari o Reel più vecchi di {CLEAN_DAYS} giorni" + ("" if dry else f", cancellati {done}"))
     if not dry and len(found) <= CLEAN_MAX:  # se ne restano altri, si continua al giro dopo
         state[key] = now.isoformat()
         save_state(state, now)

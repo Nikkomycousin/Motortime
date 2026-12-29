@@ -21,7 +21,7 @@ on:
         type: string
         default: ""
       pulizia_prova:
-        description: "Elenca i post con gli orari più vecchi di un mese, senza cancellarli"
+        description: "Elenca i post con gli orari e i Reel più vecchi di un mese, senza cancellarli"
         type: boolean
         default: false
 
@@ -90,7 +90,7 @@ jobs:
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python3 tools/instagram_post.py publish --base "https://raw.githubusercontent.com/${{ github.repository }}/${{ steps.up.outputs.sha }}/social"
-      - name: Pulizia dei post con gli orari più vecchi di un mese
+      - name: Pulizia dei post con gli orari e dei Reel più vecchi di un mese
         if: steps.plan.outputs.work != '2'
         continue-on-error: true
         env:
