@@ -522,6 +522,88 @@ def preview():
     print("work=2" if n else "work=0")
 
 
+# ---------- pulizia: post con gli orari più vecchi di un mese ----------
+GRAPH_DEL = "https://graph.facebook.com/v24.0"
+CLEAN_DAYS = 30
+CLEAN_MAX = 20  # cancellazioni al massimo per giorno, per andare piano
+
+
+def is_schedule_post(text):
+    """Solo i post con gli orari (weekend e Oggi in pista): dopo la gara non servono più.
+    Podi, statistiche, notizie e calendari restano."""
+    t = str(text or "")
+    return ": gli orari del weekend in ora italiana" in t or t.startswith("📺 Oggi in pista")
+
+
+def graph_get(url):
+    with urllib.request.urlopen(url, timeout=60) as r:
+        return json.loads(r.read())
+
+
+def graph_delete(obj_id, token):
+    req = urllib.request.Request(f"{GRAPH_DEL}/{obj_id}?access_token={urllib.parse.quote(token)}", method="DELETE")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(e.read().decode(errors="replace")) from None
+
+
+def old_schedule_posts(first_url, text_field, time_field, cutoff, pages=12):
+    out, url = [], first_url
+    for _ in range(pages):
+        data = graph_get(url)
+        for x in data.get("data") or []:
+            d = sc.parse(str(x.get(time_field, "")).replace("+0000", "+00:00"))
+            if d and d < cutoff and is_schedule_post(x.get(text_field)):
+                out.append(x)
+        url = (data.get("paging") or {}).get("next")
+        if not url:
+            break
+    return out
+
+
+def cleanup():
+    """Una volta al giorno cancella da Instagram e dalla Pagina Facebook i post con gli orari
+    pubblicati da più di un mese. Con --dry-run elenca soltanto, senza cancellare."""
+    token = os.environ.get("META_PAGE_TOKEN", "").strip()
+    dry = "--dry-run" in sys.argv
+    now = now_utc()
+    state = load_state() or {}
+    key = f"cleanup:{now.astimezone(sc.ROME):%Y%m%d}"
+    if not token or (key in state and not dry):
+        return
+    cutoff = now - timedelta(days=CLEAN_DAYS)
+    q = urllib.parse.quote(token)
+    found = []
+    try:
+        found += [("Instagram", x["id"], x.get("timestamp"), x.get("caption")) for x in old_schedule_posts(
+            f"{GRAPH}/{IG_USER}/media?fields=id,caption,timestamp&limit=50&access_token={q}", "caption", "timestamp", cutoff)]
+    except Exception as ex:
+        print(f"Pulizia Instagram: elenco non disponibile ({ex})", file=sys.stderr)
+    try:
+        found += [("Facebook", x["id"], x.get("created_time"), x.get("message")) for x in old_schedule_posts(
+            f"{GRAPH}/{FB_PAGE}/posts?fields=id,message,created_time&limit=50&access_token={q}", "message", "created_time", cutoff)]
+    except Exception as ex:
+        print(f"Pulizia Facebook: elenco non disponibile ({ex})", file=sys.stderr)
+    done = 0
+    for where, oid, when, text in found[:CLEAN_MAX]:
+        title = str(text or "").split("\n")[0][:80]
+        if dry:
+            print(f"da cancellare ({where}, {str(when)[:10]}): {title}")
+            continue
+        try:
+            graph_delete(oid, token)
+            done += 1
+            print(f"cancellato ({where}, {str(when)[:10]}): {title}")
+        except Exception as ex:
+            print(f"non cancellato ({where} {oid}): {ex}", file=sys.stderr)
+    print(f"Pulizia: {len(found)} post con orari più vecchi di {CLEAN_DAYS} giorni" + ("" if dry else f", cancellati {done}"))
+    if not dry and len(found) <= CLEAN_MAX:  # se ne restano altri, si continua al giro dopo
+        state[key] = now.isoformat()
+        save_state(state, now)
+
+
 def api(path, params, token):
     data = urllib.parse.urlencode({**params, "access_token": token}).encode()
     req = urllib.request.Request(f"{GRAPH}/{path}", data=data)
@@ -681,4 +763,4 @@ def publish():
 
 
 if __name__ == "__main__":
-    {"plan": plan, "publish": publish, "preview": preview}[sys.argv[1]]()
+    {"plan": plan, "publish": publish, "preview": preview, "cleanup": cleanup}[sys.argv[1]]()
