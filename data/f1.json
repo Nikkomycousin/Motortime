@@ -11,6 +11,16 @@
       "top": true
     },
     {
+      "id": "2026-12-29-sepang-smentisce-apertura",
+      "title": "Sepang smentisce: nessuna trattativa per ospitare il via del Mondiale 2027",
+      "summary": "Il circuito malese nega contatti per sostituire il Bahrain nei test o nella prima gara, dopo le voci legate alla sicurezza in Medio Oriente. Il calendario ufficiale resta invariato.",
+      "tag": "Calendario",
+      "source": "Motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
+      "published": "2026-12-29T12:39:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-ben-sulayem-tetto-ingaggi",
       "title": "Ben Sulayem vuole un limite agli ingaggi dei piloti: «Presto mi odieranno di nuovo»",
       "summary": "Al World Sports Summit di Dubai il presidente della FIA ha ipotizzato un freno agli stipendi, oggi esclusi dal tetto di spesa delle squadre. Per ora è solo un'idea: non ha indicato cifre né tempi.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
       "published": "2026-11-29T17:40:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-28-qatar-ferrari-quali",
-      "title": "Ferrari in quarta fila e oltre: Leclerc 7°, Hamilton 9° a Lusail",
-      "summary": "Le rosse non vanno oltre la settima e la nona posizione nelle qualifiche del Qatar, separate dalla Racing Bulls di Lindblad.",
-      "tag": "Ferrari",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
-      "published": "2026-11-28T19:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T18:48:00Z",
+    "updated": "2026-12-29T20:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

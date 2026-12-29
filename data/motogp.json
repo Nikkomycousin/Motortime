@@ -11,6 +11,16 @@
       "top": true
     },
     {
+      "id": "2026-12-29-bagnaia-sensazioni-aprilia-850",
+      "title": "Bagnaia, dall'Aprilia 850 i primi segnali positivi: ritrovate le sensazioni perse",
+      "summary": "Secondo indiscrezioni, nel test di Valencia il piemontese sarebbe tornato a capire le reazioni della moto, cosa che non gli riusciva più con le ultime Ducati. Per ora non ci sono sue dichiarazioni dirette.",
+      "tag": "Aprilia",
+      "source": "MotoGP News",
+      "url": "https://www.motogpnews.com/2026/12/29/francesco-bagnaia-privately-feels-aprilias-850cc-rediscovered-what-he-lost-on-a-ducati/",
+      "published": "2026-12-29T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-spettatori-2026-calo",
       "title": "MotoGP, pubblico in lieve calo nel 2026: 87.000 presenze in meno la domenica",
       "summary": "Il totale della stagione è di circa 3,6 milioni di spettatori, l'1,2% in meno del 2025, ma nel giorno di gara la flessione sale al 5,4%. In controtendenza Mugello e Misano, entrambi in crescita.",
@@ -789,20 +799,10 @@
       "url": "https://www.oasport.it/2026/11/motogp-festa-rimandata-per-marc-marquez-cosa-gli-serve-per-vincere-il-mondiale-domenica-22-novembre-a-portimao/",
       "published": "2026-11-21T16:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-21-aprilia-racing-titolo-team",
-      "title": "Aprilia Racing campione del mondo a squadre con un round d'anticipo",
-      "summary": "Con i punti raccolti da Bezzecchi e Martín nella Sprint di Portimão la squadra di Noale diventa irraggiungibile nella classifica dei team.",
-      "tag": "Aprilia",
-      "source": "Sportface",
-      "url": "https://news.sportface.it/motori/motogp/motogp-portogallo-2026-sprint-bezzecchi-marquez-aprilia-titolo-team/2832485",
-      "published": "2026-11-21T15:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T18:48:00Z",
+    "updated": "2026-12-29T20:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
