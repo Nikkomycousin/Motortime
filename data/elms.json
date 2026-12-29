@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-28-rockenfeller-ford-elms",
+      "title": "Rockenfeller: «L'anno in ELMS ha fatto crescere la squadra Hypercar della Ford»",
+      "summary": "La stagione con la Oreca #9 di Proton serviva soprattutto a preparare il debutto nel Mondiale Endurance. Il miglior risultato è stato il sesto posto di classe a Spa.",
+      "tag": "Team",
+      "source": "Sportscar365",
+      "url": "https://sportscar365.com/lemans/elms/rockenfeller-elms-program-elevated-ford-hypercar-effort-to-new-level",
+      "published": "2026-12-28T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-21-fenestraz-vector-hypercar",
       "title": "Fenestraz debutta in ELMS con Vector Sport: «Punto alla Hypercar»",
       "summary": "Nel 2027 dividerà la Oreca #7 LMP2 con Enea Frey e Jesse Carrasquedo Jr., continuando a correre in Super GT. Per lui è un passo verso il Mondiale Endurance.",
@@ -72,7 +82,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-28T23:48:00Z",
+    "updated": "2026-12-29T07:48:00Z",
     "nextGp": {
       "name": "4 Ore di Barcellona",
       "circuit": "Circuit de Barcelona-Catalunya",

@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-29-km-gara-2026",
+      "title": "Di Giannantonio il più instancabile: è suo il primato di chilometri in gara nel 2026",
+      "summary": "Il pilota Ducati guida la classifica delle distanze percorse in gara davanti a Jorge Martín e Brad Binder. Marc Márquez non compare tra i primi dieci.",
+      "tag": "Paddock",
+      "source": "Sky Sport",
+      "url": "https://sport.sky.it/motogp/2026/12/29/motogp-piloti-chilometri-percorsi-gara-2026-classifica",
+      "published": "2026-12-29T06:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-28-dovizioso-yamaha-prudenza-2027",
       "title": "Dovizioso prudente sulla Yamaha 2027: «Difficile lottare subito per il titolo»",
       "summary": "Il collaudatore accoglie con favore le nuove regole, ma ritiene improbabile che la Yamaha di Martín e Ogura possa puntare subito al Mondiale. Salirà sulla nuova 850 nei test di Sepang, a cavallo tra gennaio e febbraio.",
@@ -789,20 +799,10 @@
       "url": "https://www.oasport.it/2026/11/motogp-pole-e-record-della-pista-a-portimao-per-marco-bezzecchi-marquez-fa-il-massimo-martin-barcolla/",
       "published": "2026-11-21T11:40:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-20-portimao-practice-alex-marquez",
-      "title": "Portimão, Alex Márquez al rientro guida la Practice; Marc sesto, Martín in Q2 per un soffio",
-      "summary": "Al ritorno dall'infortunio il pilota Gresini ha firmato il miglior tempo del venerdì in Algarve. Il fratello Marc, a un passo dal titolo, è sesto e passa direttamente in Q2, mentre Martín ha strappato l'accesso diretto all'ultimo.",
-      "tag": "Gare",
-      "source": "Motorsport Week",
-      "url": "https://www.motorsportweek.com/2026/11/20/alex-marquez-tops-motogp-practice-in-portugal-as-jorge-martin-scrapes-into-q2/",
-      "published": "2026-11-20T16:15:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-28T23:48:00Z",
+    "updated": "2026-12-29T07:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

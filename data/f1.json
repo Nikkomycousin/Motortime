@@ -171,6 +171,16 @@
       "top": false
     },
     {
+      "id": "2026-12-26-film-f1-seguito-2029",
+      "title": "Il film sulla F1 avrà un seguito: Domenicali punta al 2029",
+      "summary": "Il numero uno della Formula 1 ha detto che si lavora già al secondo capitolo. Trama e cast, compreso il ritorno di Brad Pitt, non sono ancora ufficiali.",
+      "tag": "Paddock",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/f1-film-sequel-brad-pitt-2029-release/",
+      "published": "2026-12-26T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-25-fia-tombazis-energia-troppo-complessa",
       "title": "La FIA ammette: gestione dell'energia troppo complessa nella F1 2026",
       "summary": "Per Nikolas Tombazis la parte energetica delle monoposto è risultata molto più complicata di quanto la Federazione volesse. Il bilancio della stagione resta però positivo, e modifiche ai motori sono previste per il 2027 e il 2028.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.skysports.com/f1/news/13616749/george-russell-admits-feud-with-max-verstappen-is-avoidable-and-unnecessary-ahead-of-qatar-grand-prix",
       "published": "2026-11-26T16:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-26-leclerc-nessuna-clausola-prima-guida",
-      "title": "Leclerc in Qatar: «Nessuna clausola da prima guida», Hamilton: «Ci siamo parlati»",
-      "summary": "Nella conferenza del giovedì a Lusail Leclerc ha negato di avere un contratto che lo renda prima guida e ha detto di accettare le parole di Vasseur sui contatti con Hamilton. Il britannico assicura che tra i due non c'è tensione e che dopo Las Vegas si sono confrontati.",
-      "tag": "Ferrari",
-      "source": "Sky Sport",
-      "url": "https://sport.sky.it/formula-1/2026/11/26/formula-1-conferenza-gp-qatar-losail-live-streaming",
-      "published": "2026-11-26T14:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-28T23:48:00Z",
+    "updated": "2026-12-29T07:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
