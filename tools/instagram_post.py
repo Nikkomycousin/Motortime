@@ -273,6 +273,17 @@ def day_news_items(now, state):
     if not (12 <= loc.hour < 20):
         return []
     sid = f"daynews:{loc:%Y%m%d}"
+    if FB_CATCHUP and sid in state and "fb:" + sid not in state:  # recupero solo Facebook
+        x = next((n for n in (sc.load(k).get("news") or [] for k in MAIN) for n in n
+                  if f"newsid:{n.get('id')}" in state and state[f"newsid:{n.get('id')}"] == state[sid]), None)
+        if x:
+            key = next(k for k in MAIN if x in (sc.load(k).get("news") or []))
+            cap = (f"🗞️ {x['title']}\n\n{x['summary']}\n\nFonte: {x.get('source')}\n\n"
+                   "📲 Tutte le notizie, aggiornate ogni giorno: link in bio (motortimeitalia.it)"
+                   "\n🔔 Orari e risultati anche su Telegram @motortimeitalia\n\n" + ask("daynews", sid) + "\n\n" + TAGS[key])
+            return [{"sid": sid, "ig": False, "name": f"daynews-{key}-{loc:%Y%m%d}-fb", "kind": "daynews", "key": key,
+                     "news": {**x, "key": key}, "caption": cap}]
+        return []
     if sid in state or race_day(now):
         return []
     rank = {"f1": 0, "motogp": 1, "wec": 2}
