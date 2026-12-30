@@ -21,6 +21,16 @@
       "top": false
     },
     {
+      "id": "2026-12-30-las-vegas-2023-rimborsi-tifosi",
+      "title": "Las Vegas 2023, arrivano i rimborsi ai tifosi mandati via dalle libere",
+      "summary": "Partiti il 28 dicembre i pagamenti dell'accordo da circa 3 milioni di dollari per gli spettatori rimasti senza prove dopo l'incidente del tombino che danneggiò la Ferrari di Sainz. Gli organizzatori non hanno ammesso responsabilità.",
+      "tag": "Paddock",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/f1-fans-finally-reimbursed-from-3-million-pot-after-las-vegas-gp-fiasco",
+      "published": "2026-12-30T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-30-hamilton-sf27-evoluzione",
       "title": "Hamilton sulla SF-27: «Un'evoluzione, non una rivoluzione»",
       "summary": "L'inglese spera che la Ferrari 2027 conservi i pregi della SF-26, apprezzata soprattutto per il telaio. Il punto debole da correggere resta la potenza, che costa tempo in rettilineo.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.crash.net/f1/news/1111789/1/aston-martin-swaps-out-both-drivers-abu-dhabi-gp-fp1-amid-lance-stroll-back",
       "published": "2026-12-03T09:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-03-fia-procedura-partenza-sicurezza",
-      "title": "La FIA rafforza le procedure di sicurezza in partenza dopo l'episodio del Qatar",
-      "summary": "Dopo l'incidente che a Lusail ha coinvolto un commissario di pista, la Federazione ha rivisto le regole sulla fase di partenza delle gare: le modifiche saranno in vigore già ad Abu Dhabi.",
-      "tag": "Mondiale",
-      "source": "Scuderia Fans",
-      "url": "https://scuderiafans.com/fia-strengthens-f1-race-start-safety-procedures-after-qatar-gp-marshal-incident/",
-      "published": "2026-12-03T07:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-30T22:48:00Z",
+    "updated": "2026-12-30T23:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
