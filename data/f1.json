@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-30-verstappen-le-mans-vermeulen",
+      "title": "Verstappen a Le Mans? Il manager apre: «Solo al momento giusto»",
+      "summary": "Raymond Vermeulen non esclude una partecipazione alla 24 Ore, ma non c'è ancora nulla di deciso: serviranno l'occasione e il momento adatti. Per ora l'attenzione è sul debutto a Daytona, a fine gennaio.",
+      "tag": "Paddock",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/max-verstappen-manager-shares-clear-position-on-le-mans-entry",
+      "published": "2026-12-30T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-30-hamilton-sf27-evoluzione",
       "title": "Hamilton sulla SF-27: «Un'evoluzione, non una rivoluzione»",
       "summary": "L'inglese spera che la Ferrari 2027 conservi i pregi della SF-26, apprezzata soprattutto per il telaio. Il punto debole da correggere resta la potenza, che costa tempo in rettilineo.",
@@ -58,6 +68,16 @@
       "source": "Motorsport.com",
       "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
       "published": "2026-12-29T12:39:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-29-horner-ferrari-cifre-contratto",
+      "title": "Horner-Ferrari, le cifre della BBC: stipendio più basso che in Red Bull",
+      "summary": "Si parla di circa 5-6,7 milioni di sterline l'anno più un premio in caso di titolo, contro gli 8 milioni percepiti in passato. Non c'è alcun accordo: il vero nodo resta a chi dovrebbe rispondere.",
+      "tag": "Ferrari",
+      "source": "The Judge 13",
+      "url": "https://thejudge13.com/2026/12/29/ferrari-weigh-christian-horner-5-year-deal-with-e8m-salary-and-performance-bonus/",
+      "published": "2026-12-29T12:00:00Z",
       "top": false
     },
     {
@@ -1179,30 +1199,10 @@
       "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
       "published": "2026-12-02T15:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-02-vasseur-preview-abu-dhabi",
-      "title": "Vasseur verso Abu Dhabi: chiudere bene la stagione, poi i test con Beganovic",
-      "summary": "Il team principal Ferrari presenta l'ultima gara spiegando che le prove recenti hanno lasciato molti spunti su cui lavorare. Dopo il GP la squadra resterà a Yas Marina per i test, con Hamilton, Leclerc e il giovane Beganovic.",
-      "tag": "Ferrari",
-      "source": "AutoRacer.it",
-      "url": "https://autoracer.it/gp-abu-dhabi-2026-ferrari-preview-vasseur-test-beganovic/",
-      "published": "2026-12-02T11:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-02-verstappen-salta-test-abu-dhabi",
-      "title": "Verstappen non correrà il test post-stagione di Abu Dhabi",
-      "summary": "Dopo il Gran Premio finale Verstappen lascerà la Red Bull ad altri nel test di Yas Marina dedicato a gomme e giovani. La squadra ha già individuato chi guiderà la sua monoposto.",
-      "tag": "Red Bull",
-      "source": "f1ingenerale.com",
-      "url": "https://f1ingenerale.com/f1/news-f1-oggi/pillole-di-f1-hamilton-rinnova-al-ribasso-con-ferrari-e-si-prende-i-meriti-della-crescita-verstappen-salta-lultimo-appuntamento-della-stagione-le-notizie-di-oggi-2-dicembre/",
-      "published": "2026-12-02T07:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-30T13:48:00Z",
+    "updated": "2026-12-30T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

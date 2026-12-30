@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-30-fittipaldi-jr-ln4-fusion",
+      "title": "Fittipaldi Jr. con LN4 Fusion: la griglia della F2 2027 è completa",
+      "summary": "Il brasiliano, 18° al debutto nel 2026 con un podio nella Sprint di Madrid, affiancherà Oliver Goethe nella squadra di Lando Norris. Era l'ultimo sedile ancora libero.",
+      "tag": "Mercato",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/30/lando-norris-f2-team-line-up/",
+      "published": "2026-12-30T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-16-dunne-indycar-coyne-2027",
       "title": "Il campione F2 Alex Dunne va in IndyCar: nel 2027 correrà con Dale Coyne",
       "summary": "Senza un sedile in Formula 1, l'irlandese sbarca negli Stati Uniti: guiderà la Honda #18 per tutta la stagione, accanto al campione Indy NXT Nikita Johnson.",
@@ -362,7 +372,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-30T13:48:00Z",
+    "updated": "2026-12-30T18:48:00Z",
     "nextGp": {
       "name": "Round 1 · Bahrain 2027",
       "circuit": "Bahrain International Circuit",
