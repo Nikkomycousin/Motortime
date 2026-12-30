@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-30-hamilton-sf27-evoluzione",
+      "title": "Hamilton sulla SF-27: «Un'evoluzione, non una rivoluzione»",
+      "summary": "L'inglese spera che la Ferrari 2027 conservi i pregi della SF-26, apprezzata soprattutto per il telaio. Il punto debole da correggere resta la potenza, che costa tempo in rettilineo.",
+      "tag": "Ferrari",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-f1-2027-season-evolution",
+      "published": "2026-12-30T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-30-wache-degrado-rb22",
       "title": "Red Bull, Waché sul calo misterioso della RB22: «Non è ancora risolto»",
       "summary": "Il direttore tecnico ammette che la perdita di prestazione lamentata da Verstappen nel 2026 si è attenuata ma non è sparita. Dipenderebbe da più fattori legati all'equilibrio della vettura e resta una priorità in vista del 2027.",
@@ -308,6 +318,16 @@
       "source": "Motorsport.com",
       "url": "https://sports.yahoo.com/f1/articles/christian-horner-relaxes-ownership-demand-140002909.html",
       "published": "2026-12-24T14:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-24-mclaren-mcl41-indiscrezioni",
+      "title": "McLaren MCL41, le indiscrezioni: passo più lungo e nuovi rapporti del cambio",
+      "summary": "Per il 2027 la squadra di Woking lavorerebbe sui limiti della MCL40, dall'aerodinamica al peso. Le marce troppo corte impedivano di sfruttare fino in fondo il motore Mercedes; mancano conferme ufficiali.",
+      "tag": "McLaren",
+      "source": "Fuoripista",
+      "url": "https://fuoripista.net/2026/12/24/mclaren-mcl41-indiscrezioni-2027/",
+      "published": "2026-12-24T12:00:00Z",
       "top": false
     },
     {
@@ -1179,30 +1199,10 @@
       "url": "https://f1ingenerale.com/f1/news-f1-oggi/pillole-di-f1-hamilton-rinnova-al-ribasso-con-ferrari-e-si-prende-i-meriti-della-crescita-verstappen-salta-lultimo-appuntamento-della-stagione-le-notizie-di-oggi-2-dicembre/",
       "published": "2026-12-02T07:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-01-russell-salta-fp1-abu-dhabi",
-      "title": "Abu Dhabi, Russell non sarà in pista nelle prove libere 1",
-      "summary": "La Mercedes ha comunicato che il britannico cederà la sua vettura nella prima sessione di prove a Yas Marina. Russell tornerà al volante dalle libere 2, nel weekend in cui si gioca il terzo posto iridato.",
-      "tag": "Mercedes",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/f1/articles/russell-miss-opening-practice-session-160700492.html",
-      "published": "2026-12-01T16:07:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-01-hamilton-deficit-potenza",
-      "title": "Hamilton: la Ferrari paga ancora un gap di potenza su Mercedes e Red Bull",
-      "summary": "Alla vigilia dell'ultimo GP Hamilton ha spiegato quanto la power unit Ferrari resti indietro rispetto a Mercedes e Red Bull, un limite che pesa soprattutto sui rettilinei. Ad Abu Dhabi il britannico si gioca il terzo posto nel Mondiale.",
-      "tag": "Ferrari",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
-      "published": "2026-12-01T09:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-30T10:48:00Z",
+    "updated": "2026-12-30T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
