@@ -1,6 +1,36 @@
 {
   "news": [
     {
+      "id": "2026-12-30-wache-degrado-rb22",
+      "title": "Red Bull, Waché sul calo misterioso della RB22: «Non è ancora risolto»",
+      "summary": "Il direttore tecnico ammette che la perdita di prestazione lamentata da Verstappen nel 2026 si è attenuata ma non è sparita. Dipenderebbe da più fattori legati all'equilibrio della vettura e resta una priorità in vista del 2027.",
+      "tag": "Red Bull",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/",
+      "published": "2026-12-30T09:09:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-30-ben-sulayem-meno-gare",
+      "title": "Ben Sulayem: «Meno gare e più squadre» per la F1 del futuro",
+      "summary": "Il presidente della FIA ritiene pesante la logistica di 24 appuntamenti e preferirebbe un calendario più corto con dodici team, uno dei quali cinese. È una proposta: nessuna modifica è stata decisa.",
+      "tag": "Calendario",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/30/fia-president-outlines-desired-future-landscape-for-f1/",
+      "published": "2026-12-30T09:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-30-leclerc-no-aston-martin",
+      "title": "Leclerc avrebbe detto no a oltre 100 milioni dell'Aston Martin",
+      "summary": "Secondo indiscrezioni il monegasco ha rifiutato una ricca proposta della squadra di Lawrence Stroll per continuare a inseguire il titolo con la Ferrari. Né il pilota né l'Aston Martin hanno confermato.",
+      "tag": "Ferrari",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/en/formula-1-news/leclerc-ferrari-contract/",
+      "published": "2026-12-30T08:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-team-principal-top-10-2026",
       "title": "I team principal votano il migliore del 2026: vince Verstappen, Antonelli secondo",
       "summary": "Nel sondaggio anonimo di fine anno tra i capi delle 11 squadre l'olandese è primo per la sesta stagione di fila, davanti al campione del mondo. Completano i primi cinque Norris, Hamilton e Lawson; fuori dai dieci Piastri.",
@@ -1169,40 +1199,10 @@
       "url": "https://www.skysports.com/f1/news/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
       "published": "2026-12-01T09:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-30-terzo-posto-otto-punti",
-      "title": "Russell, Hamilton e Norris in otto punti: il terzo posto si decide ad Abu Dhabi",
-      "summary": "Dopo Lusail la lotta per il gradino più basso del podio mondiale è apertissima: Russell guida con 282 punti, Hamilton e Norris inseguono a 275 e 274. Ad Abu Dhabi si chiude anche la sfida a pari punti tra Red Bull e McLaren per il terzo posto costruttori.",
-      "tag": "Mondiale",
-      "source": "Grande Prêmio",
-      "url": "https://grandepremio.com/en/f1/eight-points-separate-russell-hamilton-and-norris-as-red-bull-and-mclaren-head-to-dramatic-f1-finale/",
-      "published": "2026-11-30T08:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-29-qatar-costruttori-pari",
-      "title": "Red Bull e McLaren a pari punti per il terzo posto tra i costruttori",
-      "summary": "Dopo Lusail le due squadre sono appaiate a 456 punti: tutto si decide ad Abu Dhabi, con Verstappen ormai sicuro del secondo posto tra i piloti.",
-      "tag": "Mondiale",
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/2026-f1-qatar-grand-prix-results",
-      "published": "2026-11-29T18:20:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-29-qatar-ferrari-gara",
-      "title": "Ferrari sesta e settima a Lusail: Hamilton precede Leclerc",
-      "summary": "Le rosse rimontano dalla quarta e quinta fila ma restano lontane dal podio, a circa un minuto dal vincitore.",
-      "tag": "Ferrari",
-      "source": "Motorsport Week",
-      "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
-      "published": "2026-11-29T18:10:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-30T07:48:00Z",
+    "updated": "2026-12-30T10:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
