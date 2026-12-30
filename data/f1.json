@@ -1,16 +1,6 @@
 {
   "news": [
     {
-      "id": "2026-12-29-ocon-haas-video",
-      "title": "Ocon fuori anche dai ricordi: la Haas non lo mostra nel video sul 2026",
-      "summary": "Nel filmato di fine anno pubblicato dalla squadra americana il francese, lasciato a piedi a stagione in corso, non compare mai: spazio soprattutto a Bearman e Câmara. Tra i tifosi non sono mancate le critiche.",
-      "tag": "Paddock",
-      "source": "Autosprint",
-      "url": "https://autosprint.it/news/formula1/2026/12/29-9413701/i_colpi_di_scena_del_2026_ocon_fuori_dalla_f1_e_haas_lo_ignora_anche_nel_video_tributo",
-      "published": "2026-12-29T12:00:00Z",
-      "top": false
-    },
-    {
       "id": "2026-12-29-team-principal-top-10-2026",
       "title": "I team principal votano il migliore del 2026: vince Verstappen, Antonelli secondo",
       "summary": "Nel sondaggio anonimo di fine anno tra i capi delle 11 squadre l'olandese è primo per la sesta stagione di fila, davanti al campione del mondo. Completano i primi cinque Norris, Hamilton e Lawson; fuori dai dieci Piastri.",
@@ -28,6 +18,26 @@
       "source": "Motorsport.com",
       "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
       "published": "2026-12-29T12:39:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-29-ferrari-sf27-progetto",
+      "title": "Ferrari, il progetto della SF-27 sarebbe già definito anche senza team principal",
+      "summary": "Secondo la stampa italiana il direttore tecnico Loïc Serra ha chiuso le ultime fasi del disegno della monoposto 2027 prima della pausa natalizia. Da Maranello non è arrivata alcuna conferma ufficiale.",
+      "tag": "Ferrari",
+      "source": "Scuderia Fans",
+      "url": "https://scuderiafans.com/ferrari-sf-27-reportedly-ready-as-loic-serra-completes-work-on-2027-f1-car-before-christmas/",
+      "published": "2026-12-29T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-29-ocon-haas-video",
+      "title": "Ocon fuori anche dai ricordi: la Haas non lo mostra nel video sul 2026",
+      "summary": "Nel filmato di fine anno pubblicato dalla squadra americana il francese, lasciato a piedi a stagione in corso, non compare mai: spazio soprattutto a Bearman e Câmara. Tra i tifosi non sono mancate le critiche.",
+      "tag": "Paddock",
+      "source": "Autosprint",
+      "url": "https://autosprint.it/news/formula1/2026/12/29-9413701/i_colpi_di_scena_del_2026_ocon_fuori_dalla_f1_e_haas_lo_ignora_anche_nel_video_tributo",
+      "published": "2026-12-29T12:00:00Z",
       "top": false
     },
     {
@@ -1189,20 +1199,10 @@
       "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
       "published": "2026-11-29T18:10:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-29-qatar-russell-detriti",
-      "title": "Russell, la pole sfuma per un cartello distrutto finito sulla Mercedes",
-      "summary": "Partito davanti a tutti, l'inglese ha raccolto pezzi di un segnale in polistirolo nelle prime fasi e ha dovuto accontentarsi del secondo posto.",
-      "tag": "Mercedes",
-      "source": "Mercedes-AMG F1",
-      "url": "https://www.mercedesamgf1.com/reports/race-report-eventful-sunday-in-doha",
-      "published": "2026-11-29T18:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-29T23:48:00Z",
+    "updated": "2026-12-30T07:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
