@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-30-adelaide-cantiere-arresto",
+      "title": "Adelaide, arrestato un uomo: è accusato di voler distruggere i mezzi del cantiere MotoGP",
+      "summary": "Secondo la polizia australiana un veterinario di 57 anni si sarebbe introdotto nei parchi dove nasce il circuito per danneggiare gli escavatori. Il giudice gli ha negato la libertà su cauzione: tornerà in aula ad aprile.",
+      "tag": "Paddock",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/news/1112459/1/australian-vet-arrested-over-adelaide-motogp-track-bomb-plot",
+      "published": "2026-12-30T13:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-30-yamaha-coppia-piu-punti",
       "title": "Yamaha, con Martín e Ogura la coppia 2027 da più punti: 741 nel 2026",
       "summary": "Sommando i risultati dell'ultima stagione, i due nuovi piloti Yamaha precedono la coppia Ducati Acosta-Fernández (642) e quella Aprilia Bezzecchi-Bagnaia (592). La casa giapponese riparte dall'ultimo posto tra i costruttori.",
@@ -789,20 +799,10 @@
       "url": "https://www.corsedimoto.com/motogp/aprilia-rimpianti-valencia-scherzetto-ducati-motogp",
       "published": "2026-11-23T06:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-22-zarco-long-lap-valencia",
-      "title": "Zarco penalizzato: Long Lap a Valencia per il contatto con Alex Márquez",
-      "summary": "I commissari hanno giudicato Zarco responsabile della collisione con Alex Márquez nel GP del Portogallo. Il pilota LCR Honda sconterà un Long Lap Penalty nella gara finale di Valencia.",
-      "tag": "Gare",
-      "source": "GPOne",
-      "url": "https://www.gpone.com/it/2026/11/22/motogp/johann-zarco-penalizzato-per-il-contatto-con-alex-marquez-long-lap-penalty-a-valencia.html",
-      "published": "2026-11-22T18:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-30T20:48:00Z",
+    "updated": "2026-12-30T22:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

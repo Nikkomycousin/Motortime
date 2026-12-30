@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-30-ferrari-academy-camara-beganovic",
+      "title": "Ferrari Academy, escono Câmara e Beganovic: tre volti nuovi per il 2027",
+      "summary": "La Ferrari saluta i due giovani: Câmara sarà titolare alla Haas, mentre Beganovic resta a Maranello come pilota di riserva e sviluppo. Nel vivaio entrano Alp Aksoy, Salim Hanna e Daniel Miron.",
+      "tag": "Ferrari",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/30/ferrari-academy-drivers-leave-f1-team/",
+      "published": "2026-12-30T16:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-30-verstappen-le-mans-vermeulen",
       "title": "Verstappen a Le Mans? Il manager apre: «Solo al momento giusto»",
       "summary": "Raymond Vermeulen non esclude una partecipazione alla 24 Ore, ma non c'è ancora nulla di deciso: serviranno l'occasione e il momento adatti. Per ora l'attenzione è sul debutto a Daytona, a fine gennaio.",
@@ -68,6 +78,16 @@
       "source": "Motorsport.com",
       "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
       "published": "2026-12-29T12:39:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-29-steiner-leclerc-bianchi",
+      "title": "Steiner punge Leclerc sulla vita a Maranello, il papà di Bianchi lo zittisce",
+      "summary": "L'ex capo della Haas dubita che stare vicino alla fabbrica rafforzi davvero il legame con la squadra. Philippe Bianchi, padre di Jules, ha difeso il monegasco sui social invitando Steiner a tacere.",
+      "tag": "Ferrari",
+      "source": "Formula1.it",
+      "url": "https://www.formula1.it/news/34944/1/steiner-critica-leclerc-la-famiglia-bianchi-interviene-e-scatena-i-fan",
+      "published": "2026-12-29T12:00:00Z",
       "top": false
     },
     {
@@ -1179,30 +1199,10 @@
       "url": "https://scuderiafans.com/fia-strengthens-f1-race-start-safety-procedures-after-qatar-gp-marshal-incident/",
       "published": "2026-12-03T07:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-03-ferrari-hamilton-leclerc-liberi",
-      "title": "Ad Abu Dhabi la Ferrari potrebbe lasciare liberi Hamilton e Leclerc di sfidarsi",
-      "summary": "Nell'ultima gara della stagione il muretto di Maranello valuta di non imporre gerarchie tra i due piloti, protagonisti nelle ultime settimane di una rivalità sempre più accesa.",
-      "tag": "Ferrari",
-      "source": "Scuderia Fans",
-      "url": "https://scuderiafans.com/ferrari-could-allow-lewis-hamilton-and-charles-leclerc-to-race-freely-at-abu-dhabi-gp/",
-      "published": "2026-12-03T07:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-02-abu-dhabi-temi-finale",
-      "title": "Abu Dhabi, i temi del gran finale: in palio il terzo posto piloti e costruttori",
-      "summary": "La F1 presenta i motivi di interesse dell'ultimo GP della stagione a Yas Marina: Russell, Hamilton e Norris si giocano il terzo posto tra i piloti, mentre Red Bull e McLaren sono appaiate nella lotta per il bronzo tra i costruttori.",
-      "tag": "Mondiale",
-      "source": "formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
-      "published": "2026-12-02T15:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-30T20:48:00Z",
+    "updated": "2026-12-30T22:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
