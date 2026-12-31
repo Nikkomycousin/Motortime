@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-31-norris-mbe",
+      "title": "Norris nominato MBE: re Carlo premia il campione del mondo 2025",
+      "summary": "Il pilota della McLaren è nella lista delle onorificenze britanniche di Capodanno, per i meriti nel motorsport e nella beneficenza. In passato lo stesso titolo era andato anche a Button, Coulthard e Hamilton.",
+      "tag": "McLaren",
+      "source": "The Race",
+      "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/",
+      "published": "2026-12-31T09:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-31-hamilton-regalo-dipendenti-ferrari",
       "title": "Hamilton, un cesto di Natale per i circa 1.600 dipendenti Ferrari",
       "summary": "Tè, biscotti, marmellata e un biglietto personale: il britannico ha fatto recapitare un cofanetto di Fortnum & Mason a tutto il personale di Maranello. Le stime della spesa superano i 110.000 euro.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.formula1.com/en/latest/article/weve-got-some-more-performance-to-find-hamilton-reflects-on-difficult-friday-for-ferrari-in-abu-dhabi.2rYF4nC2MEQtP5sHjT1N3o",
       "published": "2026-12-04T20:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-04-abu-dhabi-ferrari-mercedes-passo-gara",
-      "title": "Abu Dhabi, Ferrari e Mercedes dietro McLaren e Red Bull sul passo gara",
-      "summary": "Nelle simulazioni di gara del venerdì a Yas Marina McLaren e Red Bull hanno mostrato il ritmo migliore, con Mercedes e Ferrari più indietro. Hamilton ammette che alla Ferrari manca ancora prestazione da trovare prima delle qualifiche.",
-      "tag": "Ferrari",
-      "source": "The Race",
-      "url": "https://the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice",
-      "published": "2026-12-04T18:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T18:48:00Z",
+    "updated": "2026-12-31T20:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
