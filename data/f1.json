@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-31-piastri-calo-punti",
+      "title": "Piastri, il primato che nessuno vuole: 210 punti in meno rispetto al 2025",
+      "summary": "Da 410 a 200 punti e settimo posto finale: l'australiano della McLaren è il pilota con il calo più netto da una stagione all'altra. All'opposto c'è Antonelli, salito da 150 a 442 punti con il titolo mondiale.",
+      "tag": "McLaren",
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/oscar-piastri-collects-unwanted-accolade-as-king-kimi-rides-euphoric-rise",
+      "published": "2026-12-31T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-31-hamilton-regalo-dipendenti-ferrari",
       "title": "Hamilton, un cesto di Natale per i circa 1.600 dipendenti Ferrari",
       "summary": "Tè, biscotti, marmellata e un biglietto personale: il britannico ha fatto recapitare un cofanetto di Fortnum & Mason a tutto il personale di Maranello. Le stime della spesa superano i 110.000 euro.",
@@ -1189,20 +1199,10 @@
       "url": "https://the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice",
       "published": "2026-12-04T18:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-04-abu-dhabi-pl2-norris",
-      "title": "Abu Dhabi, Norris al comando nelle PL2: Verstappen secondo a 141 millesimi",
-      "summary": "Nella seconda sessione di prove libere a Yas Marina il campione McLaren ha preceduto Verstappen di poco più di un decimo. Sul passo gara la Ferrari è sembrata un gradino sotto McLaren, Red Bull e Mercedes.",
-      "tag": "Gare",
-      "source": "Motorsport Week",
-      "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
-      "published": "2026-12-04T14:15:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T13:48:00Z",
+    "updated": "2026-12-31T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
