@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-31-distacchi-vittorie-2026",
+      "title": "MotoGP 2026 sul filo: Álex Márquez vince per 41 millesimi, Bezzecchi per oltre 8 secondi",
+      "summary": "L'arrivo più stretto dell'anno è la Sprint di Catalogna, con Álex Márquez davanti ad Acosta; il più largo è quello di Bezzecchi nella Sprint di Portimão sull'umido (8,378 secondi). Marc Márquez ha vinto nove delle sue 17 corse con meno di 1,2 secondi di margine.",
+      "tag": "Gare",
+      "source": "Crash.net",
+      "url": "https://www.crash.net/motogp/news/1112372/1/2026-motogp-race-winning-margins-closest-finishes-and-biggest-victories",
+      "published": "2026-12-31T13:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-31-crutchlow-favoriti-moreira",
       "title": "Crutchlow sul 2027: Bezzecchi e Martín favoriti, Moreira la sorpresa",
       "summary": "L'ex pilota britannico mette i due ex compagni in Aprilia davanti a tutti nella corsa al titolo e invita a tenere d'occhio il brasiliano della Honda, che considera un talento fuori dal comune.",
@@ -789,20 +799,10 @@
       "url": "https://www.moto.it/news/una-bmw-m2-da-480-cv-in-palio-a-valencia-come-bezzecchi-puo-strappare-il-premio-a-marquez.html",
       "published": "2026-11-25T16:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-25-bezzecchi-cosa-non-ha-funzionato",
-      "title": "Bezzecchi rilegge la lotta al titolo: «È stato doloroso»",
-      "summary": "Alla vigilia di Valencia il pilota Aprilia ripercorre la sua stagione e spiega cosa gli è mancato nella corsa al mondiale vinto da Márquez.",
-      "tag": "Aprilia",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/motogp/news/1110837/1/marco-bezzecchis-painful-confession-about-motogp-championship-battle",
-      "published": "2026-11-25T11:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T22:48:00Z",
+    "updated": "2026-12-31T23:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
