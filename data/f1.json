@@ -51,6 +51,26 @@
       "top": false
     },
     {
+      "id": "2026-12-30-windsor-critica-elkann",
+      "title": "Windsor attacca Elkann: «Due errori» dietro la crisi della Ferrari",
+      "summary": "Per l'ex manager e giornalista Peter Windsor il presidente della Ferrari ha sbagliato a rompere una coppia di piloti stabile e a non ingaggiare Adrian Newey quando era possibile. A suo avviso è Elkann, più del team principal, a dover rispondere dei risultati.",
+      "tag": "Ferrari",
+      "source": "GPFans",
+      "url": "https://www.gpfans.com/en/f1-news/1094752/ferrari-f1-john-elkann-massive-mistakes-peter-windsor-analysis/",
+      "published": "2026-12-30T12:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-30-russell-avverte-mercedes-2027",
+      "title": "Russell avverte la Mercedes: «Aspettative realistiche», la minaccia è la Red Bull",
+      "summary": "Nonostante un 2026 dominato, George Russell invita la Mercedes a non dare nulla per scontato nel 2027. Il rivale che teme di più è la Red Bull, a suo parere competitiva su piste molto diverse e più costante nelle ultime gare.",
+      "tag": "Mercedes",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/george-russell-mercedes-2027-warning-torrid-season",
+      "published": "2026-12-30T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-30-de-meo-gucci-clienti",
       "title": "Gucci, bufera su de Meo per le frasi sui clienti: è lo sponsor Alpine 2027",
       "summary": "In un video diffuso online l'ex numero uno della Renault, oggi alla guida del gruppo Kering, parla in modo sprezzante dei clienti più ricchi del marchio. Sono arrivate le scuse; dal 2027 Gucci sarà title sponsor dell'Alpine.",
@@ -1179,30 +1199,10 @@
       "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
       "published": "2026-12-04T14:15:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-04-abu-dhabi-pl1-verstappen",
-      "title": "Abu Dhabi, Verstappen il più veloce nelle PL1 davanti alle due Ferrari",
-      "summary": "Nel primo turno di libere a Yas Marina Verstappen ha chiuso in testa con margine, con le due Ferrari alle sue spalle. Antonelli ha svolto un turno di lavoro in chiave 2027.",
-      "tag": "Gare",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/12/f1-risultati-e-classifica-fp1-gp-abu-dhabi-2026-verstappen-davanti-alle-ferrari-antonelli-osserva/",
-      "published": "2026-12-04T10:40:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-03-hamilton-leclerc-ordini-abu-dhabi",
-      "title": "Hamilton e gli ordini di squadra: «Ho un mio piano». Leclerc: «È tutto chiaro»",
-      "summary": "Nel giovedì di Yas Marina Hamilton ha spiegato di non volere ordini di scuderia come regola e di avere in mente un modo per evitare nuovi contatti con il compagno. Leclerc ha detto che con la Ferrari la situazione per l'ultima gara è stata chiarita, senza entrare nei dettagli.",
-      "tag": "Ferrari",
-      "source": "formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
-      "published": "2026-12-03T15:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T10:48:00Z",
+    "updated": "2026-12-31T13:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

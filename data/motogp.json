@@ -231,6 +231,16 @@
       "top": false
     },
     {
+      "id": "2026-12-24-martin-record-sprint-marquez",
+      "title": "Martín a caccia dei record di Márquez nelle Sprint: gli mancano sei vittorie",
+      "summary": "Jorge Martín comincerà il 2027 con 20 Sprint vinte contro le 25 di Marc Márquez e 40 podi contro 43. Il primato dei podi potrebbe cadere già al quarto sabato di gara della stagione.",
+      "tag": "Mondiale",
+      "source": "Grande Prêmio",
+      "url": "https://grandepremio.com/en/motogp/martin-needs-six-wins-to-break-a-marc-marquez-record-that-could-fall-before-june/",
+      "published": "2026-12-24T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-gonzalez-supersport-300",
       "title": "González, un primato in MotoGP: è il primo pilota arrivato dalla Supersport 300",
       "summary": "Lo spagnolo, iridato della Supersport 300 nel 2019 e della Moto2 nel 2026, nel 2027 debutterà in MotoGP con l'Aprilia del team Trackhouse.",
@@ -789,20 +799,10 @@
       "url": "https://www.crash.net/motogp/news/1110859/1/motogp-valencia-every-rider-changing-team-or-starting-their-final-race",
       "published": "2026-11-24T12:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-24-martin-bezzecchi-sfida-secondo-posto",
-      "title": "Valencia, Martín e Bezzecchi si giocano il secondo posto: solo due punti tra loro",
-      "summary": "Con il titolo già a Márquez, l'ultimo round decide la piazza d'onore: Martín ha appena due lunghezze di vantaggio sul compagno Bezzecchi, reduce dal tris di Portimão.",
-      "tag": "Aprilia",
-      "source": "grandepremio.com",
-      "url": "https://grandepremio.com/en/motogp/martin-and-bezzecchi-face-explosive-valencia-showdown-with-just-two-points-between-them/",
-      "published": "2026-11-24T08:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T10:48:00Z",
+    "updated": "2026-12-31T13:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
