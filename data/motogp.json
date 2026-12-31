@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-31-adelaide-ricerche-cantiere",
+      "title": "Adelaide, nessun'altra prova nel cantiere MotoGP: lavori di nuovo al via il 4 gennaio",
+      "summary": "La polizia ha ricontrollato l'area con artificieri e cani senza trovare altro materiale, e precisa che il caso riguarda un presunto tentativo di incendiare i mezzi, non una bomba. L'uomo accusato resta in custodia e tornerà in tribunale ad aprile.",
+      "tag": "Calendario",
+      "source": "ABC News",
+      "url": "https://abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820",
+      "published": "2026-12-31T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-31-guidotti-fernandez-prima-offerta-ducati",
       "title": "Guidotti: «Raúl Fernández aveva rifiutato la prima offerta Ducati»",
       "summary": "Il responsabile di Trackhouse ricostruisce la trattativa: lo spagnolo, sotto contratto fino al 2028, era poi disposto a pagare di tasca propria la rottura. Il team ha preferito trattare direttamente con la Ducati.",
@@ -789,20 +799,10 @@
       "url": "https://www.crash.net/motogp/news/1110837/1/marco-bezzecchis-painful-confession-about-motogp-championship-battle",
       "published": "2026-11-25T11:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-25-vinales-salta-valencia",
-      "title": "Viñales non ci sarà neanche a Valencia: in Tech3 torna Pol Espargaró",
-      "summary": "Maverick Viñales salterà anche l'ultimo appuntamento della stagione al Ricardo Tormo, chiudendo in anticipo il suo 2026. Al suo posto sulla KTM del team Tech3 correrà ancora Pol Espargaró.",
-      "tag": "Team",
-      "source": "Moto.it",
-      "url": "https://www.moto.it/MotoGP/maverick-vinales-addio-motogp-saltera-anche-ultimo-gp-stagione-valencia.html",
-      "published": "2026-11-25T09:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T20:48:00Z",
+    "updated": "2026-12-31T22:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
