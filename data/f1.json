@@ -1,6 +1,36 @@
 {
   "news": [
     {
+      "id": "2026-12-31-hamilton-regalo-dipendenti-ferrari",
+      "title": "Hamilton, un cesto di Natale per i circa 1.600 dipendenti Ferrari",
+      "summary": "Tè, biscotti, marmellata e un biglietto personale: il britannico ha fatto recapitare un cofanetto di Fortnum & Mason a tutto il personale di Maranello. Le stime della spesa superano i 110.000 euro.",
+      "tag": "Ferrari",
+      "source": "Automoto.it",
+      "url": "https://www.automoto.it/formula1/f1-lewis-hamilton-regalo-natale-ferrari-1600-dipendenti-maranello.html",
+      "published": "2026-12-31T08:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-31-ferrari-vigna-horner-dimissioni",
+      "title": "Ferrari, indiscrezione su Vigna: pronto a lasciare se arriva Horner",
+      "summary": "Secondo Il Giornale l'amministratore delegato preferirebbe una soluzione interna e avrebbe minacciato le dimissioni in caso di scelta del britannico. Non ci sono conferme ufficiali.",
+      "tag": "Ferrari",
+      "source": "Il Giornale",
+      "url": "https://www.ilgiornale.it/news/motori/ferrari-polveriera-in-attesa-del-botto-dinizio-anno/",
+      "published": "2026-12-31T07:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-30-antonelli-aips-atleta-anno",
+      "title": "Antonelli atleta dell'anno per la stampa mondiale: è il primo italiano",
+      "summary": "Il campione del mondo vince il sondaggio AIPS con 742 punti, davanti a Harry Kane (720) e Mondo Duplantis (570). Hanno votato 757 giornalisti di 130 Paesi.",
+      "tag": "Mondiale",
+      "source": "Formula1.it",
+      "url": "https://www.formula1.it/news/34964/1/kimi-antonelli-nella-storia-e-il-miglior-atleta-maschile-aips-del-2026",
+      "published": "2026-12-30T18:00:00Z",
+      "top": true
+    },
+    {
       "id": "2026-12-30-ferrari-academy-camara-beganovic",
       "title": "Ferrari Academy, escono Câmara e Beganovic: tre volti nuovi per il 2027",
       "summary": "La Ferrari saluta i due giovani: Câmara sarà titolare alla Haas, mentre Beganovic resta a Maranello come pilota di riserva e sviluppo. Nel vivaio entrano Alp Aksoy, Salim Hanna e Daniel Miron.",
@@ -218,7 +248,7 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/breaking-red-bull-fends-off-rivals-with-major-contract-extensions",
       "published": "2026-12-28T12:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-28-f1-2027-che-verra",
@@ -288,7 +318,7 @@
       "source": "Tuttosport",
       "url": "https://www.tuttosport.com/news/formula-1/2026/12/27-153539502/ci_ho_pensato_davvero_questo_il_mio_ultimo_anno_verstappen_il_clamoroso_retroscena",
       "published": "2026-12-27T12:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-27-vermeulen-verstappen-daytona",
@@ -578,7 +608,7 @@
       "source": "AutoRacer",
       "url": "https://autoracer.it/f1-colloqui-avviati-tra-la-ferrari-e-christian-horner/",
       "published": "2026-12-22T09:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-22-verstappen-hart-stile",
@@ -708,7 +738,7 @@
       "source": "Formula1.com",
       "url": "https://formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
       "published": "2026-12-18T15:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-17-cadillac-proprietari-fuori-indagine-usa",
@@ -768,7 +798,7 @@
       "source": "RacingNews365",
       "url": "https://racingnews365.com/ferrari-confirm-2027-f1-launch-date-and-car-name",
       "published": "2026-12-16T17:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-17-vigna-ferrari-leadership",
@@ -848,7 +878,7 @@
       "source": "Ferrari",
       "url": "https://www.ferrari.com/it-IT/formula1/articles/2026-vasseur-press-release",
       "published": "2026-12-14T10:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-13-aston-martin-chiude-con-ondas",
@@ -878,7 +908,7 @@
       "source": "Sky Sports",
       "url": "https://www.skysports.com/f1/news/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
       "published": "2026-12-12T14:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-12-mclaren-mercedes-v8-2030",
@@ -898,7 +928,7 @@
       "source": "F1i",
       "url": "https://f1i.com/news/522682-fia-rejects-mclarens-right-of-review-request-for-norris-penalty.html",
       "published": "2026-12-12T09:00:00Z",
-      "top": true
+      "top": false
     },
     {
       "id": "2026-12-11-norris-revisione-verdetto-sabato",
@@ -1169,40 +1199,10 @@
       "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
       "published": "2026-12-03T15:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-03-verstappen-daytona-per-vincere",
-      "title": "Verstappen: «Alla 24 Ore di Daytona vado per vincere»",
-      "summary": "Nel giovedì di Abu Dhabi l'olandese ha confermato le ambizioni per la sua partecipazione alla classica endurance di gennaio, commentando anche le esperienze di Antonelli al Nordschleife.",
-      "tag": "Paddock",
-      "source": "OA Sport",
-      "url": "https://www.oasport.it/2026/12/f1-max-verstappen-andro-alla-24-ore-di-daytona-per-vincere-su-antonelli-al-nordschleife/amp/",
-      "published": "2026-12-03T13:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-03-antonelli-endurance-verstappen-2028",
-      "title": "Antonelli: in coppia con Verstappen nell'endurance non nel 2027, forse nel 2028",
-      "summary": "Il pilota Mercedes ha spiegato in conferenza stampa che un programma endurance condiviso con Verstappen non sarà possibile la prossima stagione, ma potrebbe concretizzarsi nel 2028.",
-      "tag": "Mercedes",
-      "source": "Sky Sport",
-      "url": "https://sport.sky.it/formula-1/2026/12/03/formula-1-conferenza-gp-abu-dhabi-yas-marina-live-streaming",
-      "published": "2026-12-03T12:30:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-03-norris-riprenderci-mondiale-2027",
-      "title": "Norris guarda già al 2027: «Vogliamo riprenderci il titolo»",
-      "summary": "Alla vigilia dell'ultima gara il pilota McLaren ha indicato nella riconquista del Mondiale l'obiettivo per la prossima stagione.",
-      "tag": "McLaren",
-      "source": "Formula1.it",
-      "url": "https://www.formula1.it/news/34401/1/norris-guarda-al-2027-vogliamo-riprenderci-il-mondiale",
-      "published": "2026-12-03T12:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T07:48:00Z",
+    "updated": "2026-12-31T10:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2026-12-31-guidotti-fernandez-prima-offerta-ducati",
+      "title": "Guidotti: «Raúl Fernández aveva rifiutato la prima offerta Ducati»",
+      "summary": "Il responsabile di Trackhouse ricostruisce la trattativa: lo spagnolo, sotto contratto fino al 2028, era poi disposto a pagare di tasca propria la rottura. Il team ha preferito trattare direttamente con la Ducati.",
+      "tag": "Mercato",
+      "source": "Grande Prêmio",
+      "url": "https://grandepremio.com/es/motogp/francesco-guidotti-trackhouse-primera-oferta-raul-fernandez-ducati-2026",
+      "published": "2026-12-31T08:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-31-ducati-101-vittorie-era-1000",
+      "title": "Ducati regina dell'era 1000: 101 vittorie su 280 gare, Honda ferma a 86",
+      "summary": "Dal 2012 al 2026 la casa di Borgo Panigale è quella che ha vinto di più, Sprint escluse, pur avendo aspettato fino all'Austria 2016 per il primo successo. Terza la Yamaha con 59.",
+      "tag": "Ducati",
+      "source": "Grande Prêmio",
+      "url": "https://grandepremio.com/en/motogp/ducati-went-81-races-without-a-win-and-still-ended-motogps-1000cc-era-ahead-of-honda/",
+      "published": "2026-12-31T07:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-30-adelaide-cantiere-arresto",
       "title": "Adelaide, arrestato un uomo: è accusato di voler distruggere i mezzi del cantiere MotoGP",
       "summary": "Secondo la polizia australiana un veterinario di 57 anni si sarebbe introdotto nei parchi dove nasce il circuito per danneggiare gli escavatori. Il giudice gli ha negato la libertà su cauzione: tornerà in aula ad aprile.",
@@ -779,30 +799,10 @@
       "url": "https://grandepremio.com/en/motogp/martin-and-bezzecchi-face-explosive-valencia-showdown-with-just-two-points-between-them/",
       "published": "2026-11-24T08:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-23-martin-orgoglioso-sfida-marquez",
-      "title": "Martín orgoglioso della sfida con Márquez: «Tornerò a vincere il titolo»",
-      "summary": "Il pilota Aprilia, vicecampione con un round ancora da correre, rivendica la lotta mondiale con Márquez e promette di riprovarci nel 2027 per riprendersi il numero uno.",
-      "tag": "Aprilia",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/motogp/news/1110827/1/jorge-martin-proud-motogp-title-fight-marc-marquez-vows-put-my-name-trophy",
-      "published": "2026-11-23T07:30:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-11-23-aprilia-rimpianti-valencia",
-      "title": "Aprilia tra rimpianti e ambizioni: a Valencia può ancora pungere Ducati",
-      "summary": "Dopo la tripletta di Portimão a Noale si ripensa ai punti lasciati per strada in stagione, ma nell'ultimo round la casa veneta può ancora giocare un brutto scherzo alla Ducati campione.",
-      "tag": "Aprilia",
-      "source": "Corsedimoto",
-      "url": "https://www.corsedimoto.com/motogp/aprilia-rimpianti-valencia-scherzetto-ducati-motogp",
-      "published": "2026-11-23T06:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2026-12-31T07:48:00Z",
+    "updated": "2026-12-31T10:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

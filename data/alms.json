@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2026-12-29-petrolife-le-mans-equipaggio-malese",
+      "title": "Petrolife sogna Le Mans con un equipaggio tutto malese",
+      "summary": "La squadra della Mercedes-AMG #7 cerca sponsor locali per schierare solo piloti di casa alla 24 Ore. Vincere il titolo GT3 varrebbe l'invito: restano i round di Jerez e Portimão.",
+      "tag": "Team",
+      "source": "Malay Mail",
+      "url": "https://www.malaymail.com/news/sports/2026/12/29/malaysias-petrolife-racing-eyes-le-mans-with-all-malaysian-line-up-but-needs-local-sponsors/248836",
+      "published": "2026-12-29T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-11-15-proton-garage59-vincono-classi-gara2",
       "title": "Gara 2: Proton vince in LMP2 su CLX, la McLaren di Garage 59 si prende la GT3",
       "summary": "Nella seconda gara di Le Castellet la Oreca #11 di Proton Competition supera la concorrenza di CLX Motorsport, mentre in GT3 il successo va alla McLaren #58 di Garage 59.",
@@ -52,7 +62,7 @@
     }
   ],
   "info": {
-    "updated": "2026-12-31T07:48:00Z",
+    "updated": "2026-12-31T10:48:00Z",
     "nextGp": {
       "name": "4 Ore di Jerez – Gara 1",
       "circuit": "Circuito de Jerez",
