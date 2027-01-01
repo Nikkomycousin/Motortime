@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2027-01-01-trackhouse-presentazione",
+      "title": "Trackhouse apre le presentazioni 2027: appuntamento al 14 gennaio",
+      "summary": "Il team satellite Aprilia ha fissato la data in cui mostrerà la livrea e la coppia formata da Enea Bastianini e dal campione Moto2 Manuel González. La sede non è ancora nota; lo shakedown di Sepang è in programma il 29 e 30 gennaio.",
+      "tag": "Team",
+      "source": "Corsedimoto",
+      "url": "https://www.corsedimoto.com/en/motogp/motogp-2027-trackhouse-kicks-things-off-the-presentation-schedule",
+      "published": "2027-01-01T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-31-distacchi-vittorie-2026",
       "title": "MotoGP 2026 sul filo: Álex Márquez vince per 41 millesimi, Bezzecchi per oltre 8 secondi",
       "summary": "L'arrivo più stretto dell'anno è la Sprint di Catalogna, con Álex Márquez davanti ad Acosta; il più largo è quello di Bezzecchi nella Sprint di Portimão sull'umido (8,378 secondi). Marc Márquez ha vinto nove delle sue 17 corse con meno di 1,2 secondi di margine.",
@@ -789,20 +799,10 @@
       "url": "https://www.motogp.com/en/news/2026/11/25/bagnaia-sidelined-from-valencia-lecuona-to-stand-in/1268169",
       "published": "2026-11-25T18:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-25-bmw-m-award-valencia",
-      "title": "BMW M Award, a Valencia si decide il premio delle qualifiche: Bezzecchi insegue Márquez",
-      "summary": "L'ultimo weekend della stagione assegna anche la BMW M2 destinata al miglior qualificato dell'anno. Márquez è in testa alla graduatoria, ma Bezzecchi può ancora sorpassarlo con un sabato da protagonista a Valencia.",
-      "tag": "Paddock",
-      "source": "Moto.it",
-      "url": "https://www.moto.it/news/una-bmw-m2-da-480-cv-in-palio-a-valencia-come-bezzecchi-puo-strappare-il-premio-a-marquez.html",
-      "published": "2026-11-25T16:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-01T13:48:00Z",
+    "updated": "2027-01-01T18:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",

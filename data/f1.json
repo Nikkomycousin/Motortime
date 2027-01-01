@@ -331,6 +331,16 @@
       "top": false
     },
     {
+      "id": "2026-12-27-antonelli-superlicenza",
+      "title": "Superlicenza, il titolo costa caro: per Antonelli stimati oltre 1,1 milioni di euro",
+      "summary": "Il conto si basa sui 442 punti del 2026 e su tariffe non ufficiali: secondo altre ricostruzioni, il nuovo Patto della Concordia potrebbe sostituire il sistema a punti con una quota uguale per tutti.",
+      "tag": "Paddock",
+      "source": "Sport e Finanza",
+      "url": "https://www.sportefinanza.it/2026/12/27/superlicenza-f1-2027-costo-piloti/",
+      "published": "2026-12-27T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-27-wolff-mercedes-traiettoria",
       "title": "Wolff avverte la Mercedes: «Andamento preoccupante» nonostante i due titoli",
       "summary": "Il team principal guarda al finale di stagione altalenante: molto bene in Qatar, meno nelle gare precedenti. Il timore è che i rivali, già cresciuti nella seconda parte dell'anno, si avvicinino ancora nel 2027.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q",
       "published": "2026-12-05T15:05:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-05-abu-dhabi-pl3-norris",
-      "title": "Abu Dhabi, PL3: Norris davanti a Russell e Piastri, guai per Verstappen",
-      "summary": "Nell'ultima sessione di prove libere della stagione Lando Norris firma il miglior tempo, precedendo George Russell e Oscar Piastri. Turno complicato per Max Verstappen, frenato da un problema sulla sua Red Bull.",
-      "tag": "Gare",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
-      "published": "2026-12-05T11:45:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-01T13:48:00Z",
+    "updated": "2027-01-01T18:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
