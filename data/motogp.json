@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2027-01-01-honda-richiamo-moreira",
+      "title": "Honda, richiamo formale a Moreira per l'incidente della vigilia di Natale",
+      "summary": "La HRC definisce inaccettabile guidare dopo aver bevuto e ha chiesto misure perché non si ripeta. Altri provvedimenti saranno valutati dopo aver letto il rapporto ufficiale della polizia.",
+      "tag": "Paddock",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/general/articles/honda-issues-formal-warning-motogp-211432554.html",
+      "published": "2027-01-01T21:14:00Z",
+      "top": true
+    },
+    {
       "id": "2027-01-01-trackhouse-presentazione",
       "title": "Trackhouse apre le presentazioni 2027: appuntamento al 14 gennaio",
       "summary": "Il team satellite Aprilia ha fissato la data in cui mostrerà la livrea e la coppia formata da Enea Bastianini e dal campione Moto2 Manuel González. La sede non è ancora nota; lo shakedown di Sepang è in programma il 29 e 30 gennaio.",
@@ -789,20 +799,10 @@
       "url": "https://www.motogp.com/en/news/2026/11/26/media-day-dispatch-one-last-hurrah-ahead-of-2026s-final-round/1268361",
       "published": "2026-11-26T14:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-25-bagnaia-salta-valencia",
-      "title": "Bagnaia salta anche Valencia: niente ultima gara in Ducati, c'è ancora Lecuona",
-      "summary": "Il piede fratturato non è ancora guarito e Bagnaia non prenderà parte al GP di Valencia, chiudendo così senza correre la sua avventura in Ducati. Al fianco di Márquez nel box ufficiale tornerà Iker Lecuona, già al via a Portimão.",
-      "tag": "Ducati",
-      "source": "motogp.com",
-      "url": "https://www.motogp.com/en/news/2026/11/25/bagnaia-sidelined-from-valencia-lecuona-to-stand-in/1268169",
-      "published": "2026-11-25T18:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-01T20:48:00Z",
+    "updated": "2027-01-01T22:48:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
