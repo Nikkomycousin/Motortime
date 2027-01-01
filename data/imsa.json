@@ -11,6 +11,16 @@
       "top": false
     },
     {
+      "id": "2026-12-30-daytona-infield-esaurito",
+      "title": "Daytona, interno pista esaurito: non era mai successo in 65 edizioni",
+      "summary": "Per la 24 Ore di fine gennaio non ci sono più biglietti con accesso all'interno del circuito e al paddock: restano solo i posti in tribuna. La richiesta è cresciuta dopo l'annuncio della presenza di Verstappen.",
+      "tag": "Gare",
+      "source": "IMSA.com",
+      "url": "https://www.imsa.com/news/2026/december/30/fans-make-history-2027-rolex-24-at-daytona-infield-admission-sells-out-for-first-time-ever",
+      "published": "2026-12-30T17:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-29-will-power-13-autosport-daytona",
       "title": "Will Power correrà a Daytona con la Corvette #13 di 13 Autosport",
       "summary": "L'australiano prende il posto di Mathieu Jaminet e dividerà la vettura GTD con Fidani, Bell e Kern. Sarà la sua seconda 24 Ore di Daytona.",
@@ -281,7 +291,7 @@
     }
   ],
   "info": {
-    "updated": "2027-01-01T07:48:00Z",
+    "updated": "2027-01-01T10:48:00Z",
     "nextGp": {
       "name": "24 Ore di Daytona",
       "circuit": "Daytona International Speedway",
