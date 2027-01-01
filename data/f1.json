@@ -11,6 +11,36 @@
       "top": false
     },
     {
+      "id": "2026-12-31-antonelli-concentrazione-titolo",
+      "title": "Antonelli: «Con il titolo già vinto ho perso un po' di concentrazione»",
+      "summary": "Il campione del mondo ammette che chiudere i conti in Messico, con quattro gare d'anticipo, gli ha tolto intensità. Collega a questo l'errore in Brasile, dove è finito in testacoda mentre era al comando.",
+      "tag": "Mercedes",
+      "source": "Motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/",
+      "published": "2026-12-31T17:00:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-31-tifosi-ferrari-vigna-horner",
+      "title": "Ferrari, i tifosi contro Vigna sui social: in tanti chiedono Horner",
+      "summary": "Circa duemila commenti sotto un post dell'amministratore delegato, molti dei quali ne invocano le dimissioni. La protesta nasce dalle voci, mai confermate, sulla sua opposizione all'arrivo del britannico.",
+      "tag": "Ferrari",
+      "source": "GPblog",
+      "url": "https://www.gpblog.com/en/news/ferrari-fans-flood-ceos-instagram-with-calls-to-resign-over-horner-saga",
+      "published": "2026-12-31T16:30:00Z",
+      "top": false
+    },
+    {
+      "id": "2026-12-31-bortoleto-bilancio-audi",
+      "title": "Bortoleto promuove il debutto dell'Audi: «Meglio di quanto si aspettassero tutti»",
+      "summary": "Secondo il brasiliano la squadra avrebbe potuto ritrovarsi in fondo alla griglia, invece ha chiuso ottava con 29 punti, tre meno della Haas. Tra i progressi indica il passo gara e le partenze.",
+      "tag": "Team",
+      "source": "Motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/",
+      "published": "2026-12-31T15:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-31-piastri-calo-punti",
       "title": "Piastri, il primato che nessuno vuole: 210 punti in meno rispetto al 2025",
       "summary": "Da 410 a 200 punti e settimo posto finale: l'australiano della McLaren è il pilota con il calo più netto da una stagione all'altra. All'opposto c'è Antonelli, salito da 150 a 442 punti con il titolo mondiale.",
@@ -1169,40 +1199,10 @@
       "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
       "published": "2026-12-06T14:40:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-05-abu-dhabi-ferrari-qualifiche",
-      "title": "Ferrari, qualifica dai due volti: Hamilton sesto, Leclerc ottavo",
-      "summary": "A Yas Marina i due piloti della Rossa hanno letto la sessione in modo opposto: Hamilton soddisfatto di aver estratto il massimo, Leclerc più deluso per il distacco dai primi.",
-      "tag": "Ferrari",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
-      "published": "2026-12-05T16:30:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-05-antonelli-prima-fila-abu-dhabi",
-      "title": "Antonelli in prima fila ad Abu Dhabi: «Contento della reazione della squadra»",
-      "summary": "Il campione del mondo partirà secondo nell'ultima gara della stagione e ha elogiato i passi avanti fatti dalla Mercedes dopo un venerdì difficile.",
-      "tag": "Mercedes",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC",
-      "published": "2026-12-05T16:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-05-abu-dhabi-pole-hadjar",
-      "title": "Abu Dhabi, prima pole in carriera per Hadjar: dietro le due Mercedes",
-      "summary": "Isack Hadjar firma la pole nell'ultima qualifica dell'anno a Yas Marina, precedendo Antonelli e Russell. Verstappen parte quarto, Piastri quinto davanti a Hamilton.",
-      "tag": "Gare",
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q",
-      "published": "2026-12-05T15:05:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-01T18:48:00Z",
+    "updated": "2027-01-01T20:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
