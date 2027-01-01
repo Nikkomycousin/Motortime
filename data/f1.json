@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2027-01-01-regole-2027-novita",
+      "title": "F1 2027, cosa cambia: gare più corte e meno peso all'elettrico",
+      "summary": "La distanza dei GP scende da 305 a 290 km, con Monaco che resta a 260. La potenza massima del motore termico sale e quella dell'ibrido cala: è il primo passo per ridurre la dipendenza dall'energia elettrica.",
+      "tag": "Mondiale",
+      "source": "RaceFans",
+      "url": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/",
+      "published": "2027-01-01T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2027-01-01-wheatley-aston-martin",
       "title": "Aston Martin, comincia l'era Wheatley: dal 1° gennaio è il team principal",
       "summary": "Scatta oggi l'incarico annunciato a dicembre: l'ex Red Bull e Audi si occuperà soprattutto della squadra in pista e farà riferimento ad Adrian Newey, che resta alla guida tecnica. Il team riparte dal decimo posto tra i costruttori nel 2026.",
@@ -1189,20 +1199,10 @@
       "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
       "published": "2026-12-06T17:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-06-abu-dhabi-verstappen-vince",
-      "title": "Abu Dhabi, Verstappen chiude il 2026 vincendo davanti a Piastri e Antonelli",
-      "summary": "Nell'ultima gara della stagione l'olandese ha preso il comando e resistito a Piastri nel finale. Antonelli, già campione, completa il podio; Ferrari sesta e settima.",
-      "tag": "Gare",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
-      "published": "2026-12-06T14:40:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-01T22:48:00Z",
+    "updated": "2027-01-01T23:50:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

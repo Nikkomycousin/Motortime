@@ -11,6 +11,16 @@
       "top": true
     },
     {
+      "id": "2027-01-01-honda-presentazione-jakarta",
+      "title": "Honda sceglie Giacarta: il 27 gennaio doppia presentazione HRC e LCR",
+      "summary": "Il team ufficiale e quello di Lucio Cecchinello sveleranno le moto 2027 lo stesso giorno in Indonesia. L'evento LCR è fissato per le 9 del mattino italiane, pochi giorni prima dei test di Sepang.",
+      "tag": "Team",
+      "source": "GPOne",
+      "url": "https://www.gpone.com/it/2027/01/01/motogp/trackhouse-svela-le-aprilia-il-14-gennaio-doppia-presentazione-honda-il-27-a-jakarta.html",
+      "published": "2027-01-01T12:30:00Z",
+      "top": false
+    },
+    {
       "id": "2027-01-01-trackhouse-presentazione",
       "title": "Trackhouse apre le presentazioni 2027: appuntamento al 14 gennaio",
       "summary": "Il team satellite Aprilia ha fissato la data in cui mostrerà la livrea e la coppia formata da Enea Bastianini e dal campione Moto2 Manuel González. La sede non è ancora nota; lo shakedown di Sepang è in programma il 29 e 30 gennaio.",
@@ -789,20 +799,10 @@
       "url": "https://motograndprix.motorionline.com/motogp-2026-gp-valencia-bezzecchi-prima-la-gara-poi-da-martedi-iniziera-un-nuovo-capitolo/",
       "published": "2026-11-26T15:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-11-26-conferenza-valencia-martin-acosta-quartararo",
-      "title": "Valencia, conferenza degli addii: Martín, Acosta e Quartararo all'ultima con i loro team",
-      "summary": "La conferenza stampa che apre il weekend finale ha messo insieme tre piloti che a Valencia chiudono un capitolo prima di cambiare squadra nel 2027. Martín vuole salutare l'Aprilia con un risultato di vertice, mentre Acosta ha parlato della sfida di avere Márquez come compagno.",
-      "tag": "Mercato",
-      "source": "motogp.com",
-      "url": "https://www.motogp.com/en/news/2026/11/26/media-day-dispatch-one-last-hurrah-ahead-of-2026s-final-round/1268361",
-      "published": "2026-11-26T14:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-01T22:48:00Z",
+    "updated": "2027-01-01T23:50:00Z",
     "nextGp": {
       "name": "GP di Thailandia",
       "circuit": "Chang International Circuit, Buriram",
