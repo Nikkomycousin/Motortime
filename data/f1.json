@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2027-01-02-bahrain-attacchi-calendario",
+      "title": "Nuovi attacchi sul Bahrain: la F1 per ora non cambia il calendario",
+      "summary": "Dopo l'aggravarsi del conflitto in Medio Oriente il Regno Unito sconsiglia i viaggi non essenziali nel Paese che ospita i test (24-27 febbraio) e la prima gara (12-14 marzo). La Formula 1 segue la situazione, ma finora non ha annunciato modifiche.",
+      "tag": "Calendario",
+      "source": "GPblog",
+      "url": "https://www.gpblog.com/en/news/f1-sticks-with-bahrain-schedule-for-now-despite-escalation-in-the-middle-east",
+      "published": "2027-01-02T12:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2027-01-02-hamilton-componenti-power-unit",
+      "title": "Power unit, Hamilton ha usato otto componenti oltre il limite: Leclerc uno",
+      "summary": "Il conteggio arriva dalle schede FIA del GP di Abu Dhabi, ultima gara del 2026. Il numero non corrisponde per forza a quello dei guasti, ma mostra quanto siano state diverse le stagioni dei due ferraristi.",
+      "tag": "Ferrari",
+      "source": "F1inGenerale",
+      "url": "https://f1ingenerale.com/f1/pillole-di-f1-i-tifosi-attaccano-vigna-ferrari-criticata-dagli-esperti-i-favoriti-per-il-2027-le-notizie-del-2-gennaio/",
+      "published": "2027-01-02T09:00:00Z",
+      "top": false
+    },
+    {
       "id": "2027-01-01-ferrari-musu-motori-mercedes",
       "title": "Ferrari rinforza i motoristi: dalla Mercedes arriva Ettore Musu",
       "summary": "Specialista di termofluidodinamica, ha lavorato quasi quattro anni nel reparto motori Mercedes. A Maranello entra nel gruppo di Enrico Gualtieri, impegnato a ridurre il divario di potenza in vista del 2027.",
@@ -1179,30 +1199,10 @@
       "url": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/06/f1-hamilton-e-leclerc-subito-al-lavoro-per-la-prossima-stagione-in-ferrari_e3cde5ba-2b15-429e-8f73-cf769bcdb560.html",
       "published": "2026-12-06T21:00:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-06-vasseur-bilancio-2026-obiettivo-2027",
-      "title": "Vasseur difende Hamilton e indica cosa manca alla Ferrari per vincere nel 2027",
-      "summary": "Il team principal Ferrari respinge le voci su un Hamilton che guiderebbe le scelte della squadra e, tracciando il bilancio del 2026, spiega su cosa lavorare per lottare per il titolo il prossimo anno.",
-      "tag": "Ferrari",
-      "source": "Automoto.it",
-      "url": "https://www.automoto.it/formula1/f1-vasseur-hamilton-ferrari-bilancio-2026-obiettivo-2027.html",
-      "published": "2026-12-06T20:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-06-hamilton-ordini-scuderia-empatia-leclerc",
-      "title": "Hamilton sugli ordini di scuderia ad Abu Dhabi: «Capisco Charles»",
-      "summary": "Dopo la gara di Yas Marina Hamilton è tornato sugli ordini di squadra in casa Ferrari, ammettendo che stare dietro al compagno non piace a nessuno e dicendosi vicino a Leclerc.",
-      "tag": "Ferrari",
-      "source": "Automoto.it",
-      "url": "https://www.automoto.it/formula1/f1-gp-abu-dhabi-2026-hamilton-ordini-scuderia-ferrari-leclerc.html",
-      "published": "2026-12-06T19:30:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-02T10:48:00Z",
+    "updated": "2027-01-02T13:49:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",

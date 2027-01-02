@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2027-01-02-giugliano-foggia-d34g",
+      "title": "Giugliano punta tutto su Foggia: una sola Ducati per il team D34G",
+      "summary": "L'ex pilota concentra le risorse della squadra su un'unica Panigale V2 per il Mondiale 2027, affidata al vicecampione Moto3 2021. Foggia arriva da una stagione nell'Europeo Moto2, chiusa al quinto posto.",
+      "tag": "Team",
+      "source": "Corse di Moto",
+      "url": "https://www.corsedimoto.com/in-pista/giugliano-scommette-su-dennis-foggia-nei-gp-si-consumano-troppo-in-fretta-i-talenti",
+      "published": "2027-01-02T10:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-24-kofler-2027",
       "title": "Kofler, anche nel 2027 solo gare europee in Supersport",
       "summary": "L'austriaco della Yamaha, a secco di punti nella stagione d'esordio, rinuncerà di nuovo alle trasferte extraeuropee: costerebbero circa 40.000 euro.",
@@ -92,7 +102,7 @@
     }
   ],
   "info": {
-    "updated": "2027-01-02T10:48:00Z",
+    "updated": "2027-01-02T13:49:00Z",
     "nextGp": {
       "name": "Round d'Australia",
       "circuit": "Phillip Island",
