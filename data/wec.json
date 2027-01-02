@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2027-01-01-superlicenza-formula-e-wec",
+      "title": "Superlicenza, Formula E e WEC Hypercar ora valgono gli stessi punti",
+      "summary": "Dal 1° gennaio la FIA usa una scala unica per i due campionati: 30 punti al campione, 25 al secondo, 20 al terzo, fino ai 2 del decimo. Per correre in F1 ne servono sempre almeno 40.",
+      "tag": "Piloti",
+      "source": "GrandPrix.com",
+      "url": "https://www.grandprix.com/news/fia-realigns-formula-e-and-wec-super-licence-points-for-2027.html",
+      "published": "2027-01-01T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2026-12-23-asp-prototipi-lmp2-hypercar",
       "title": "ASP guarda ai prototipi: prima la LMP2, poi il sogno Hypercar",
       "summary": "Il team principal Jérôme Policand immagina un percorso di circa quattro anni, con la classe regina come obiettivo a lungo termine. Nessun programma è stato ancora confermato.",
@@ -395,7 +405,7 @@
     }
   ],
   "info": {
-    "updated": "2027-01-01T23:50:00Z",
+    "updated": "2027-01-02T07:48:00Z",
     "nextGp": {
       "name": "Qatar 1812 km",
       "circuit": "Lusail",

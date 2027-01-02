@@ -1,6 +1,26 @@
 {
   "news": [
     {
+      "id": "2027-01-01-ferrari-musu-motori-mercedes",
+      "title": "Ferrari rinforza i motoristi: dalla Mercedes arriva Ettore Musu",
+      "summary": "Specialista di termofluidodinamica, ha lavorato quasi quattro anni nel reparto motori Mercedes. A Maranello entra nel gruppo di Enrico Gualtieri, impegnato a ridurre il divario di potenza in vista del 2027.",
+      "tag": "Ferrari",
+      "source": "Motorsport Week",
+      "url": "https://motorsportweek.com/2027/01/01/ferrari-f1-mercedes-engine-guru",
+      "published": "2027-01-01T15:00:00Z",
+      "top": true
+    },
+    {
+      "id": "2027-01-01-superlicenza-formula-e-wec",
+      "title": "Superlicenza, Formula E e WEC Hypercar ora valgono gli stessi punti",
+      "summary": "Dal 1° gennaio la FIA usa una scala unica per i due campionati: 30 punti al campione, 25 al secondo, 20 al terzo, fino ai 2 del decimo. Per correre in F1 ne servono sempre almeno 40.",
+      "tag": "Mondiale",
+      "source": "GrandPrix.com",
+      "url": "https://www.grandprix.com/news/fia-realigns-formula-e-and-wec-super-licence-points-for-2027.html",
+      "published": "2027-01-01T12:00:00Z",
+      "top": false
+    },
+    {
       "id": "2027-01-01-regole-2027-novita",
       "title": "F1 2027, cosa cambia: gare più corte e meno peso all'elettrico",
       "summary": "La distanza dei GP scende da 305 a 290 km, con Monaco che resta a 260. La potenza massima del motore termico sale e quella dell'ibrido cala: è il primo passo per ridurre la dipendenza dall'energia elettrica.",
@@ -1179,30 +1199,10 @@
       "url": "https://www.automoto.it/formula1/f1-gp-abu-dhabi-2026-hamilton-ordini-scuderia-ferrari-leclerc.html",
       "published": "2026-12-06T19:30:00Z",
       "top": false
-    },
-    {
-      "id": "2026-12-06-classifica-finale-2026",
-      "title": "Mondiale 2026 in archivio: Antonelli campione con 442 punti, Mercedes tra i costruttori",
-      "summary": "Il pilota italiano chiude con 101 punti di margine su Verstappen, Russell completa il podio iridato. Nei costruttori Mercedes davanti a Ferrari, Red Bull e McLaren.",
-      "tag": "Mondiale",
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
-      "published": "2026-12-06T18:00:00Z",
-      "top": false
-    },
-    {
-      "id": "2026-12-06-norris-penalita-red-bull-terza",
-      "title": "Penalità a Norris dopo la gara: la Red Bull soffia il terzo posto alla McLaren",
-      "summary": "I commissari hanno inflitto 5 secondi a Norris per un vantaggio ottenuto fuori pista contro Russell. Scivola quinto e la McLaren chiude quarta tra i costruttori, a un punto dalla Red Bull.",
-      "tag": "Mondiale",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
-      "published": "2026-12-06T17:00:00Z",
-      "top": false
     }
   ],
   "info": {
-    "updated": "2027-01-01T23:50:00Z",
+    "updated": "2027-01-02T07:48:00Z",
     "nextGp": {
       "name": "GP del Bahrain",
       "circuit": "Bahrain International Circuit",
